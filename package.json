@@ -1,0 +1,36 @@
+{
+  "name": "select-kitchen-assistant",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24.11.0 <25"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build && node tools/migration/audit-build.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "data:migrate": "node tools/migration/migrate.ts",
+    "data:validate": "node tools/migration/migrate.ts --check"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "^24.10.0",
+    "eslint": "^10.16.0",
+    "fake-indexeddb": "^6.2.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.48.0",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}
