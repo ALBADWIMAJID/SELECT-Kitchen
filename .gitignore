@@ -2,58 +2,28 @@ node_modules/
 dist/
 test-results/
 playwright-report/
-data/staging/
-data/private/
-SELECT_missing_sources/
-pamyatka-povara*.html
-*.zip
+coverage/
 __pycache__/
-.env*
+*.pyc
+/data/private/
+/docs/phase-04/playwright-results.json
 
-# Local evidence, source-aware audits and internal reports
-/data/
-/docs/audit/
-/docs/phase-02/
-/docs/phase-03/
-/tools/audit/
-/tools/data/
-/tests/data/
-/app/src/data/generated/*
-!/app/src/data/generated/release-pin.ts
-
-# These scripts contain literals taken from the company catalog or review register.
-/tools/migration/benchmark.ts
-/tests/browser/shell.spec.ts
-/tests/integration/migration.test.ts
-/tests/unit/contracts.test.ts
-/tests/unit/search.test.ts
-
-# Original documents, exports, pictures and machine-readable labels
-/*.html
-*.pdf
-*.xls
-*.xlsx
-*.xlsm
-*.doc
-*.docx
-*.pptx
-*.csv
-*.tsv
-*.sqlite*
-*.db
+# Archives, transient files and non-review local data
+*.zip
 *.7z
 *.rar
 *.tar
 *.gz
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.heic
-*.gif
-*.svg
+*.tmp
+*.log
+*.sqlite*
+*.db
 
-# Local credentials, machine configuration and logs
+# The original contains screenshot examples with sign-in and transaction details.
+# Only the separately generated text reference is synchronized.
+/SELECT_missing_sources/sources/Как_создать_чек_по_заказу_инструкция_.pdf
+
+.env*
 .npmrc
 .pypirc
 .netrc
@@ -67,7 +37,5 @@ id_rsa*
 id_ed25519*
 credentials*.json
 secrets*.json
-*.log
 .vscode/
 .idea/
-coverage/

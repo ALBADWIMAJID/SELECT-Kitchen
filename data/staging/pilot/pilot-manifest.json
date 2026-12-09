@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "classification": "DEVELOPMENT_ONLY",
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "included": {
+    "productIdentityRows": 75,
+    "recipeIndexRows": 99,
+    "categoryRows": 7,
+    "operationalValues": 0
+  },
+  "excluded": {
+    "operationalRecipeCards": 99,
+    "operationalGuideCardsFromLegacy": 3,
+    "defrostProcedures": 3,
+    "shelfRows": 75,
+    "assets": "ALL",
+    "timers": "ALL",
+    "calculators": "ALL",
+    "storeEligibility": "ALL",
+    "commercialQuantitiesAndPrices": "ALL"
+  },
+  "unverifiedCriticalConflictIds": [
+    "CF-01",
+    "CF-02",
+    "CF-03",
+    "CF-16",
+    "CF-17"
+  ],
+  "approvalEvidence": [],
+  "datasetPath": "data/staging/pilot/pilot-dataset.json",
+  "sha256": "1b03aeb66e52c9c5410c525f534ebf6d55fcc448abc2ee0a7da5ab2c155d95c6"
+}

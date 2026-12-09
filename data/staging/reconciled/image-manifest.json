@@ -1,0 +1,3673 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "contactSheet": {
+    "path": "data/staging/assets/product-photo-contact-sheet.png",
+    "sha256": "b5ccf78007ebc84b5ed94c972386f01222c9eb6ec18b5ca7f13d603fef192017",
+    "pixelWidth": 1260,
+    "pixelHeight": 1485
+  },
+  "summary": {
+    "photos": 74,
+    "verifiedPhotoPlus": 70,
+    "matchStatuses": {
+      "EXACT_IDENTIFIER_MATCH": 66,
+      "SOURCE_SUPPORTED_MATCH": 4,
+      "AMBIGUOUS_MATCH": 4
+    }
+  },
+  "records": [
+    {
+      "id": "photo:pick:78037901",
+      "productName": "Пицца ПЕППЕРОНИ",
+      "path": "data/staging/assets/products/pick-78037901.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          63.3,
+          678.72,
+          139.02,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image25",
+        "objectNumber": 25,
+        "imageTransform": [
+          75.72,
+          0.0,
+          0.0,
+          75.3,
+          63.3,
+          678.72
+        ]
+      },
+      "pixelWidth": 210,
+      "pixelHeight": 209,
+      "sha256": "121f56c46ac6d4a8af369ffb4297679e78531b54db68de013a58ba9bbf780d28",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037901",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          46.68,
+          616.97,
+          163.9,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.68,
+          652.3
+        ]
+      },
+      "nativePixelWidth": 210,
+      "nativePixelHeight": 209
+    },
+    {
+      "id": "photo:pick:78037899",
+      "productName": "Пицца МЯСНАЯ",
+      "path": "data/staging/assets/products/pick-78037899.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          185.28,
+          678.72,
+          260.58,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image27",
+        "objectNumber": 27,
+        "imageTransform": [
+          -75.3,
+          0.0,
+          0.0,
+          75.3,
+          260.58,
+          678.72
+        ]
+      },
+      "pixelWidth": 230,
+      "pixelHeight": 230,
+      "sha256": "50f6dbd7138b69c487b56b2543c8265c701ead51ca735e93c6e911ca02bf09f8",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037899",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          166.34,
+          613.77,
+          279.5,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          652.3
+        ]
+      },
+      "nativePixelWidth": 230,
+      "nativePixelHeight": 230
+    },
+    {
+      "id": "photo:pick:78037897",
+      "productName": "Пицца МАРГАРИТА",
+      "path": "data/staging/assets/products/pick-78037897.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          316.4,
+          676.77,
+          396.45,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image29",
+        "objectNumber": 29,
+        "imageTransform": [
+          -80.05,
+          0.0,
+          0.0,
+          77.25,
+          396.45,
+          676.77
+        ]
+      },
+      "pixelWidth": 222,
+      "pixelHeight": 214,
+      "sha256": "4c198462239f22629a3549b773d1a68711ddd47e250d3b41c4489afdfdaa5379",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037897",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          300.53,
+          613.77,
+          431.85,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          300.53,
+          652.3
+        ]
+      },
+      "nativePixelWidth": 222,
+      "nativePixelHeight": 214
+    },
+    {
+      "id": "photo:pick:78037903",
+      "productName": "Пицца ЧЕТЫРЕ СЫРА",
+      "path": "data/staging/assets/products/pick-78037903.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          455.82,
+          678.77,
+          530.67,
+          754.021
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image31",
+        "objectNumber": 31,
+        "imageTransform": [
+          74.85,
+          0.0,
+          0.0,
+          75.251,
+          455.82,
+          678.77
+        ]
+      },
+      "pixelWidth": 207,
+      "pixelHeight": 209,
+      "sha256": "9756e18776ae725b9c3a2bfe0867b2c6335abfa7e1550fee702913d4485e27ab",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037903",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          437.74,
+          615.27,
+          553.3,
+          754.021
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          437.74,
+          664.3
+        ]
+      },
+      "nativePixelWidth": 207,
+      "nativePixelHeight": 209
+    },
+    {
+      "id": "photo:pick:78037893",
+      "productName": "Пицца ВЕТЧИНА-ГРИБЫ",
+      "path": "data/staging/assets/products/pick-78037893.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          64.425,
+          538.02,
+          137.925,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image37",
+        "objectNumber": 37,
+        "imageTransform": [
+          73.5,
+          0.0,
+          0.0,
+          73.5,
+          64.425,
+          538.02
+        ]
+      },
+      "pixelWidth": 204,
+      "pixelHeight": 204,
+      "sha256": "80ec8bcad39df719987e3f9c17255eb1eef1f49bcc450486d0d3c2a5d88e356e",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037893",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          45.6,
+          475.02,
+          164.1,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.6,
+          523.27
+        ]
+      },
+      "nativePixelWidth": 204,
+      "nativePixelHeight": 204
+    },
+    {
+      "id": "photo:pick:78037889",
+      "productName": "Пицца BBQ",
+      "path": "data/staging/assets/products/pick-78037889.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          185.15,
+          535.47,
+          260.666,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image39",
+        "objectNumber": 39,
+        "imageTransform": [
+          75.516,
+          0.0,
+          0.0,
+          76.05,
+          185.15,
+          535.47
+        ]
+      },
+      "pixelWidth": 209,
+      "pixelHeight": 211,
+      "sha256": "ffb664e9d37b476a6a0efea6c175a9ceb2135d45bd3315c29540540a9900788b",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037889",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          166.34,
+          474.27,
+          278.75,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          511.27
+        ]
+      },
+      "nativePixelWidth": 209,
+      "nativePixelHeight": 211
+    },
+    {
+      "id": "photo:pick:78039348",
+      "productName": "Пицца МЕКСИКАНСКАЯ",
+      "path": "data/staging/assets/products/pick-78039348.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          317.42,
+          535.52,
+          394.996,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image41",
+        "objectNumber": 41,
+        "imageTransform": [
+          77.576,
+          0.0,
+          0.0,
+          76.0,
+          317.42,
+          535.52
+        ]
+      },
+      "pixelWidth": 292,
+      "pixelHeight": 259,
+      "sha256": "3d605e40a6da7f1ef0162414a5d877d0db0471d6654309d30ff0c0d7f689394e",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039348",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          299.69,
+          477.27,
+          429.6,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          299.69,
+          511.27
+        ]
+      },
+      "nativePixelWidth": 292,
+      "nativePixelHeight": 259
+    },
+    {
+      "id": "photo:pick:78037891",
+      "productName": "Пицца АЛЬФРЕДО",
+      "path": "data/staging/assets/products/pick-78037891.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          455.07,
+          537.55,
+          531.12,
+          611.522
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image42",
+        "objectNumber": 42,
+        "imageTransform": [
+          76.05,
+          0.0,
+          0.0,
+          73.972,
+          455.07,
+          537.55
+        ]
+      },
+      "pixelWidth": 211,
+      "pixelHeight": 205,
+      "sha256": "a45acf61529dbd0e3a4710050e97aa968194f0cb0dac04aae90563a320f0eccb",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037891",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          438.94,
+          477.27,
+          551.8,
+          611.522
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          438.94,
+          511.27
+        ]
+      },
+      "nativePixelWidth": 211,
+      "nativePixelHeight": 205
+    },
+    {
+      "id": "photo:pick:78039432",
+      "productName": "Пицца ТОМ-ЯМ",
+      "path": "data/staging/assets/products/pick-78039432.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          64.425,
+          400.37,
+          137.894,
+          472.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image48",
+        "objectNumber": 48,
+        "imageTransform": [
+          73.469,
+          0.0,
+          0.0,
+          71.65,
+          64.425,
+          400.37
+        ]
+      },
+      "pixelWidth": 224,
+      "pixelHeight": 219,
+      "sha256": "deba36dc3bf74099e9168b580b818d13676a8dbdf4d3fa8d52662eba4cf27624",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039432",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          45.36,
+          349.23,
+          163.55,
+          472.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.36,
+          388.25
+        ]
+      },
+      "nativePixelWidth": 224,
+      "nativePixelHeight": 219
+    },
+    {
+      "id": "photo:pick:78037902",
+      "productName": "Пицца ПЕППЕРОНИ кусок",
+      "path": "data/staging/assets/products/pick-78037902.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          49.8,
+          127.91,
+          152.55,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image50",
+        "objectNumber": 50,
+        "imageTransform": [
+          102.75,
+          0.0,
+          0.0,
+          71.05,
+          49.8,
+          127.91
+        ]
+      },
+      "pixelWidth": 188,
+      "pixelHeight": 130,
+      "sha256": "7f20a7d08ed91152982c20a29e7bcb97cd83645356d8f080b4a898308db5d807",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037902",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          45.6,
+          65.657,
+          163.9,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.6,
+          112.82
+        ]
+      },
+      "nativePixelWidth": 188,
+      "nativePixelHeight": 130
+    },
+    {
+      "id": "photo:pick:78037900",
+      "productName": "Пицца МЯСНАЯ кусок",
+      "path": "data/staging/assets/products/pick-78037900.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          168.25,
+          129.01,
+          277.72,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image51",
+        "objectNumber": 51,
+        "imageTransform": [
+          109.47,
+          0.0,
+          0.0,
+          69.95,
+          168.25,
+          129.01
+        ]
+      },
+      "pixelWidth": 193,
+      "pixelHeight": 142,
+      "sha256": "418d1cc9cf36b4bcfef17f03f3f158a202a2787822c600e17e0d16f5d12bf9b0",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037900",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          166.34,
+          62.457,
+          279.65,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          112.82
+        ]
+      },
+      "nativePixelWidth": 193,
+      "nativePixelHeight": 142
+    },
+    {
+      "id": "photo:pick:78037898",
+      "productName": "Пицца МАРГАРИТА кусок",
+      "path": "data/staging/assets/products/pick-78037898.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          298.82,
+          124.71,
+          413.77,
+          198.953
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image52",
+        "objectNumber": 52,
+        "imageTransform": [
+          114.95,
+          0.0,
+          0.0,
+          74.243,
+          298.82,
+          124.71
+        ]
+      },
+      "pixelWidth": 203,
+      "pixelHeight": 138,
+      "sha256": "a4788e1d8b4ae168d390e58b346a8749bbab289737478d826fd49e53be72db36",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037898",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          298.82,
+          62.457,
+          432.0,
+          198.953
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          300.05,
+          112.82
+        ]
+      },
+      "nativePixelWidth": 203,
+      "nativePixelHeight": 138
+    },
+    {
+      "id": "photo:pick:78037904",
+      "productName": "Пицца ЧЕТЫРЕ СЫРА кусок",
+      "path": "data/staging/assets/products/pick-78037904.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          440.97,
+          130.71,
+          545.97,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image53",
+        "objectNumber": 53,
+        "imageTransform": [
+          105.0,
+          0.0,
+          0.0,
+          68.25,
+          440.97,
+          130.71
+        ]
+      },
+      "pixelWidth": 200,
+      "pixelHeight": 130,
+      "sha256": "352ceadd8dc52ddb179362f9a8d4fab126c1c74a789dbff8479f3c2aa88269ae",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037904",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          437.74,
+          63.957,
+          553.45,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          437.74,
+          112.82
+        ]
+      },
+      "nativePixelWidth": 200,
+      "nativePixelHeight": 130
+    },
+    {
+      "id": "photo:pick:78037894",
+      "productName": "Пицца ВЕТЧИНА-ГРИБЫ кусок",
+      "path": "data/staging/assets/products/pick-78037894.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          40.15,
+          684.3,
+          162.2,
+          754.021
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image64",
+        "objectNumber": 64,
+        "imageTransform": [
+          122.05,
+          0.0,
+          0.0,
+          69.721,
+          40.15,
+          684.3
+        ]
+      },
+      "pixelWidth": 216,
+      "pixelHeight": 130,
+      "sha256": "60d8e7628bd0f2fdff18f634dee21cbd570310cc2de81915157970a86985785e",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037894",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          40.15,
+          613.02,
+          164.1,
+          754.021
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.36,
+          661.3
+        ]
+      },
+      "nativePixelWidth": 216,
+      "nativePixelHeight": 130
+    },
+    {
+      "id": "photo:pick:78037890",
+      "productName": "Пицца BBQ кусок",
+      "path": "data/staging/assets/products/pick-78037890.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          168.63,
+          683.57,
+          277.36,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image65",
+        "objectNumber": 65,
+        "imageTransform": [
+          108.73,
+          0.0,
+          0.0,
+          70.45,
+          168.63,
+          683.57
+        ]
+      },
+      "pixelWidth": 196,
+      "pixelHeight": 127,
+      "sha256": "001f2b173e42fb3560aad1e86a4c4fbdfdbe011ef1f9fb1346afb896435abe54",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037890",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          166.34,
+          612.27,
+          278.9,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          649.3
+        ]
+      },
+      "nativePixelWidth": 196,
+      "nativePixelHeight": 127
+    },
+    {
+      "id": "photo:pick:78039349",
+      "productName": "Пицца МЕКСИКАНСКАЯ кусок",
+      "path": "data/staging/assets/products/pick-78039349.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          311.272,
+          673.42,
+          401.86,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image66",
+        "objectNumber": 66,
+        "imageTransform": [
+          -90.588,
+          0.0,
+          0.0,
+          -80.6,
+          401.86,
+          754.02
+        ]
+      },
+      "pixelWidth": 251,
+      "pixelHeight": 223,
+      "sha256": "1199ff3e5eb5b17cc0945e50a8c03054609ad8900f798f4ac91a221a6e82b268",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039349",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          299.81,
+          613.02,
+          430.5,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          299.81,
+          661.3
+        ]
+      },
+      "nativePixelWidth": 251,
+      "nativePixelHeight": 223
+    },
+    {
+      "id": "photo:pick:78037892",
+      "productName": "Пицца АЛЬФРЕДО кусок",
+      "path": "data/staging/assets/products/pick-78037892.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          443.93,
+          675.27,
+          543.03,
+          754.017
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image67",
+        "objectNumber": 67,
+        "imageTransform": [
+          99.1,
+          0.0,
+          0.0,
+          78.747,
+          443.93,
+          675.27
+        ]
+      },
+      "pixelWidth": 304,
+      "pixelHeight": 242,
+      "sha256": "9ce62abe428273fe9b43cc593b16040ecb41421828f8cc12fab3c0f8bf9780a9",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037892",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          438.1,
+          615.27,
+          551.95,
+          754.017
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          438.1,
+          661.3
+        ]
+      },
+      "nativePixelWidth": 304,
+      "nativePixelHeight": 242
+    },
+    {
+      "id": "photo:pick:78039484",
+      "productName": "Пицца ТОМ ЯМ кусок",
+      "path": "data/staging/assets/products/pick-78039484.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          56.64,
+          540.53,
+          145.711,
+          608.43
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image75",
+        "objectNumber": 75,
+        "imageTransform": [
+          0.0,
+          -67.9,
+          89.071,
+          0.0,
+          56.64,
+          608.43
+        ]
+      },
+      "pixelWidth": 274,
+      "pixelHeight": 209,
+      "sha256": "d9fe3e63c0a30e71e3063ec6eccf87d26e14abe1eeb1c95aba6705eb194d6005",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039484",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          44.76,
+          483.12,
+          164.379,
+          608.43
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          44.76,
+          526.75
+        ]
+      },
+      "nativePixelWidth": 209,
+      "nativePixelHeight": 274
+    },
+    {
+      "id": "photo:pick:78038429",
+      "productName": "К-пицца бургер",
+      "path": "data/staging/assets/products/pick-78038429.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          46.6,
+          324.86,
+          153.1,
+          382.441
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image77",
+        "objectNumber": 77,
+        "imageTransform": [
+          106.5,
+          0.0,
+          0.0,
+          57.581,
+          46.6,
+          324.86
+        ]
+      },
+      "pixelWidth": 218,
+      "pixelHeight": 84,
+      "sha256": "9a4b3f3652985e2fd636d23ef5695d1ee21e1812b28421bd23fa5e92685d9ad7",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038429",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          42.84,
+          263.79,
+          159.603,
+          382.441
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          42.84,
+          301.61
+        ]
+      },
+      "nativePixelWidth": 218,
+      "nativePixelHeight": 84
+    },
+    {
+      "id": "photo:pick:78038430",
+      "productName": "К-пицца мясная гриль",
+      "path": "data/staging/assets/products/pick-78038430.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          183.38,
+          330.49,
+          277.869,
+          382.44
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image78",
+        "objectNumber": 78,
+        "imageTransform": [
+          94.489,
+          0.0,
+          0.0,
+          51.95,
+          183.38,
+          330.49
+        ]
+      },
+      "pixelWidth": 214,
+      "pixelHeight": 84,
+      "sha256": "f7b5b3c2a6ca40069bf56fa427a1d131d42b68cdaa9c542f22469f86030c6ec5",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038430",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          174.5,
+          266.21,
+          290.37,
+          382.44
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.5,
+          301.61
+        ]
+      },
+      "nativePixelWidth": 214,
+      "nativePixelHeight": 84
+    },
+    {
+      "id": "photo:pick:78038431",
+      "productName": "К-пицца пепперони барбекю",
+      "path": "data/staging/assets/products/pick-78038431.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          312.05,
+          324.84,
+          414.8,
+          382.44
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image79",
+        "objectNumber": 79,
+        "imageTransform": [
+          102.75,
+          0.0,
+          0.0,
+          57.6,
+          312.05,
+          324.84
+        ]
+      },
+      "pixelWidth": 214,
+      "pixelHeight": 87,
+      "sha256": "12411ec935600771908e0153a806dbf42fc92525c3d1f2add7df2017875cf277",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038431",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          308.21,
+          264.34,
+          421.9,
+          382.44
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          308.21,
+          301.61
+        ]
+      },
+      "nativePixelWidth": 214,
+      "nativePixelHeight": 87
+    },
+    {
+      "id": "photo:pick:78037933",
+      "productName": "Бургер гриль с сыром",
+      "path": "data/staging/assets/products/pick-78037933.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          60.375,
+          678.52,
+          136.924,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image87",
+        "objectNumber": 87,
+        "imageTransform": [
+          76.549,
+          0.0,
+          0.0,
+          75.5,
+          60.375,
+          678.52
+        ]
+      },
+      "pixelWidth": 234,
+      "pixelHeight": 231,
+      "sha256": "5201d7b905a58a45c6b386fba0b0bcf608eda95feac258d5ef45d8ae4f4e3239",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037933",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          41.88,
+          619.47,
+          157.32,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          41.88,
+          666.82
+        ]
+      },
+      "nativePixelWidth": 234,
+      "nativePixelHeight": 231
+    },
+    {
+      "id": "photo:pick:78037934",
+      "productName": "Чикенбургер с хрустящим беконом",
+      "path": "data/staging/assets/products/pick-78037934.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          181.65,
+          687.35,
+          271.55,
+          754.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image88",
+        "objectNumber": 88,
+        "imageTransform": [
+          89.9,
+          0.0,
+          0.0,
+          66.666,
+          181.65,
+          687.35
+        ]
+      },
+      "pixelWidth": 249,
+      "pixelHeight": 185,
+      "sha256": "da17f76622b9c1d1cc81496822afae524bb8a6995205dfb8e3686e1687f00db7",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037934",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          169.7,
+          616.27,
+          291.35,
+          754.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          169.7,
+          666.82
+        ]
+      },
+      "nativePixelWidth": 249,
+      "nativePixelHeight": 185
+    },
+    {
+      "id": "photo:pick:78037929",
+      "productName": "Шаверма 220г",
+      "path": "data/staging/assets/products/pick-78037929.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          309.53,
+          680.613,
+          413.077,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image90",
+        "objectNumber": 90,
+        "imageTransform": [
+          3.207,
+          -68.725,
+          -100.34,
+          -4.6823,
+          409.87,
+          754.02
+        ]
+      },
+      "pixelWidth": 302,
+      "pixelHeight": 214,
+      "sha256": "01a33930003f9f14ce99ef126797c351b9b9ba59074c35a908ce327bed76fb75",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037929",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          304.49,
+          616.27,
+          428.7,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          304.49,
+          654.82
+        ]
+      },
+      "nativePixelWidth": 200,
+      "nativePixelHeight": 292
+    },
+    {
+      "id": "photo:pick:78037927",
+      "productName": "Шаверма мини 170г",
+      "path": "data/staging/assets/products/pick-78037927.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          445.979,
+          683.817,
+          543.57,
+          753.978
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image91",
+        "objectNumber": 91,
+        "imageTransform": [
+          -11.472,
+          50.658,
+          -86.119,
+          -19.503,
+          543.57,
+          703.32
+        ]
+      },
+      "pixelWidth": 301,
+      "pixelHeight": 215,
+      "sha256": "9f512a38697715602888493749ce8bc23113e952c022ac80117a29a753235b87",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037927",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          434.35,
+          617.77,
+          552.82,
+          753.978
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          434.35,
+          654.82
+        ]
+      },
+      "nativePixelWidth": 159,
+      "nativePixelHeight": 271
+    },
+    {
+      "id": "photo:pick:78039481",
+      "productName": "Шаверма острая с халапеньо 216г",
+      "path": "data/staging/assets/products/pick-78039481.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          66.4,
+          542.68,
+          130.9,
+          614.018
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image100",
+        "objectNumber": 100,
+        "imageTransform": [
+          64.5,
+          0.0,
+          0.0,
+          71.338,
+          66.4,
+          542.68
+        ]
+      },
+      "pixelWidth": 179,
+      "pixelHeight": 198,
+      "sha256": "ac46ea9bb94882f805da9e3ff48a3512c2bb759156360101f796c18d6e6c460f",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039481",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          42.12,
+          484.74,
+          157.725,
+          614.018
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          42.12,
+          528.79
+        ]
+      },
+      "nativePixelWidth": 179,
+      "nativePixelHeight": 198
+    },
+    {
+      "id": "photo:pick:78039480",
+      "productName": "Шаверма сырная с чеддером 216г",
+      "path": "data/staging/assets/products/pick-78039480.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          186.68,
+          542.69,
+          266.63,
+          614.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image101",
+        "objectNumber": 101,
+        "imageTransform": [
+          79.95,
+          0.0,
+          0.0,
+          71.326,
+          186.68,
+          542.69
+        ]
+      },
+      "pixelWidth": 222,
+      "pixelHeight": 198,
+      "sha256": "0212ffc7040089b30b0be0356e2e6135e7c910478ffeae5485680a447ee6c552",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039480",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          168.74,
+          480.39,
+          292.2,
+          614.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          168.74,
+          528.79
+        ]
+      },
+      "nativePixelWidth": 222,
+      "nativePixelHeight": 198
+    },
+    {
+      "id": "photo:pick:78037930",
+      "productName": "Шаурма 220г",
+      "path": "data/staging/assets/products/pick-78037930.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          301.15,
+          540.613,
+          404.697,
+          614.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image90",
+        "objectNumber": 90,
+        "imageTransform": [
+          3.207,
+          -68.725,
+          -100.34,
+          -4.6823,
+          401.49,
+          614.02
+        ]
+      },
+      "pixelWidth": 302,
+      "pixelHeight": 214,
+      "sha256": "01a33930003f9f14ce99ef126797c351b9b9ba59074c35a908ce327bed76fb75",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037930",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          296.45,
+          481.47,
+          410.6,
+          614.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          296.45,
+          516.79
+        ]
+      },
+      "nativePixelWidth": 200,
+      "nativePixelHeight": 292
+    },
+    {
+      "id": "photo:pick:78039479",
+      "productName": "Шаурма острая с халапеньо 216г",
+      "path": "data/staging/assets/products/pick-78039479.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          66.4,
+          399.88,
+          130.9,
+          471.218
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image100",
+        "objectNumber": 100,
+        "imageTransform": [
+          64.5,
+          0.0,
+          0.0,
+          71.338,
+          66.4,
+          399.88
+        ]
+      },
+      "pixelWidth": 179,
+      "pixelHeight": 198,
+      "sha256": "ac46ea9bb94882f805da9e3ff48a3512c2bb759156360101f796c18d6e6c460f",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039479",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          41.28,
+          340.5,
+          159.8,
+          471.218
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          41.28,
+          387.41
+        ]
+      },
+      "nativePixelWidth": 179,
+      "nativePixelHeight": 198
+    },
+    {
+      "id": "photo:pick:78039478",
+      "productName": "Шаурма сырная с чеддером 216г",
+      "path": "data/staging/assets/products/pick-78039478.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          186.68,
+          399.89,
+          266.63,
+          471.216
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image105",
+        "objectNumber": 105,
+        "imageTransform": [
+          79.95,
+          0.0,
+          0.0,
+          71.326,
+          186.68,
+          399.89
+        ]
+      },
+      "pixelWidth": 222,
+      "pixelHeight": 198,
+      "sha256": "0212ffc7040089b30b0be0356e2e6135e7c910478ffeae5485680a447ee6c552",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039478",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          169.34,
+          336.17,
+          292.068,
+          471.216
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          169.34,
+          387.41
+        ]
+      },
+      "nativePixelWidth": 222,
+      "nativePixelHeight": 198
+    },
+    {
+      "id": "photo:pick:78037928",
+      "productName": "Шаурма мини 170г",
+      "path": "data/staging/assets/products/pick-78037928.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          304.07,
+          400.67,
+          402.02,
+          471.22
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image106",
+        "objectNumber": 106,
+        "imageTransform": [
+          97.95,
+          0.0,
+          0.0,
+          70.55,
+          304.07,
+          400.67
+        ]
+      },
+      "pixelWidth": 204,
+      "pixelHeight": 147,
+      "sha256": "8de89913523296906a5eb5887f34c6489e29596c5163af2c8968a8fd70c62c84",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037928",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          296.45,
+          338.07,
+          411.75,
+          471.22
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          296.45,
+          375.41
+        ]
+      },
+      "nativePixelWidth": 204,
+      "nativePixelHeight": 147
+    },
+    {
+      "id": "photo:pick:78037980",
+      "productName": "Мини ролл с огурцом",
+      "path": "data/staging/assets/products/pick-78037980.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          46.3,
+          688.02,
+          155.0,
+          754.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image114",
+        "objectNumber": 114,
+        "imageTransform": [
+          108.7,
+          0.0,
+          0.0,
+          65.996,
+          46.3,
+          688.02
+        ]
+      },
+      "pixelWidth": 333,
+      "pixelHeight": 202,
+      "sha256": "541ad0433e80e34d4a033ac7a08711bc4cd75089df7b8c1568794444aaa04d8e",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037980",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          45.12,
+          624.97,
+          163.1,
+          754.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.12,
+          660.22
+        ]
+      },
+      "nativePixelWidth": 333,
+      "nativePixelHeight": 202
+    },
+    {
+      "id": "photo:pick:78037979",
+      "productName": "Мини ролл с филе форели",
+      "path": "data/staging/assets/products/pick-78037979.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          179.77,
+          691.02,
+          289.97,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image115",
+        "objectNumber": 115,
+        "imageTransform": [
+          -110.2,
+          0.0,
+          0.0,
+          63.0,
+          289.97,
+          691.02
+        ]
+      },
+      "pixelWidth": 339,
+      "pixelHeight": 193,
+      "sha256": "68d5a80c9e120497f7ef91d49fa744800e38823f132b6ac10c6a6c912a45bf49",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037979",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.26,
+          621.77,
+          299.75,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.26,
+          660.22
+        ]
+      },
+      "nativePixelWidth": 339,
+      "nativePixelHeight": 193
+    },
+    {
+      "id": "photo:pick:78038010",
+      "productName": "Ролл Филадельфия Лайт",
+      "path": "data/staging/assets/products/pick-78038010.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          306.7,
+          691.77,
+          422.95,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image116",
+        "objectNumber": 116,
+        "imageTransform": [
+          116.25,
+          0.0,
+          0.0,
+          62.25,
+          306.7,
+          691.77
+        ]
+      },
+      "pixelWidth": 362,
+      "pixelHeight": 194,
+      "sha256": "fbb78a5d32a6a3d7ea72786184cf3229779729ff5e99d9a9fa41db07074223bf",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038010",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          306.7,
+          621.77,
+          425.8,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          310.13,
+          672.22
+        ]
+      },
+      "nativePixelWidth": 362,
+      "nativePixelHeight": 194
+    },
+    {
+      "id": "photo:pick:78038009",
+      "productName": "Ролл Филадельфия",
+      "path": "data/staging/assets/products/pick-78038009.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          434.13,
+          694.77,
+          549.13,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image117",
+        "objectNumber": 117,
+        "imageTransform": [
+          115.0,
+          0.0,
+          0.0,
+          59.25,
+          434.13,
+          694.77
+        ]
+      },
+      "pixelWidth": 352,
+      "pixelHeight": 181,
+      "sha256": "2d8d13bab81311b6b06dd02fbc22ba2165cb66f3b2c74b242de8bd2e5e0c9fa4",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038009",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          434.13,
+          623.27,
+          557.35,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.07,
+          660.22
+        ]
+      },
+      "nativePixelWidth": 352,
+      "nativePixelHeight": 181
+    },
+    {
+      "id": "photo:pick:78038020",
+      "productName": "Ролл Сяке Маки",
+      "path": "data/staging/assets/products/pick-78038020.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          43.5,
+          561.42,
+          158.25,
+          619.17
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image167",
+        "objectNumber": 167,
+        "imageTransform": [
+          114.75,
+          0.0,
+          0.0,
+          57.75,
+          43.5,
+          561.42
+        ]
+      },
+      "pixelWidth": 350,
+      "pixelHeight": 176,
+      "sha256": "88cff7c2f687552cf2dcffe20390be8ff208e3cccbc0eb88f9f81ce480b8bed8",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038020",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          43.5,
+          489.52,
+          163.55,
+          619.17
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          44.76,
+          525.79
+        ]
+      },
+      "nativePixelWidth": 350,
+      "nativePixelHeight": 176
+    },
+    {
+      "id": "photo:pick:78038016",
+      "productName": "Ролл с креветкой и соусом манго",
+      "path": "data/staging/assets/products/pick-78038016.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          180.13,
+          562.52,
+          289.53,
+          619.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image126",
+        "objectNumber": 126,
+        "imageTransform": [
+          109.4,
+          0.0,
+          0.0,
+          57.0,
+          180.13,
+          562.52
+        ]
+      },
+      "pixelWidth": 336,
+      "pixelHeight": 175,
+      "sha256": "387d408dbd4f4bcd968d6d33a05b6c84a45fb73a99bc584ad1a06836be39b752",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038016",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.5,
+          488.77,
+          299.0,
+          619.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.5,
+          537.79
+        ]
+      },
+      "nativePixelWidth": 336,
+      "nativePixelHeight": 175
+    },
+    {
+      "id": "photo:pick:78038019",
+      "productName": "Ролл с филе форели и соусом манго",
+      "path": "data/staging/assets/products/pick-78038019.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          305.95,
+          559.54,
+          434.3,
+          619.519
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image127",
+        "objectNumber": 127,
+        "imageTransform": [
+          128.35,
+          0.0,
+          0.0,
+          59.979,
+          305.95,
+          559.54
+        ]
+      },
+      "pixelWidth": 394,
+      "pixelHeight": 184,
+      "sha256": "fc5f6e4fefe7cf781456eda6bbb6e6bcbaa812eef7afae60198f03df41d6f02d",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038019",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          305.95,
+          490.27,
+          434.3,
+          619.519
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          310.13,
+          537.79
+        ]
+      },
+      "nativePixelWidth": 394,
+      "nativePixelHeight": 184
+    },
+    {
+      "id": "photo:pick:78038011",
+      "productName": "Ролл Снежная Калифорния",
+      "path": "data/staging/assets/products/pick-78038011.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          433.77,
+          560.27,
+          549.97,
+          619.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image128",
+        "objectNumber": 128,
+        "imageTransform": [
+          116.2,
+          0.0,
+          0.0,
+          59.25,
+          433.77,
+          560.27
+        ]
+      },
+      "pixelWidth": 356,
+      "pixelHeight": 181,
+      "sha256": "b1368e17d175a2f12951bce81d8a3d7f89227a100232d8c7e37e6a5d081d4010",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038011",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          433.77,
+          491.77,
+          555.85,
+          619.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          437.86,
+          537.79
+        ]
+      },
+      "nativePixelWidth": 356,
+      "nativePixelHeight": 181
+    },
+    {
+      "id": "photo:pick:78038015",
+      "productName": "Ролл Дракон Лайт",
+      "path": "data/staging/assets/products/pick-78038015.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          46.6,
+          407.02,
+          154.7,
+          473.017
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image137",
+        "objectNumber": 137,
+        "imageTransform": [
+          108.1,
+          0.0,
+          0.0,
+          65.997,
+          46.6,
+          407.02
+        ]
+      },
+      "pixelWidth": 331,
+      "pixelHeight": 203,
+      "sha256": "181cf876f43af908b5aa9d907703ad3efa6a284f7a35f61461df4a0201b2163a",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038015",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          46.08,
+          343.97,
+          163.1,
+          473.017
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.08,
+          379.25
+        ]
+      },
+      "nativePixelWidth": 331,
+      "nativePixelHeight": 203
+    },
+    {
+      "id": "photo:pick:78038012",
+      "productName": "Ролл Дракон",
+      "path": "data/staging/assets/products/pick-78038012.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          178.63,
+          409.27,
+          290.38,
+          473.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image138",
+        "objectNumber": 138,
+        "imageTransform": [
+          111.75,
+          0.0,
+          0.0,
+          63.75,
+          178.63,
+          409.27
+        ]
+      },
+      "pixelWidth": 347,
+      "pixelHeight": 198,
+      "sha256": "24fa9ebd62b4cd81e7e63b81a6bc5953167aa5ea1254a748ae71256c7457e013",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038012",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.74,
+          340.77,
+          299.75,
+          473.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.74,
+          379.25
+        ]
+      },
+      "nativePixelWidth": 347,
+      "nativePixelHeight": 198
+    },
+    {
+      "id": "photo:pick:78037977",
+      "productName": "Лава ролл с креветкой",
+      "path": "data/staging/assets/products/pick-78037977.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          313.1,
+          409.3,
+          417.3,
+          473.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image139",
+        "objectNumber": 139,
+        "imageTransform": [
+          104.2,
+          0.0,
+          0.0,
+          63.72,
+          313.1,
+          409.3
+        ]
+      },
+      "pixelWidth": 320,
+      "pixelHeight": 196,
+      "sha256": "e16fa24311630095d94f491eb6cdb7a188779cae17bc42d353c520e926c441f6",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037977",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          310.49,
+          340.77,
+          425.8,
+          473.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          310.49,
+          379.25
+        ]
+      },
+      "nativePixelWidth": 320,
+      "nativePixelHeight": 196
+    },
+    {
+      "id": "photo:pick:78037978",
+      "productName": "Лава ролл с филе форели",
+      "path": "data/staging/assets/products/pick-78037978.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          441.63,
+          409.28,
+          541.73,
+          473.025
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image140",
+        "objectNumber": 140,
+        "imageTransform": [
+          100.1,
+          0.0,
+          0.0,
+          63.745,
+          441.63,
+          409.28
+        ]
+      },
+      "pixelWidth": 308,
+      "pixelHeight": 196,
+      "sha256": "3a1885852dc4c832c3c34334014249085a466868ec9a1626eee074f5e2ff97b1",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037978",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          436.27,
+          342.27,
+          557.35,
+          473.025
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          436.27,
+          379.25
+        ]
+      },
+      "nativePixelWidth": 308,
+      "nativePixelHeight": 196
+    },
+    {
+      "id": "photo:pick:78038017",
+      "productName": "Ролл запеченный с огурцом",
+      "path": "data/staging/assets/products/pick-78038017.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          45.6,
+          277.82,
+          155.62,
+          338.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image149",
+        "objectNumber": 149,
+        "imageTransform": [
+          110.02,
+          0.0,
+          0.0,
+          60.7,
+          45.6,
+          277.82
+        ]
+      },
+      "pixelWidth": 336,
+      "pixelHeight": 186,
+      "sha256": "a421289a1a3f219dfbfb5746d7520b39514d4eed3a2f410ce175e265a6381814",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038017",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          45.6,
+          208.02,
+          163.55,
+          338.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.44,
+          256.25
+        ]
+      },
+      "nativePixelWidth": 336,
+      "nativePixelHeight": 186
+    },
+    {
+      "id": "photo:pick:78038018",
+      "productName": "Ролл Калифорния запеченный",
+      "path": "data/staging/assets/products/pick-78038018.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          184.38,
+          277.03,
+          285.38,
+          338.521
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image150",
+        "objectNumber": 150,
+        "imageTransform": [
+          101.0,
+          0.0,
+          0.0,
+          61.491,
+          184.38,
+          277.03
+        ]
+      },
+      "pixelWidth": 309,
+      "pixelHeight": 188,
+      "sha256": "a707360237e6ec0b3727a1e54bdc9c82b9146fe73df97bc40c80f3d175aec25e",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038018",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.5,
+          207.27,
+          299.0,
+          338.521
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.5,
+          256.25
+        ]
+      },
+      "nativePixelWidth": 309,
+      "nativePixelHeight": 188
+    },
+    {
+      "id": "photo:pick:78037976",
+      "productName": "Гунканы с сурими",
+      "path": "data/staging/assets/products/pick-78037976.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          325.15,
+          268.72,
+          405.215,
+          338.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image151",
+        "objectNumber": 151,
+        "imageTransform": [
+          80.065,
+          0.0,
+          0.0,
+          69.8,
+          325.15,
+          268.72
+        ]
+      },
+      "pixelWidth": 156,
+      "pixelHeight": 136,
+      "sha256": "b9e976cc8e7b5c99f92b1900337d2f7cf1c13a4de2d97194f1ca4983b07d40da",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78037976",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          309.89,
+          205.81,
+          425.25,
+          338.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.89,
+          256.25
+        ]
+      },
+      "nativePixelWidth": 156,
+      "nativePixelHeight": 136
+    },
+    {
+      "id": "photo:pick:78038047",
+      "productName": "Ролл ОКИНАВА",
+      "path": "data/staging/assets/products/pick-78038047.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          432.27,
+          270.84,
+          551.47,
+          338.521
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image152",
+        "objectNumber": 152,
+        "imageTransform": [
+          119.2,
+          0.0,
+          0.0,
+          67.681,
+          432.27,
+          270.84
+        ]
+      },
+      "pixelWidth": 236,
+      "pixelHeight": 134,
+      "sha256": "c099eebf1107192d1ea767702b5baf2bc5f23d4bb20fdd00bee352814125e5f0",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038047",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          432.27,
+          208.57,
+          556.7,
+          338.521
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.67,
+          244.25
+        ]
+      },
+      "nativePixelWidth": 236,
+      "nativePixelHeight": 134
+    },
+    {
+      "id": "photo:pick:78038048",
+      "productName": "Ролл Осака",
+      "path": "data/staging/assets/products/pick-78038048.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          39.0,
+          139.62,
+          162.3,
+          203.516
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image159",
+        "objectNumber": 159,
+        "imageTransform": [
+          123.3,
+          0.0,
+          0.0,
+          63.896,
+          39.0,
+          139.62
+        ]
+      },
+      "pixelWidth": 247,
+      "pixelHeight": 128,
+      "sha256": "91ca400e3e79d59ffa4fa06b5bee0212c28e956bf412942a54e3274eb978a583",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038048",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          39.0,
+          74.27,
+          163.3,
+          203.516
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          44.52,
+          121.7
+        ]
+      },
+      "nativePixelWidth": 247,
+      "nativePixelHeight": 128
+    },
+    {
+      "id": "photo:pick:78038051",
+      "productName": "Ролл Самурай",
+      "path": "data/staging/assets/products/pick-78038051.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          175.57,
+          139.62,
+          294.1,
+          203.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image160",
+        "objectNumber": 160,
+        "imageTransform": [
+          118.53,
+          0.0,
+          0.0,
+          63.9,
+          175.57,
+          139.62
+        ]
+      },
+      "pixelWidth": 243,
+      "pixelHeight": 131,
+      "sha256": "0300bb56d75b03e5dc9caa4bd741d42717f0aa815d834401dfbfdf0db7653ef4",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038051",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.62,
+          71.828,
+          299.5,
+          203.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.62,
+          121.7
+        ]
+      },
+      "nativePixelWidth": 243,
+      "nativePixelHeight": 131
+    },
+    {
+      "id": "photo:pick:78039346",
+      "productName": "Фреш ролл с форелью спайси",
+      "path": "data/staging/assets/products/pick-78039346.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          305.95,
+          139.12,
+          424.85,
+          203.065
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image161",
+        "objectNumber": 161,
+        "imageTransform": [
+          -3e-05,
+          63.945,
+          -118.9,
+          -6e-05,
+          424.85,
+          139.12
+        ]
+      },
+      "pixelWidth": 368,
+      "pixelHeight": 198,
+      "sha256": "6b0c014366fb06014dfc33edfb54a9db085747a25797dc834ae98d9a7d13dcdb",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039346",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          305.95,
+          80.775,
+          424.85,
+          203.065
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.05,
+          121.7
+        ]
+      },
+      "nativePixelWidth": 196,
+      "nativePixelHeight": 366
+    },
+    {
+      "id": "photo:pick:78039344",
+      "productName": "Ролл с креветкой спайси и соусом унаги",
+      "path": "data/staging/assets/products/pick-78039344.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          429.77,
+          142.84,
+          553.98,
+          202.99
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image162",
+        "objectNumber": 162,
+        "imageTransform": [
+          -6e-05,
+          60.15,
+          -124.21,
+          -6e-05,
+          553.98,
+          142.84
+        ]
+      },
+      "pixelWidth": 383,
+      "pixelHeight": 186,
+      "sha256": "c8f4bc85bd9198e151d368e888f62fd4805c1b1c9ef727883fe29f4b19010845",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039344",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          429.77,
+          80.802,
+          553.98,
+          202.99
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.31,
+          121.7
+        ]
+      },
+      "nativePixelWidth": 185,
+      "nativePixelHeight": 382
+    },
+    {
+      "id": "photo:pick:78038081",
+      "productName": "Сет №1",
+      "path": "data/staging/assets/products/pick-78038081.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          48.15,
+          689.48,
+          152.8,
+          755.517
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image170",
+        "objectNumber": 170,
+        "imageTransform": [
+          104.65,
+          0.0,
+          0.0,
+          66.037,
+          48.15,
+          689.48
+        ]
+      },
+      "pixelWidth": 321,
+      "pixelHeight": 202,
+      "sha256": "7e30d45310394749c5b26d3e5316d4afb80ecbc14b3c844fe38be50f0261c10a",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038081",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          45.96,
+          633.82,
+          159.5,
+          755.517
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.96,
+          661.78
+        ]
+      },
+      "nativePixelWidth": 321,
+      "nativePixelHeight": 202
+    },
+    {
+      "id": "photo:pick:78039674",
+      "productName": "Сет №2",
+      "path": "data/staging/assets/products/pick-78039674.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          181.39,
+          690.13,
+          288.49,
+          755.514
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image171",
+        "objectNumber": 171,
+        "imageTransform": [
+          0.0,
+          65.384,
+          -107.1,
+          0.0,
+          288.49,
+          690.13
+        ]
+      },
+      "pixelWidth": 331,
+      "pixelHeight": 202,
+      "sha256": "9281a370900d949414c5f9afb858136aab1ad47c4d6bda7ed2ebccbb45ea112a",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039674",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          173.66,
+          635.87,
+          299.939,
+          755.514
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          173.66,
+          661.78
+        ]
+      },
+      "nativePixelWidth": 202,
+      "nativePixelHeight": 331
+    },
+    {
+      "id": "photo:pick:78038082",
+      "productName": "Сет СУМО",
+      "path": "data/staging/assets/products/pick-78038082.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          314.93,
+          688.02,
+          415.48,
+          755.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image172",
+        "objectNumber": 172,
+        "imageTransform": [
+          100.55,
+          0.0,
+          0.0,
+          67.5,
+          314.93,
+          688.02
+        ]
+      },
+      "pixelWidth": 308,
+      "pixelHeight": 206,
+      "sha256": "7006b9551d0e39716bccc8c47d6b7fbc7d37c94238a24ba9fd2821a9fd44050e",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038082",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          309.05,
+          630.72,
+          421.4,
+          755.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.05,
+          661.78
+        ]
+      },
+      "nativePixelWidth": 308,
+      "nativePixelHeight": 206
+    },
+    {
+      "id": "photo:pick:78038080",
+      "productName": "Сет НА ДВОИХ",
+      "path": "data/staging/assets/products/pick-78038080.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          439.38,
+          690.08,
+          543.68,
+          755.519
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image173",
+        "objectNumber": 173,
+        "imageTransform": [
+          104.3,
+          0.0,
+          0.0,
+          65.439,
+          439.38,
+          690.08
+        ]
+      },
+      "pixelWidth": 321,
+      "pixelHeight": 201,
+      "sha256": "4730c6f8dc7a30bb79ade8ec89ecf2ab7cb46b4bc626f81ac1b461427ecb7a79",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038080",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          435.07,
+          632.22,
+          553.62,
+          755.519
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.07,
+          661.78
+        ]
+      },
+      "nativePixelWidth": 321,
+      "nativePixelHeight": 201
+    },
+    {
+      "id": "photo:pick:78038123",
+      "productName": "Сет Мини с огурцом и Мини с филе форели",
+      "path": "data/staging/assets/products/pick-78038123.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          48.15,
+          563.17,
+          153.1,
+          628.47
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image181",
+        "objectNumber": 181,
+        "imageTransform": [
+          104.95,
+          0.0,
+          0.0,
+          65.3,
+          48.15,
+          563.17
+        ]
+      },
+      "pixelWidth": 180,
+      "pixelHeight": 112,
+      "sha256": "6e00bdf980582f4569e9dc84819da0ea8dda1138ad1e6554af7a3490a1567ac5",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038123",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          46.44,
+          498.47,
+          163.55,
+          628.47
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.44,
+          546.67
+        ]
+      },
+      "nativePixelWidth": 180,
+      "nativePixelHeight": 112
+    },
+    {
+      "id": "photo:pick:78038079",
+      "productName": "Сет Ролл Филадельфия лайт и Ролл снежная калифорния",
+      "path": "data/staging/assets/products/pick-78038079.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          182.13,
+          569.77,
+          287.57,
+          628.47
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image182",
+        "objectNumber": 182,
+        "imageTransform": [
+          105.44,
+          0.0,
+          0.0,
+          58.7,
+          182.13,
+          569.77
+        ]
+      },
+      "pixelWidth": 194,
+      "pixelHeight": 108,
+      "sha256": "ffb53a70321416532baf2240523ee92fec6685d589264f843a94832bcba1cc94",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038079",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          173.66,
+          499.22,
+          298.25,
+          628.47
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          173.66,
+          546.67
+        ]
+      },
+      "nativePixelWidth": 194,
+      "nativePixelHeight": 108
+    },
+    {
+      "id": "photo:pick:78038078",
+      "productName": "Сет Ролл Филадельфия и Ролл Снежная Калифорния",
+      "path": "data/staging/assets/products/pick-78038078.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          314.85,
+          571.37,
+          415.55,
+          628.468
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image183",
+        "objectNumber": 183,
+        "imageTransform": [
+          100.7,
+          0.0,
+          0.0,
+          57.098,
+          314.85,
+          571.37
+        ]
+      },
+      "pixelWidth": 194,
+      "pixelHeight": 110,
+      "sha256": "68602963761629f6860fa4e0e16e35bf75edd55c4ae4b07a20376db4343ff60c",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038078",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          309.29,
+          499.22,
+          423.63,
+          628.468
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.29,
+          546.67
+        ]
+      },
+      "nativePixelWidth": 194,
+      "nativePixelHeight": 110
+    },
+    {
+      "id": "photo:pick:78038129",
+      "productName": "Сет Лайт",
+      "path": "data/staging/assets/products/pick-78038129.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          53.4,
+          438.07,
+          147.274,
+          493.97
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image190",
+        "objectNumber": 190,
+        "imageTransform": [
+          93.874,
+          0.0,
+          0.0,
+          55.9,
+          53.4,
+          438.07
+        ]
+      },
+      "pixelWidth": 288,
+      "pixelHeight": 171,
+      "sha256": "1a9c70787e265455561976e2d76837e14affee9837e51cc84e756a2a744f7d8f",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038129",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          46.2,
+          374.77,
+          158.27,
+          493.97
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.2,
+          400.13
+        ]
+      },
+      "nativePixelWidth": 288,
+      "nativePixelHeight": 171
+    },
+    {
+      "id": "photo:pick:78038131",
+      "productName": "Сет Премиум",
+      "path": "data/staging/assets/products/pick-78038131.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          180.1,
+          430.67,
+          268.981,
+          493.97
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image191",
+        "objectNumber": 191,
+        "imageTransform": [
+          88.881,
+          0.0,
+          0.0,
+          63.3,
+          180.1,
+          430.67
+        ]
+      },
+      "pixelWidth": 273,
+      "pixelHeight": 194,
+      "sha256": "475d5be452c97feaab6c3cf017e82494f009b2e933a95d69e90ff2702595c6e6",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038131",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          171.14,
+          370.97,
+          279.72,
+          493.97
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          171.14,
+          400.13
+        ]
+      },
+      "nativePixelWidth": 273,
+      "nativePixelHeight": 194
+    },
+    {
+      "id": "photo:pick:78038132",
+      "productName": "Сет Фукуи",
+      "path": "data/staging/assets/products/pick-78038132.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          307.88,
+          434.34,
+          402.38,
+          493.968
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image192",
+        "objectNumber": 192,
+        "imageTransform": [
+          94.5,
+          0.0,
+          0.0,
+          59.628,
+          307.88,
+          434.34
+        ]
+      },
+      "pixelWidth": 290,
+      "pixelHeight": 183,
+      "sha256": "fff539c1914df2fc7049dd054e986ee9199dd2d52ec376f31037f6145313f35d",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038132",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          296.33,
+          373.52,
+          415.579,
+          493.968
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          296.33,
+          400.13
+        ]
+      },
+      "nativePixelWidth": 290,
+      "nativePixelHeight": 183
+    },
+    {
+      "id": "photo:pick:78038077",
+      "productName": "Япо-буррито сурими",
+      "path": "data/staging/assets/products/pick-78038077.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          67.875,
+          259.67,
+          125.434,
+          318.82
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image196",
+        "objectNumber": 196,
+        "imageTransform": [
+          57.559,
+          0.0,
+          0.0,
+          59.15,
+          67.875,
+          259.67
+        ]
+      },
+      "pixelWidth": 177,
+      "pixelHeight": 182,
+      "sha256": "8317e388e0db855de2fabaa3b39ddb3a6ac315cf291ab3945f4ce811ef47f692",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038077",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          40.68,
+          197.67,
+          152.475,
+          318.82
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          40.68,
+          241.37
+        ]
+      },
+      "nativePixelWidth": 177,
+      "nativePixelHeight": 182
+    },
+    {
+      "id": "photo:pick:78038075",
+      "productName": "Онигири с креветкой и сурими спайс",
+      "path": "data/staging/assets/products/pick-78038075.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          189.967,
+          259.865,
+          254.516,
+          318.82
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image197",
+        "objectNumber": 197,
+        "imageTransform": [
+          2.6162,
+          -56.065,
+          -61.933,
+          -2.8901,
+          251.9,
+          318.82
+        ]
+      },
+      "pixelWidth": 200,
+      "pixelHeight": 184,
+      "sha256": "a1fcd50258489b063a9c86d8c0fc9a0621963327ce41f821d6174f072b7ec65b",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038075",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          165.62,
+          195.82,
+          284.7,
+          318.82
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          165.62,
+          241.37
+        ]
+      },
+      "nativePixelWidth": 174,
+      "nativePixelHeight": 192
+    },
+    {
+      "id": "photo:pick:78038076",
+      "productName": "Онигири с филе форели спайс",
+      "path": "data/staging/assets/products/pick-78038076.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          322.7,
+          266.89,
+          392.25,
+          318.821
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image198",
+        "objectNumber": 198,
+        "imageTransform": [
+          69.55,
+          0.0,
+          0.0,
+          51.931,
+          322.7,
+          266.89
+        ]
+      },
+      "pixelWidth": 150,
+      "pixelHeight": 112,
+      "sha256": "edd33422fc45dea76c18eb88634b3f1f2ef2b683ebfc5935ad0527552536974f",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038076",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          300.29,
+          196.32,
+          422.03,
+          318.821
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          300.29,
+          241.37
+        ]
+      },
+      "nativePixelWidth": 150,
+      "nativePixelHeight": 112
+    },
+    {
+      "id": "photo:pick:78039345",
+      "productName": "Япо-буррито с креветкой спайси",
+      "path": "data/staging/assets/products/pick-78039345.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          462.57,
+          254.22,
+          523.37,
+          318.819
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image199",
+        "objectNumber": 199,
+        "imageTransform": [
+          -60.8,
+          0.0,
+          0.0,
+          64.599,
+          523.37,
+          254.22
+        ]
+      },
+      "pixelWidth": 168,
+      "pixelHeight": 179,
+      "sha256": "7d212dc50182711240f7f32eb9aa7a357bc8215582d9f2deca3a3bc6b5ac86fb",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78039345",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          435.43,
+          194.82,
+          558.9,
+          318.819
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.43,
+          241.37
+        ]
+      },
+      "nativePixelWidth": 168,
+      "nativePixelHeight": 179
+    },
+    {
+      "id": "photo:pick:78038514",
+      "productName": "Боул с рисом из мяса курицы запеченной с соусом спайси",
+      "path": "data/staging/assets/products/pick-78038514.png",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          68.55,
+          115.57,
+          138.0,
+          185.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "objectName": "/Image208",
+        "objectNumber": 208,
+        "imageTransform": [
+          69.45,
+          0.0,
+          0.0,
+          69.45,
+          68.55,
+          115.57
+        ]
+      },
+      "pixelWidth": 206,
+      "pixelHeight": 206,
+      "sha256": "741666fac79c9aca1bcd3e30db84c0e6283fedc548a2753de4d7657b2ec78294",
+      "extractionMethod": "NATIVE_PDF_IMAGE_WITH_PLACEMENT_ORIENTATION",
+      "matchStatus": "EXACT_IDENTIFIER_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038514",
+      "identityEvidence": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          52.44,
+          64.97,
+          162.809,
+          185.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          52.44,
+          105.14
+        ]
+      },
+      "nativePixelWidth": 206,
+      "nativePixelHeight": 206
+    },
+    {
+      "id": "photo:manual:78038277",
+      "productName": "Клаб сэндвич с тунцом и свежими огурцами 104г",
+      "path": "data/staging/assets/products/manual-78038277.png",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          241,
+          362.0,
+          368,
+          425.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 381,
+      "pixelHeight": 189,
+      "sha256": "72df2bb0e72281cd0b6e9eccb325e99263f2fda3870753bac1b20828a52e0224",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038277",
+      "candidatePlus": [],
+      "identityEvidence": "Manual p1 introduction table and same named recipe panel"
+    },
+    {
+      "id": "photo:manual:78038274",
+      "productName": "Клаб сэндвич с индейкой и томатами 110г",
+      "path": "data/staging/assets/products/manual-78038274.png",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          707,
+          371.0,
+          841,
+          433.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 402,
+      "pixelHeight": 186,
+      "sha256": "dc3d6d3afa70deb6fe12d33297c3d70fb305411a886368c15f0db32e98d246b2",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038274",
+      "candidatePlus": [],
+      "identityEvidence": "Manual p1 introduction table and same named recipe panel"
+    },
+    {
+      "id": "photo:manual:78038276",
+      "productName": "Клаб сэндвич с курицей, пепперони и ветчиной 120г",
+      "path": "data/staging/assets/products/manual-78038276.png",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          248,
+          363.0,
+          378,
+          429.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 390,
+      "pixelHeight": 198,
+      "sha256": "c63f2513d0ca527adfc9c25810876ede48a3b01b3485fb533560422c589102d6",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038276",
+      "candidatePlus": [],
+      "identityEvidence": "Manual p1 introduction table and same named recipe panel"
+    },
+    {
+      "id": "photo:manual:78038275",
+      "productName": "Клаб сэндвич с курицей и моцареллой 115г",
+      "path": "data/staging/assets/products/manual-78038275.png",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          704,
+          367.0,
+          838,
+          430.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 402,
+      "pixelHeight": 189,
+      "sha256": "2b70b3aff7bd14ad0453dc6ae3542b810b7913e2cd67c2b9f580afaeebe43e41",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": "78038275",
+      "candidatePlus": [],
+      "identityEvidence": "Manual p1 introduction table and same named recipe panel"
+    },
+    {
+      "id": "photo:manual:chicken",
+      "productName": "Шаурма/шаверма с курицей, 220 гр",
+      "path": "data/staging/assets/products/manual-chicken.png",
+      "source": {
+        "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Памятка по приготовлению шаурмы-шавермы.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          38,
+          667.0,
+          127,
+          790.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 267,
+      "pixelHeight": 369,
+      "sha256": "460bf78fab9b842317ffca546f994fab527e9236e9b043dda1f53d39cb224bcc",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": null,
+      "candidatePlus": [
+        "78037930",
+        "78037929"
+      ],
+      "identityEvidence": "Combined Шаурма/шаверма heading; two distinct pick-list PLUs"
+    },
+    {
+      "id": "photo:manual:mini",
+      "productName": "Шаурма/шаверма мини, 170 гр",
+      "path": "data/staging/assets/products/manual-mini.png",
+      "source": {
+        "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Памятка по приготовлению шаурмы-шавермы.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          27,
+          254.0,
+          154,
+          369.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 381,
+      "pixelHeight": 345,
+      "sha256": "02974eb4a2923620f371fc27a060eb61e25dd140155685cf86e9726b421a3211",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": null,
+      "candidatePlus": [
+        "78037928",
+        "78037927"
+      ],
+      "identityEvidence": "Combined Шаурма/шаверма heading; two distinct pick-list PLUs"
+    },
+    {
+      "id": "photo:manual:spicy",
+      "productName": "Шаурма/шаверма острая с халапеньо, 216 гр",
+      "path": "data/staging/assets/products/manual-spicy.png",
+      "source": {
+        "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Памятка по приготовлению шаурмы-шавермы.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          29,
+          736.0,
+          162,
+          861.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 399,
+      "pixelHeight": 375,
+      "sha256": "37d7c7f94824e18e4dad04d28f3fc4be135e03ea841f6cd7a551f4e940d9595f",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": null,
+      "candidatePlus": [
+        "78039479",
+        "78039481"
+      ],
+      "identityEvidence": "Combined Шаурма/шаверма heading; two distinct pick-list PLUs"
+    },
+    {
+      "id": "photo:manual:cheese",
+      "productName": "Шаурма/шаверма сырная с чеддером, 216 гр",
+      "path": "data/staging/assets/products/manual-cheese.png",
+      "source": {
+        "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Памятка по приготовлению шаурмы-шавермы.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          29,
+          282.0,
+          157,
+          400.0
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points"
+      },
+      "pixelWidth": 384,
+      "pixelHeight": 354,
+      "sha256": "2204833e47fb6c6f1ae62e123fb087d01b55e10c7c99d107929d8fe938255801",
+      "extractionMethod": "LOCAL_RENDER_CROP",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "plu": null,
+      "candidatePlus": [
+        "78039478",
+        "78039480"
+      ],
+      "identityEvidence": "Combined Шаурма/шаверма heading; two distinct pick-list PLUs"
+    }
+  ]
+}

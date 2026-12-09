@@ -3,8 +3,10 @@ import { KitchenDatabase, StorageError } from '../persistence/database.ts'
 import { Catalog } from '../data/repositories/catalog.ts'
 import { mount } from './app-shell.ts'
 import { el } from '../shared/dom.ts'
+import { statePanel } from '../shared/components.ts'
 import pilotUrl from '../data/generated/pilot.json?url&no-inline'
 import { maxImportBytes } from '../domain/validation/validate.ts'
+import { loadReview } from '../data/repositories/review.ts'
 
 async function bootstrapBytes() {
   const response = await fetch(pilotUrl, { credentials: 'omit', redirect: 'error' })
@@ -40,7 +42,13 @@ async function initialize() {
       raw = await bootstrapBytes()
       await db.activate(raw)
     }
-    mount(root, await Catalog.open(raw), db, (await db.scale()) ?? 100)
+    const catalog = await Catalog.open(raw)
+    const [review, scale, favorites] = await Promise.all([
+      loadReview(catalog),
+      db.scale(),
+      db.favorites(),
+    ])
+    mount(root, catalog, review, db, scale ?? 100, favorites)
   } catch (e) {
     db?.close()
     const reasons = {
@@ -55,9 +63,12 @@ async function initialize() {
     main.setAttribute('role', 'alert')
     main.append(
       el('h1', 'Справочник недоступен'),
-      el('p', e instanceof StorageError ? reasons[e.code] : 'Не удалось загрузить и проверить данные'),
+      statePanel(
+        'info',
+        e instanceof StorageError ? reasons[e.code] : 'Не удалось загрузить и проверить данные',
+      ),
     )
-    const retry = el('button', 'Повторить')
+    const retry = el('button', 'Повторить', 'action')
     retry.addEventListener('click', () => location.reload())
     main.append(retry)
     root.replaceChildren(main)

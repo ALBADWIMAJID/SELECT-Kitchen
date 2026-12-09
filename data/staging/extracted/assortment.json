@@ -1,0 +1,2797 @@
+{
+  "formatVersion": 1,
+  "source": {
+    "sourceId": "src:5a2d1bd837f552d7",
+    "filename": "Памятка_ассортимент_с_фото (1).pdf",
+    "path": "SELECT_missing_sources/sources/Памятка_ассортимент_с_фото (1).pdf",
+    "sha256": "5a2d1bd837f552d7c8f120eff664ff1ad2ebc66d7c27e272a13d93f18f2a5df2"
+  },
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "clusters": [
+    {
+      "id": "low",
+      "page": 1,
+      "label": "НИЗКИЙ КЛАСТЕР",
+      "definitionRaw": "Только позиции низкого уровня",
+      "ruleRaw": "Уровень кластера определяет расширение ассортимента, а не замену. На точке этого уровня должны присутствовать все перечисленные позиции.",
+      "declaredCount": 40,
+      "parsedCount": 40,
+      "categoryDeclaredCounts": {
+        "ПИЦЦА": 12,
+        "СЕТЫ": 6,
+        "ПРОЧЕЕ": 3,
+        "ШАУРМА": 2,
+        "РОЛЛЫ": 13,
+        "ОНИГИРИ": 2,
+        "СОУСЫ": 2
+      },
+      "positions": [
+        {
+          "nameRaw": "Пицца BBQ кусок 120г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "120г",
+          "weightGrams": 120,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 1,
+            "nativeNonemptyLine": 7
+          }
+        },
+        {
+          "nameRaw": "Пицца BBQ 980г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "980г",
+          "weightGrams": 980,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 2,
+            "nativeNonemptyLine": 8
+          }
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА кусок 100г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 3,
+            "nativeNonemptyLine": 9
+          }
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА 815г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "815г",
+          "weightGrams": 815,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 4,
+            "nativeNonemptyLine": 10
+          }
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "115г",
+          "weightGrams": 115,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 5,
+            "nativeNonemptyLine": 11
+          }
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "950г",
+          "weightGrams": 950,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 6,
+            "nativeNonemptyLine": 12
+          }
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 7,
+            "nativeNonemptyLine": 13
+          }
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ 920г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "920г",
+          "weightGrams": 920,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 8,
+            "nativeNonemptyLine": 14
+          }
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 9,
+            "nativeNonemptyLine": 15
+          }
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "835г",
+          "weightGrams": 835,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 10,
+            "nativeNonemptyLine": 16
+          }
+        },
+        {
+          "nameRaw": "Пицца Том ям кусок 112г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "112г",
+          "weightGrams": 112,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 11,
+            "nativeNonemptyLine": 17
+          }
+        },
+        {
+          "nameRaw": "Пицца Том ям 900г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "900г",
+          "weightGrams": 900,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 12,
+            "nativeNonemptyLine": 18
+          }
+        },
+        {
+          "nameRaw": "Сет Мини ролл с огурцом + мини ролл с форелью 122г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "122г",
+          "weightGrams": 122,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 1,
+            "nativeNonemptyLine": 21
+          }
+        },
+        {
+          "nameRaw": "Сет Филадельфия лайт + Снежная калифорния 200г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 2,
+            "nativeNonemptyLine": 22
+          }
+        },
+        {
+          "nameRaw": "Сет Лайт 195г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "195г",
+          "weightGrams": 195,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 3,
+            "nativeNonemptyLine": 23
+          }
+        },
+        {
+          "nameRaw": "Сет Филадельфия + Снежная Калифорния 215г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "215г",
+          "weightGrams": 215,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 4,
+            "nativeNonemptyLine": 24
+          }
+        },
+        {
+          "nameRaw": "Сет Фукуи 400г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "400г",
+          "weightGrams": 400,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 5,
+            "nativeNonemptyLine": 25
+          }
+        },
+        {
+          "nameRaw": "Сет НА ДВОИХ 515г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "515г",
+          "weightGrams": 515,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 6,
+            "nativeNonemptyLine": 26
+          }
+        },
+        {
+          "nameRaw": "Чикенбургер с хрустящим беконом 160г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "160г",
+          "weightGrams": 160,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПРОЧЕЕ",
+            "row": 1,
+            "nativeNonemptyLine": 29
+          }
+        },
+        {
+          "nameRaw": "Япо буррито сурими 200г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПРОЧЕЕ",
+            "row": 2,
+            "nativeNonemptyLine": 30
+          }
+        },
+        {
+          "nameRaw": "МЛ Боул рисом мяса кур.зап.соус.сп. 230г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "230г",
+          "weightGrams": 230,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПРОЧЕЕ",
+            "row": 3,
+            "nativeNonemptyLine": 31
+          }
+        },
+        {
+          "nameRaw": "Шаурма мини 170г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "170г",
+          "weightGrams": 170,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ШАУРМА",
+            "row": 1,
+            "nativeNonemptyLine": 34
+          }
+        },
+        {
+          "nameRaw": "Шаурма 220г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "220г",
+          "weightGrams": 220,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ШАУРМА",
+            "row": 2,
+            "nativeNonemptyLine": 35
+          }
+        },
+        {
+          "nameRaw": "Мини ролл с огурцом 110г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 1,
+            "nativeNonemptyLine": 38
+          }
+        },
+        {
+          "nameRaw": "Ролл Самурай 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 2,
+            "nativeNonemptyLine": 39
+          }
+        },
+        {
+          "nameRaw": "Ролл Осака 200г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 3,
+            "nativeNonemptyLine": 40
+          }
+        },
+        {
+          "nameRaw": "Ролл ОКИНАВА 170г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "170г",
+          "weightGrams": 170,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 4,
+            "nativeNonemptyLine": 41
+          }
+        },
+        {
+          "nameRaw": "Ролл Сяке Маки 155г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "155г",
+          "weightGrams": 155,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 5,
+            "nativeNonemptyLine": 42
+          }
+        },
+        {
+          "nameRaw": "Ролл Снежная Калифорния 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 6,
+            "nativeNonemptyLine": 43
+          }
+        },
+        {
+          "nameRaw": "Ролл Дракон Лайт 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 7,
+            "nativeNonemptyLine": 44
+          }
+        },
+        {
+          "nameRaw": "Ролл Филадельфия Лайт 185г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "185г",
+          "weightGrams": 185,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 8,
+            "nativeNonemptyLine": 45
+          }
+        },
+        {
+          "nameRaw": "Ролл Дракон 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 9,
+            "nativeNonemptyLine": 46
+          }
+        },
+        {
+          "nameRaw": "Ролл Филадельфия 215г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "215г",
+          "weightGrams": 215,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 10,
+            "nativeNonemptyLine": 47
+          }
+        },
+        {
+          "nameRaw": "Ролл с креветкой спайси и соусом унаги 226г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "226г",
+          "weightGrams": 226,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 11,
+            "nativeNonemptyLine": 48
+          }
+        },
+        {
+          "nameRaw": "Япо-буррито с креветкой спайси 208г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "208г",
+          "weightGrams": 208,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 12,
+            "nativeNonemptyLine": 49
+          }
+        },
+        {
+          "nameRaw": "Фреш ролл с форелью спайси 230г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "230г",
+          "weightGrams": 230,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 13,
+            "nativeNonemptyLine": 50
+          }
+        },
+        {
+          "nameRaw": "Онигири с креветкой ванамей и сурими спайс 100г",
+          "category": "ОНИГИРИ",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ОНИГИРИ",
+            "row": 1,
+            "nativeNonemptyLine": 53
+          }
+        },
+        {
+          "nameRaw": "Онигири с филе форели слабосоленым спайс 100г",
+          "category": "ОНИГИРИ",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ОНИГИРИ",
+            "row": 2,
+            "nativeNonemptyLine": 54
+          }
+        },
+        {
+          "nameRaw": "СП WIKE Соус соевый",
+          "category": "СОУСЫ",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СОУСЫ",
+            "row": 1,
+            "nativeNonemptyLine": 57
+          }
+        },
+        {
+          "nameRaw": "СП WIKE Имбирь маринованный",
+          "category": "СОУСЫ",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СОУСЫ",
+            "row": 2,
+            "nativeNonemptyLine": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "page": 2,
+      "label": "БАЗОВЫЙ КЛАСТЕР",
+      "definitionRaw": "Низкий + базовый ассортимент",
+      "ruleRaw": "Уровень кластера определяет расширение ассортимента, а не замену. На точке этого уровня должны присутствовать все перечисленные позиции.",
+      "declaredCount": 55,
+      "parsedCount": 55,
+      "categoryDeclaredCounts": {
+        "ПИЦЦА": 18,
+        "СЕТЫ": 8,
+        "ПРОЧЕЕ": 4,
+        "ШАУРМА": 4,
+        "РОЛЛЫ": 17,
+        "ОНИГИРИ": 2,
+        "СОУСЫ": 2
+      },
+      "positions": [
+        {
+          "nameRaw": "Пицца BBQ кусок 120г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "120г",
+          "weightGrams": 120,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 1,
+            "nativeNonemptyLine": 7
+          }
+        },
+        {
+          "nameRaw": "Пицца BBQ 980г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "980г",
+          "weightGrams": 980,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 2,
+            "nativeNonemptyLine": 8
+          }
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА кусок 100г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 3,
+            "nativeNonemptyLine": 9
+          }
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА 815г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "815г",
+          "weightGrams": 815,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 4,
+            "nativeNonemptyLine": 10
+          }
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "115г",
+          "weightGrams": 115,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 5,
+            "nativeNonemptyLine": 11
+          }
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "950г",
+          "weightGrams": 950,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 6,
+            "nativeNonemptyLine": 12
+          }
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 7,
+            "nativeNonemptyLine": 13
+          }
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ 920г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "920г",
+          "weightGrams": 920,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 8,
+            "nativeNonemptyLine": 14
+          }
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 9,
+            "nativeNonemptyLine": 15
+          }
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "835г",
+          "weightGrams": 835,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 10,
+            "nativeNonemptyLine": 16
+          }
+        },
+        {
+          "nameRaw": "Пицца Том ям кусок 112г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "112г",
+          "weightGrams": 112,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 11,
+            "nativeNonemptyLine": 17
+          }
+        },
+        {
+          "nameRaw": "Пицца Том ям 900г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "900г",
+          "weightGrams": 900,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 12,
+            "nativeNonemptyLine": 18
+          }
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 13,
+            "nativeNonemptyLine": 19
+          }
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО 880г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "880г",
+          "weightGrams": 880,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 14,
+            "nativeNonemptyLine": 20
+          }
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 15,
+            "nativeNonemptyLine": 21
+          }
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ 910г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "910г",
+          "weightGrams": 910,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 16,
+            "nativeNonemptyLine": 22
+          }
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "998г",
+          "weightGrams": 998,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 17,
+            "nativeNonemptyLine": 23
+          }
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "123г",
+          "weightGrams": 123,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 18,
+            "nativeNonemptyLine": 24
+          }
+        },
+        {
+          "nameRaw": "Сет Мини ролл с огурцом + мини ролл с форелью 122г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "122г",
+          "weightGrams": 122,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 1,
+            "nativeNonemptyLine": 27
+          }
+        },
+        {
+          "nameRaw": "Сет Филадельфия лайт + Снежная калифорния 200г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 2,
+            "nativeNonemptyLine": 28
+          }
+        },
+        {
+          "nameRaw": "Сет Лайт 195г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "195г",
+          "weightGrams": 195,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 3,
+            "nativeNonemptyLine": 29
+          }
+        },
+        {
+          "nameRaw": "Сет Филадельфия + Снежная Калифорния 215г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "215г",
+          "weightGrams": 215,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 4,
+            "nativeNonemptyLine": 30
+          }
+        },
+        {
+          "nameRaw": "Сет Фукуи 400г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "400г",
+          "weightGrams": 400,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 5,
+            "nativeNonemptyLine": 31
+          }
+        },
+        {
+          "nameRaw": "Сет НА ДВОИХ 515г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "515г",
+          "weightGrams": 515,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 6,
+            "nativeNonemptyLine": 32
+          }
+        },
+        {
+          "nameRaw": "Сет СУМО 365г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "365г",
+          "weightGrams": 365,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 7,
+            "nativeNonemptyLine": 33
+          }
+        },
+        {
+          "nameRaw": "Сет №1 610г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "610г",
+          "weightGrams": 610,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 8,
+            "nativeNonemptyLine": 34
+          }
+        },
+        {
+          "nameRaw": "Чикенбургер с хрустящим беконом 160г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "160г",
+          "weightGrams": 160,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 1,
+            "nativeNonemptyLine": 37
+          }
+        },
+        {
+          "nameRaw": "Япо буррито сурими 200г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 2,
+            "nativeNonemptyLine": 38
+          }
+        },
+        {
+          "nameRaw": "МЛ Боул рисом мяса кур.зап.соус.сп. 230г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "230г",
+          "weightGrams": 230,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 3,
+            "nativeNonemptyLine": 39
+          }
+        },
+        {
+          "nameRaw": "Бургер гриль с сыром 200г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 4,
+            "nativeNonemptyLine": 40
+          }
+        },
+        {
+          "nameRaw": "Шаурма мини 170г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "170г",
+          "weightGrams": 170,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 1,
+            "nativeNonemptyLine": 43
+          }
+        },
+        {
+          "nameRaw": "Шаурма 220г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "220г",
+          "weightGrams": 220,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 2,
+            "nativeNonemptyLine": 44
+          }
+        },
+        {
+          "nameRaw": "МЛ Шаурма острая с халапеньо 216г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "216г",
+          "weightGrams": 216,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 3,
+            "nativeNonemptyLine": 45
+          }
+        },
+        {
+          "nameRaw": "МЛ Шаурма сырная с чеддером 216г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "216г",
+          "weightGrams": 216,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 4,
+            "nativeNonemptyLine": 46
+          }
+        },
+        {
+          "nameRaw": "Мини ролл с огурцом 110г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 1,
+            "nativeNonemptyLine": 49
+          }
+        },
+        {
+          "nameRaw": "Ролл Самурай 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 2,
+            "nativeNonemptyLine": 50
+          }
+        },
+        {
+          "nameRaw": "Ролл Осака 200г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 3,
+            "nativeNonemptyLine": 51
+          }
+        },
+        {
+          "nameRaw": "Ролл ОКИНАВА 170г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "170г",
+          "weightGrams": 170,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 4,
+            "nativeNonemptyLine": 52
+          }
+        },
+        {
+          "nameRaw": "Ролл Сяке Маки 155г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "155г",
+          "weightGrams": 155,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 5,
+            "nativeNonemptyLine": 53
+          }
+        },
+        {
+          "nameRaw": "Ролл Снежная Калифорния 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 6,
+            "nativeNonemptyLine": 54
+          }
+        },
+        {
+          "nameRaw": "Ролл Дракон Лайт 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 7,
+            "nativeNonemptyLine": 55
+          }
+        },
+        {
+          "nameRaw": "Ролл Филадельфия Лайт 185г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "185г",
+          "weightGrams": 185,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 8,
+            "nativeNonemptyLine": 56
+          }
+        },
+        {
+          "nameRaw": "Ролл Дракон 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 9,
+            "nativeNonemptyLine": 57
+          }
+        },
+        {
+          "nameRaw": "Ролл Филадельфия 215г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "215г",
+          "weightGrams": 215,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 10,
+            "nativeNonemptyLine": 58
+          }
+        },
+        {
+          "nameRaw": "Ролл с креветкой спайси и соусом унаги 226г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "226г",
+          "weightGrams": 226,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 11,
+            "nativeNonemptyLine": 59
+          }
+        },
+        {
+          "nameRaw": "Япо-буррито с креветкой спайси 208г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "208г",
+          "weightGrams": 208,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 12,
+            "nativeNonemptyLine": 60
+          }
+        },
+        {
+          "nameRaw": "Фреш ролл с форелью спайси 230г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "230г",
+          "weightGrams": 230,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 13,
+            "nativeNonemptyLine": 61
+          }
+        },
+        {
+          "nameRaw": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "155г",
+          "weightGrams": 155,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 14,
+            "nativeNonemptyLine": 62
+          }
+        },
+        {
+          "nameRaw": "Ролл запеченный с огурцом 250г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "250г",
+          "weightGrams": 250,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 15,
+            "nativeNonemptyLine": 63
+          }
+        },
+        {
+          "nameRaw": "Ролл Калифорния запеченный 246г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "246г",
+          "weightGrams": 246,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 16,
+            "nativeNonemptyLine": 64
+          }
+        },
+        {
+          "nameRaw": "Лава ролл с филе форели слабосоленым 250г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "250г",
+          "weightGrams": 250,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 17,
+            "nativeNonemptyLine": 65
+          }
+        },
+        {
+          "nameRaw": "Онигири с креветкой ванамей и сурими спайс 100г",
+          "category": "ОНИГИРИ",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ОНИГИРИ",
+            "row": 1,
+            "nativeNonemptyLine": 68
+          }
+        },
+        {
+          "nameRaw": "Онигири с филе форели слабосоленым спайс 100г",
+          "category": "ОНИГИРИ",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ОНИГИРИ",
+            "row": 2,
+            "nativeNonemptyLine": 69
+          }
+        },
+        {
+          "nameRaw": "СП WIKE Соус соевый",
+          "category": "СОУСЫ",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СОУСЫ",
+            "row": 1,
+            "nativeNonemptyLine": 72
+          }
+        },
+        {
+          "nameRaw": "СП WIKE Имбирь маринованный",
+          "category": "СОУСЫ",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СОУСЫ",
+            "row": 2,
+            "nativeNonemptyLine": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "high",
+      "page": 3,
+      "label": "ВЫСОКИЙ КЛАСТЕР",
+      "definitionRaw": "Низкий + базовый + высокий ассортимент",
+      "ruleRaw": "Уровень кластера определяет расширение ассортимента, а не замену. На точке этого уровня должны присутствовать все перечисленные позиции.",
+      "declaredCount": 63,
+      "parsedCount": 63,
+      "categoryDeclaredCounts": {
+        "ПИЦЦА": 18,
+        "СЕТЫ": 10,
+        "ПРОЧЕЕ": 4,
+        "ШАУРМА": 4,
+        "РОЛЛЫ": 20,
+        "ОНИГИРИ": 2,
+        "СОУСЫ": 2,
+        "ФРИТЮР": 3
+      },
+      "positions": [
+        {
+          "nameRaw": "Пицца BBQ кусок 120г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "120г",
+          "weightGrams": 120,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 1,
+            "nativeNonemptyLine": 7
+          }
+        },
+        {
+          "nameRaw": "Пицца BBQ 980г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "980г",
+          "weightGrams": 980,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 2,
+            "nativeNonemptyLine": 8
+          }
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА кусок 100г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 3,
+            "nativeNonemptyLine": 9
+          }
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА 815г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "815г",
+          "weightGrams": 815,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 4,
+            "nativeNonemptyLine": 10
+          }
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "115г",
+          "weightGrams": 115,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 5,
+            "nativeNonemptyLine": 11
+          }
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "950г",
+          "weightGrams": 950,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 6,
+            "nativeNonemptyLine": 12
+          }
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 7,
+            "nativeNonemptyLine": 13
+          }
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ 920г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "920г",
+          "weightGrams": 920,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 8,
+            "nativeNonemptyLine": 14
+          }
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 9,
+            "nativeNonemptyLine": 15
+          }
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "835г",
+          "weightGrams": 835,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 10,
+            "nativeNonemptyLine": 16
+          }
+        },
+        {
+          "nameRaw": "Пицца Том ям кусок 112г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "112г",
+          "weightGrams": 112,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 11,
+            "nativeNonemptyLine": 17
+          }
+        },
+        {
+          "nameRaw": "Пицца Том ям 900г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "900г",
+          "weightGrams": 900,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 12,
+            "nativeNonemptyLine": 18
+          }
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 13,
+            "nativeNonemptyLine": 19
+          }
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО 880г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "880г",
+          "weightGrams": 880,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 14,
+            "nativeNonemptyLine": 20
+          }
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ кусок 110г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 15,
+            "nativeNonemptyLine": 21
+          }
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ 910г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "910г",
+          "weightGrams": 910,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 16,
+            "nativeNonemptyLine": 22
+          }
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "998г",
+          "weightGrams": 998,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 17,
+            "nativeNonemptyLine": 23
+          }
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+          "category": "ПИЦЦА",
+          "plu": null,
+          "weightRaw": "123г",
+          "weightGrams": 123,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 18,
+            "nativeNonemptyLine": 24
+          }
+        },
+        {
+          "nameRaw": "Сет Мини ролл с огурцом + мини ролл с форелью 122г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "122г",
+          "weightGrams": 122,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 1,
+            "nativeNonemptyLine": 27
+          }
+        },
+        {
+          "nameRaw": "Сет Филадельфия лайт + Снежная калифорния 200г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 2,
+            "nativeNonemptyLine": 28
+          }
+        },
+        {
+          "nameRaw": "Сет Лайт 195г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "195г",
+          "weightGrams": 195,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 3,
+            "nativeNonemptyLine": 29
+          }
+        },
+        {
+          "nameRaw": "Сет Филадельфия + Снежная Калифорния 215г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "215г",
+          "weightGrams": 215,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 4,
+            "nativeNonemptyLine": 30
+          }
+        },
+        {
+          "nameRaw": "Сет Фукуи 400г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "400г",
+          "weightGrams": 400,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 5,
+            "nativeNonemptyLine": 31
+          }
+        },
+        {
+          "nameRaw": "Сет НА ДВОИХ 515г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "515г",
+          "weightGrams": 515,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 6,
+            "nativeNonemptyLine": 32
+          }
+        },
+        {
+          "nameRaw": "Сет СУМО 365г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "365г",
+          "weightGrams": 365,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 7,
+            "nativeNonemptyLine": 33
+          }
+        },
+        {
+          "nameRaw": "Сет №1 610г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "610г",
+          "weightGrams": 610,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 8,
+            "nativeNonemptyLine": 34
+          }
+        },
+        {
+          "nameRaw": "МЛ Сет №2 922г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "922г",
+          "weightGrams": 922,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 9,
+            "nativeNonemptyLine": 35
+          }
+        },
+        {
+          "nameRaw": "Сет Премиум 810г",
+          "category": "СЕТЫ",
+          "plu": null,
+          "weightRaw": "810г",
+          "weightGrams": 810,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 10,
+            "nativeNonemptyLine": 36
+          }
+        },
+        {
+          "nameRaw": "Чикенбургер с хрустящим беконом 160г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "160г",
+          "weightGrams": 160,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 1,
+            "nativeNonemptyLine": 39
+          }
+        },
+        {
+          "nameRaw": "Япо буррито сурими 200г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 2,
+            "nativeNonemptyLine": 40
+          }
+        },
+        {
+          "nameRaw": "МЛ Боул рисом мяса кур.зап.соус.сп. 230г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "230г",
+          "weightGrams": 230,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 3,
+            "nativeNonemptyLine": 41
+          }
+        },
+        {
+          "nameRaw": "Бургер гриль с сыром 200г",
+          "category": "ПРОЧЕЕ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 4,
+            "nativeNonemptyLine": 42
+          }
+        },
+        {
+          "nameRaw": "Шаурма мини 170г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "170г",
+          "weightGrams": 170,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 1,
+            "nativeNonemptyLine": 45
+          }
+        },
+        {
+          "nameRaw": "Шаурма 220г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "220г",
+          "weightGrams": 220,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 2,
+            "nativeNonemptyLine": 46
+          }
+        },
+        {
+          "nameRaw": "МЛ Шаурма острая с халапеньо 216г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "216г",
+          "weightGrams": 216,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 3,
+            "nativeNonemptyLine": 47
+          }
+        },
+        {
+          "nameRaw": "МЛ Шаурма сырная с чеддером 216г",
+          "category": "ШАУРМА",
+          "plu": null,
+          "weightRaw": "216г",
+          "weightGrams": 216,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 4,
+            "nativeNonemptyLine": 48
+          }
+        },
+        {
+          "nameRaw": "Мини ролл с огурцом 110г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "110г",
+          "weightGrams": 110,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 1,
+            "nativeNonemptyLine": 51
+          }
+        },
+        {
+          "nameRaw": "Ролл Самурай 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 2,
+            "nativeNonemptyLine": 52
+          }
+        },
+        {
+          "nameRaw": "Ролл Осака 200г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "200г",
+          "weightGrams": 200,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 3,
+            "nativeNonemptyLine": 53
+          }
+        },
+        {
+          "nameRaw": "Ролл ОКИНАВА 170г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "170г",
+          "weightGrams": 170,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 4,
+            "nativeNonemptyLine": 54
+          }
+        },
+        {
+          "nameRaw": "Ролл Сяке Маки 155г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "155г",
+          "weightGrams": 155,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 5,
+            "nativeNonemptyLine": 55
+          }
+        },
+        {
+          "nameRaw": "Ролл Снежная Калифорния 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 6,
+            "nativeNonemptyLine": 56
+          }
+        },
+        {
+          "nameRaw": "Ролл Дракон Лайт 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 7,
+            "nativeNonemptyLine": 57
+          }
+        },
+        {
+          "nameRaw": "Ролл Филадельфия Лайт 185г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "185г",
+          "weightGrams": 185,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 8,
+            "nativeNonemptyLine": 58
+          }
+        },
+        {
+          "nameRaw": "Ролл Дракон 190г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "190г",
+          "weightGrams": 190,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 9,
+            "nativeNonemptyLine": 59
+          }
+        },
+        {
+          "nameRaw": "Ролл Филадельфия 215г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "215г",
+          "weightGrams": 215,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": true,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 10,
+            "nativeNonemptyLine": 60
+          }
+        },
+        {
+          "nameRaw": "Ролл с креветкой спайси и соусом унаги 226г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "226г",
+          "weightGrams": 226,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 11,
+            "nativeNonemptyLine": 61
+          }
+        },
+        {
+          "nameRaw": "Япо-буррито с креветкой спайси 208г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "208г",
+          "weightGrams": 208,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 12,
+            "nativeNonemptyLine": 62
+          }
+        },
+        {
+          "nameRaw": "Фреш ролл с форелью спайси 230г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "230г",
+          "weightGrams": 230,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 13,
+            "nativeNonemptyLine": 63
+          }
+        },
+        {
+          "nameRaw": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "155г",
+          "weightGrams": 155,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 14,
+            "nativeNonemptyLine": 64
+          }
+        },
+        {
+          "nameRaw": "Ролл запеченный с огурцом 250г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "250г",
+          "weightGrams": 250,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 15,
+            "nativeNonemptyLine": 65
+          }
+        },
+        {
+          "nameRaw": "Ролл Калифорния запеченный 246г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "246г",
+          "weightGrams": 246,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 16,
+            "nativeNonemptyLine": 66
+          }
+        },
+        {
+          "nameRaw": "Лава ролл с филе форели слабосоленым 250г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "250г",
+          "weightGrams": 250,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 17,
+            "nativeNonemptyLine": 67
+          }
+        },
+        {
+          "nameRaw": "Лава ролл с креветкой ванамей 250г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "250г",
+          "weightGrams": 250,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 18,
+            "nativeNonemptyLine": 68
+          }
+        },
+        {
+          "nameRaw": "Ролл с креветкой ванамей и соусом манго 212г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "212г",
+          "weightGrams": 212,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 19,
+            "nativeNonemptyLine": 69
+          }
+        },
+        {
+          "nameRaw": "Ролл с филе форели и соусом манго 194г",
+          "category": "РОЛЛЫ",
+          "plu": null,
+          "weightRaw": "194г",
+          "weightGrams": 194,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 20,
+            "nativeNonemptyLine": 70
+          }
+        },
+        {
+          "nameRaw": "Онигири с креветкой ванамей и сурими спайс 100г",
+          "category": "ОНИГИРИ",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ОНИГИРИ",
+            "row": 1,
+            "nativeNonemptyLine": 73
+          }
+        },
+        {
+          "nameRaw": "Онигири с филе форели слабосоленым спайс 100г",
+          "category": "ОНИГИРИ",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ОНИГИРИ",
+            "row": 2,
+            "nativeNonemptyLine": 74
+          }
+        },
+        {
+          "nameRaw": "СП WIKE Соус соевый",
+          "category": "СОУСЫ",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СОУСЫ",
+            "row": 1,
+            "nativeNonemptyLine": 77
+          }
+        },
+        {
+          "nameRaw": "СП WIKE Имбирь маринованный",
+          "category": "СОУСЫ",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СОУСЫ",
+            "row": 2,
+            "nativeNonemptyLine": 78
+          }
+        },
+        {
+          "nameRaw": "МЛ Наггетсы куриные жареные 100г",
+          "category": "ФРИТЮР",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ФРИТЮР",
+            "row": 1,
+            "nativeNonemptyLine": 81
+          }
+        },
+        {
+          "nameRaw": "МЛ Картофель фри 100г",
+          "category": "ФРИТЮР",
+          "plu": null,
+          "weightRaw": "100г",
+          "weightGrams": 100,
+          "weightMeaning": "COMMERCIAL_TITLE_MASS",
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ФРИТЮР",
+            "row": 2,
+            "nativeNonemptyLine": 82
+          }
+        },
+        {
+          "nameRaw": "Сырные палочки",
+          "category": "ФРИТЮР",
+          "plu": null,
+          "weightRaw": null,
+          "weightGrams": null,
+          "weightMeaning": null,
+          "visuallyHighlighted": false,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ФРИТЮР",
+            "row": 3,
+            "nativeNonemptyLine": 83
+          }
+        }
+      ]
+    }
+  ],
+  "cumulative": {
+    "lowIncludedInBase": true,
+    "baseIncludedInHigh": true,
+    "baseAdditions": [
+      "Бургер гриль с сыром 200г",
+      "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+      "Лава ролл с филе форели слабосоленым 250г",
+      "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+      "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+      "МЛ Шаурма острая с халапеньо 216г",
+      "МЛ Шаурма сырная с чеддером 216г",
+      "Пицца АЛЬФРЕДО 880г",
+      "Пицца АЛЬФРЕДО кусок 110г",
+      "Пицца МЯСНАЯ 910г",
+      "Пицца МЯСНАЯ кусок 110г",
+      "Ролл Калифорния запеченный 246г",
+      "Ролл запеченный с огурцом 250г",
+      "Сет СУМО 365г",
+      "Сет №1 610г"
+    ],
+    "highAdditions": [
+      "Лава ролл с креветкой ванамей 250г",
+      "МЛ Картофель фри 100г",
+      "МЛ Наггетсы куриные жареные 100г",
+      "МЛ Сет №2 922г",
+      "Ролл с креветкой ванамей и соусом манго 212г",
+      "Ролл с филе форели и соусом манго 194г",
+      "Сет Премиум 810г",
+      "Сырные палочки"
+    ]
+  },
+  "scope": {
+    "storeAssignments": null,
+    "addressProgram": null,
+    "printedPlu": false,
+    "highlightMeaning": null,
+    "sourceAuthority": "ASSORTMENT_GUIDE_DERIVED_FROM_CLUSTERING_TABLE"
+  }
+}

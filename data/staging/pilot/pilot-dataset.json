@@ -1,0 +1,1313 @@
+{
+  "formatVersion": 1,
+  "classification": "DEVELOPMENT_ONLY",
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "products": [
+    {
+      "id": "sku:4130566",
+      "plu": "4130566",
+      "name": "СП WIKE Соус соевый",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:4130670",
+      "plu": "4130670",
+      "name": "СП WIKE  Имбирь маринованный",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037889",
+      "plu": "78037889",
+      "name": "Пицца BBQ 980г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037890",
+      "plu": "78037890",
+      "name": "Пицца BBQ кусок 120г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037891",
+      "plu": "78037891",
+      "name": "Пицца АЛЬФРЕДО 880г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037892",
+      "plu": "78037892",
+      "name": "Пицца АЛЬФРЕДО кусок 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037893",
+      "plu": "78037893",
+      "name": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037894",
+      "plu": "78037894",
+      "name": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037897",
+      "plu": "78037897",
+      "name": "Пицца МАРГАРИТА 815г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037898",
+      "plu": "78037898",
+      "name": "Пицца МАРГАРИТА кусок 100г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037899",
+      "plu": "78037899",
+      "name": "Пицца МЯСНАЯ 910г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037900",
+      "plu": "78037900",
+      "name": "Пицца МЯСНАЯ кусок 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037901",
+      "plu": "78037901",
+      "name": "Пицца ПЕППЕРОНИ 920г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037902",
+      "plu": "78037902",
+      "name": "Пицца ПЕППЕРОНИ кусок 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037903",
+      "plu": "78037903",
+      "name": "Пицца ЧЕТЫРЕ СЫРА 835г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037904",
+      "plu": "78037904",
+      "name": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037927",
+      "plu": "78037927",
+      "name": "Шаверма мини 170г",
+      "identityType": "SHAVERMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037928",
+      "plu": "78037928",
+      "name": "Шаурма мини 170г",
+      "identityType": "SHAWARMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037929",
+      "plu": "78037929",
+      "name": "Шаверма 220г",
+      "identityType": "SHAVERMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037930",
+      "plu": "78037930",
+      "name": "Шаурма 220г",
+      "identityType": "SHAWARMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037933",
+      "plu": "78037933",
+      "name": "Бургер гриль с сыром 200г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037934",
+      "plu": "78037934",
+      "name": "Чикенбургер с хрустящим беконом 160г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037976",
+      "plu": "78037976",
+      "name": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037977",
+      "plu": "78037977",
+      "name": "Лава ролл с креветкой ванамей очищенной вареной 250г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037978",
+      "plu": "78037978",
+      "name": "Лава ролл с филе форели слабосоленым 250г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037979",
+      "plu": "78037979",
+      "name": "Мини ролл с филе форели",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78037980",
+      "plu": "78037980",
+      "name": "Мини ролл с огурцом 110г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038009",
+      "plu": "78038009",
+      "name": "Ролл Филадельфия",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038010",
+      "plu": "78038010",
+      "name": "Ролл Филадельфия Лайт 185г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038011",
+      "plu": "78038011",
+      "name": "Ролл Снежная Калифорния 190г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038012",
+      "plu": "78038012",
+      "name": "Ролл Дракон",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038015",
+      "plu": "78038015",
+      "name": "Ролл Дракон Лайт 190г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038016",
+      "plu": "78038016",
+      "name": "Ролл с креветкой ванамей очищенной вареной и соусом манго 212г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038017",
+      "plu": "78038017",
+      "name": "Ролл запеченный с огурцом 250г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038018",
+      "plu": "78038018",
+      "name": "Ролл Калифорния запеченный 246г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038019",
+      "plu": "78038019",
+      "name": "Ролл с филе форели слабосоленым и соусом манго 194г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038020",
+      "plu": "78038020",
+      "name": "Ролл Сяке Маки 155г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038047",
+      "plu": "78038047",
+      "name": "Ролл ОКИНАВА 170г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038048",
+      "plu": "78038048",
+      "name": "Ролл Осака 200г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038051",
+      "plu": "78038051",
+      "name": "Ролл Самурай 190г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038075",
+      "plu": "78038075",
+      "name": "Онигири с креветкой ванамей очищенной вареной и сурими спайс 100г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038076",
+      "plu": "78038076",
+      "name": "Онигири с филе форели слабосоленым спайс 100г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038077",
+      "plu": "78038077",
+      "name": "Япо буррито сурими 200г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038078",
+      "plu": "78038078",
+      "name": "Сет Ролл Филадельфия и Ролл Снежная Калифорния 215г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038079",
+      "plu": "78038079",
+      "name": "Сет Ролл филадельфия лайт и Ролл снежная калифорния 200г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038080",
+      "plu": "78038080",
+      "name": "Сет НА ДВОИХ 515г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038081",
+      "plu": "78038081",
+      "name": "Сет №1 610г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038082",
+      "plu": "78038082",
+      "name": "Сет СУМО 365г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038123",
+      "plu": "78038123",
+      "name": "Сет Мини ролл с огурцом и мини ролл с филе форели слабосоленым 122г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038129",
+      "plu": "78038129",
+      "name": "Сет Лайт 195г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038131",
+      "plu": "78038131",
+      "name": "Сет Премиум 810г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038132",
+      "plu": "78038132",
+      "name": "Сет Фукуи 400г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038274",
+      "plu": "78038274",
+      "name": "Клаб сэндвич с индейкой и томатами 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038275",
+      "plu": "78038275",
+      "name": "Клаб сэндвич с курицей и моцареллой 115г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038276",
+      "plu": "78038276",
+      "name": "Клаб сэндвич с курицей, пепперони и ветчиной 120г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038277",
+      "plu": "78038277",
+      "name": "Клаб сэндвич с тунцом и свежими огурцами 104г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038314",
+      "plu": "78038314",
+      "name": "Сырные палочки",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038426",
+      "plu": "78038426",
+      "name": "МЛ Наггетсы куриные жареные 100г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038428",
+      "plu": "78038428",
+      "name": "МЛ Картофель фри 100г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038429",
+      "plu": "78038429",
+      "name": "МЛ К-пицца бургер 192г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038430",
+      "plu": "78038430",
+      "name": "МЛ К-пицца мясная гриль 192г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038431",
+      "plu": "78038431",
+      "name": "МЛ К-пицца пепперони барбекю",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78038514",
+      "plu": "78038514",
+      "name": "МЛ Боул рисом мяса кур.зап.соус.сп.230г",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039344",
+      "plu": "78039344",
+      "name": "Ролл с креветкой спайси и соусом унаги 226 гр",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039345",
+      "plu": "78039345",
+      "name": "Япо-буррито с креветкой спайси 208 гр",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039346",
+      "plu": "78039346",
+      "name": "Фреш ролл с форелью спайси 230 гр",
+      "identityType": "SALES_PRODUCT",
+      "recipeStatus": "UNMATCHED",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039348",
+      "plu": "78039348",
+      "name": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039349",
+      "plu": "78039349",
+      "name": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039432",
+      "plu": "78039432",
+      "name": "Пицца Том ям 900г",
+      "identityType": "WHOLE_PRODUCT",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039478",
+      "plu": "78039478",
+      "name": "МЛ Шаурма сырная с чеддером 216г",
+      "identityType": "SHAWARMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039479",
+      "plu": "78039479",
+      "name": "МЛ Шаурма острая с халапеньо 216г",
+      "identityType": "SHAWARMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039480",
+      "plu": "78039480",
+      "name": "МЛ Шаверма сырная с чеддером 216г",
+      "identityType": "SHAVERMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039481",
+      "plu": "78039481",
+      "name": "МЛ Шаверма острая с халапеньо 216г",
+      "identityType": "SHAVERMA",
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039484",
+      "plu": "78039484",
+      "name": "Пицца Том ям кусок 112г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    },
+    {
+      "id": "sku:78039674",
+      "plu": "78039674",
+      "name": "МЛ Сет №2 922г",
+      "identityType": "SET",
+      "recipeStatus": "CANDIDATE_MATCH",
+      "operationalRecipeAvailable": false
+    }
+  ],
+  "recipeIndex": [
+    {
+      "id": "pz-pepperoni",
+      "name": "Пицца Пепперони",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-ham",
+      "name": "Пицца Ветчина-грибы",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-meat",
+      "name": "Пицца Мясная",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-alfredo",
+      "name": "Пицца Альфредо",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-mexican",
+      "name": "Пицца Мексиканская",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-bbq",
+      "name": "Пицца Барбекю",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-margarita",
+      "name": "Пицца Маргарита",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-4cheese",
+      "name": "Пицца Четыре сыра",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "pz-tomyam",
+      "name": "Пицца Том Ям",
+      "categoryId": "pizza",
+      "tabId": "r"
+    },
+    {
+      "id": "k-burger",
+      "name": "К-пицца бургер",
+      "categoryId": "pizza",
+      "tabId": "k"
+    },
+    {
+      "id": "k-grill",
+      "name": "К-пицца мясная гриль",
+      "categoryId": "pizza",
+      "tabId": "k"
+    },
+    {
+      "id": "k-pepbbq",
+      "name": "К-пицца пепперони барбекю",
+      "categoryId": "pizza",
+      "tabId": "k"
+    },
+    {
+      "id": "pf-dough",
+      "name": "Тесто для пиццы — замес",
+      "categoryId": "pizza",
+      "tabId": "pf"
+    },
+    {
+      "id": "bg-cheese",
+      "name": "Бургер-гриль с сыром",
+      "categoryId": "burgers",
+      "tabId": "r"
+    },
+    {
+      "id": "bg-chicken",
+      "name": "Чикенбургер с хрустящим беконом",
+      "categoryId": "burgers",
+      "tabId": "r"
+    },
+    {
+      "id": "pf-beef-oven",
+      "name": "Котлета из говядины — пицца-печь",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-beef-combi",
+      "name": "Котлета из говядины — пароконвектомат",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-chick-oven",
+      "name": "Котлета из курицы — пицца-печь",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-chick-combi",
+      "name": "Котлета из курицы — пароконвектомат",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-reheat-oven",
+      "name": "Подогрев котлеты — пицца-печь",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-reheat-grill",
+      "name": "Подогрев котлеты — пресс-гриль",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-bun",
+      "name": "Булочка для гамбургера — пресс-гриль",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-tomato",
+      "name": "Помидоры ПФ",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-onion",
+      "name": "Лук красный ПФ",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-pickle",
+      "name": "Огурец маринованный ПФ",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-bacon",
+      "name": "Бекон жареный ПФ",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-iceberg",
+      "name": "Салат Айсберг ПФ (рваный)",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "pf-cream",
+      "name": "Сливочный соус ПФ",
+      "categoryId": "burgers",
+      "tabId": "pf"
+    },
+    {
+      "id": "sw-chicken",
+      "name": "Шаурма/шаверма с курицей",
+      "categoryId": "shawarma",
+      "tabId": "r"
+    },
+    {
+      "id": "sw-mini",
+      "name": "Шаурма/шаверма мини",
+      "categoryId": "shawarma",
+      "tabId": "r"
+    },
+    {
+      "id": "sw-spicy",
+      "name": "Шаурма/шаверма острая с халапеньо",
+      "categoryId": "shawarma",
+      "tabId": "r"
+    },
+    {
+      "id": "sw-cheese",
+      "name": "Шаурма/шаверма сырная с чеддером",
+      "categoryId": "shawarma",
+      "tabId": "r"
+    },
+    {
+      "id": "sh-chicken",
+      "name": "Курица для шаурмы — нарезка",
+      "categoryId": "shawarma",
+      "tabId": "pf"
+    },
+    {
+      "id": "sh-jalapeno",
+      "name": "Перец халапеньо — нарезка",
+      "categoryId": "shawarma",
+      "tabId": "pf"
+    },
+    {
+      "id": "sh-cabbage",
+      "name": "Капуста для шаурмы — нарезка",
+      "categoryId": "shawarma",
+      "tabId": "pf"
+    },
+    {
+      "id": "sh-cucumber",
+      "name": "Огурец для шаурмы — нарезка",
+      "categoryId": "shawarma",
+      "tabId": "pf"
+    },
+    {
+      "id": "sh-bbq",
+      "name": "Соус Майонезный с BBQ",
+      "categoryId": "shawarma",
+      "tabId": "pf"
+    },
+    {
+      "id": "sh-spicy",
+      "name": "Соус «Спайси» ПФ (шаурма)",
+      "categoryId": "shawarma",
+      "tabId": "pf"
+    },
+    {
+      "id": "sand-tuna",
+      "name": "Клаб сэндвич с тунцом и свежими огурцами",
+      "categoryId": "sandwiches",
+      "tabId": "r"
+    },
+    {
+      "id": "sand-turkey",
+      "name": "Клаб сэндвич с индейкой и томатами",
+      "categoryId": "sandwiches",
+      "tabId": "r"
+    },
+    {
+      "id": "sand-chick-pep",
+      "name": "Клаб сэндвич с курицей, пепперони и ветчиной",
+      "categoryId": "sandwiches",
+      "tabId": "r"
+    },
+    {
+      "id": "sand-chick-moz",
+      "name": "Клаб сэндвич с курицей и моцареллой",
+      "categoryId": "sandwiches",
+      "tabId": "r"
+    },
+    {
+      "id": "bowl-chicken",
+      "name": "Боул с рисом, курицей и соусом спайси",
+      "categoryId": "bowls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-mini-trout",
+      "name": "Мини ролл с филе форели",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-mini-cuc",
+      "name": "Мини ролл с огурцом",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-gunkan",
+      "name": "Гунканы с сурими",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-phil",
+      "name": "Ролл «Филадельфия»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-phil-light",
+      "name": "Ролл «Филадельфия лайт»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-mango",
+      "name": "Ролл с филе форели и соусом манго",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-dragon",
+      "name": "Ролл «Дракон»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-dragon-light",
+      "name": "Ролл «Дракон лайт»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-okinawa",
+      "name": "Ролл «Окинава»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-snow-cal",
+      "name": "Ролл «Снежная Калифорния»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-cal-spicy",
+      "name": "Ролл «Калифорния спайси»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-samurai",
+      "name": "Ролл «Самурай»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-osaka",
+      "name": "Ролл «Осака»",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-lava-shrimp",
+      "name": "Лава ролл с креветкой",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "rl-lava-trout",
+      "name": "Лава ролл с филе форели",
+      "categoryId": "rolls",
+      "tabId": "r"
+    },
+    {
+      "id": "bk-sake",
+      "name": "Ролл «Сяке Маки» (запечённый)",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "bk-chicken",
+      "name": "Ролл «Чикен» (запечённый)",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "bk-cucumber",
+      "name": "Ролл «Запечённый с огурцом»",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "bk-california",
+      "name": "Ролл «Запечённая Калифорния»",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "bk-crab",
+      "name": "Ролл «Запечённый снежный краб»",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "bk-eel",
+      "name": "Ролл «Запечённый с угрем»",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "bk-trout",
+      "name": "Ролл «Запечённый с филе форели»",
+      "categoryId": "rolls",
+      "tabId": "bake"
+    },
+    {
+      "id": "rp-rice",
+      "name": "Рис для роллов — приготовление",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-wasabi",
+      "name": "Васаби ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-wasabi-mayo",
+      "name": "Соус «Майонезный васаби» ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-spicy",
+      "name": "Соус «Спайси» ПФ (роллы)",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-mango",
+      "name": "Соус «Манго» ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-lava",
+      "name": "Соус «Лава» ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-cuc-sushi",
+      "name": "Огурец для суши без сердцевины ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-cuc-onigiri",
+      "name": "Огурец для онигири ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-cuc-slice",
+      "name": "Огурец слайс без сердцевины ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-iceberg",
+      "name": "Салат «Айсберг» ПФ (соломка)",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-crab-mayo",
+      "name": "Крабовый микс с майонезом ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-crab-spicy",
+      "name": "Крабовый микс спайси ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-crab-shrimp",
+      "name": "Крабовый микс с креветкой спайси ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-shrimp-spicy",
+      "name": "Замес с креветкой спайси ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-bake-sauce",
+      "name": "Майонезный соус для запекания ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-mix-california",
+      "name": "Замес «Запечённая Калифорния» ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-mix-trout",
+      "name": "Замес «Запечённая форель» ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "rp-mix-eel",
+      "name": "Замес «Запечённый угорь» ПФ",
+      "categoryId": "rolls",
+      "tabId": "pf"
+    },
+    {
+      "id": "on-shrimp-surimi",
+      "name": "Онигири с креветкой и сурими спайс",
+      "categoryId": "sushi",
+      "tabId": "onigiri"
+    },
+    {
+      "id": "on-trout",
+      "name": "Онигири с филе форели спайс",
+      "categoryId": "sushi",
+      "tabId": "onigiri"
+    },
+    {
+      "id": "on-shrimp",
+      "name": "Онигири с креветкой спайс",
+      "categoryId": "sushi",
+      "tabId": "onigiri"
+    },
+    {
+      "id": "set-1",
+      "name": "Сет «№ 1»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-2",
+      "name": "Сет «№ 2»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-duo",
+      "name": "Сет «На двоих»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-sumo",
+      "name": "Сет «Сумо»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-premium",
+      "name": "Сет «Премиум»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-fukui",
+      "name": "Сет «Фукуи»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-hiogo",
+      "name": "Сет «Хиого»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-mini-mix",
+      "name": "Сет «Мини ролл с огурцом + мини ролл с филе форели»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-light",
+      "name": "Сет «Лайт»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-phil-light-cal",
+      "name": "Сет «Филадельфия Лайт + Снежная Калифорния»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "set-phil-cal",
+      "name": "Сет «Филадельфия + Снежная Калифорния»",
+      "categoryId": "sushi",
+      "tabId": "sets"
+    },
+    {
+      "id": "bur-shrimp",
+      "name": "Япо буррито с креветкой спайси",
+      "categoryId": "sushi",
+      "tabId": "burrito"
+    },
+    {
+      "id": "bur-surimi",
+      "name": "Япо буррито сурими",
+      "categoryId": "sushi",
+      "tabId": "burrito"
+    }
+  ],
+  "categories": [
+    {
+      "id": "pizza",
+      "title": "Пицца",
+      "tabs": [
+        [
+          "r",
+          "Пиццы"
+        ],
+        [
+          "k",
+          "К-пицца"
+        ],
+        [
+          "pf",
+          "Тесто ПФ"
+        ]
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Бургеры",
+      "tabs": [
+        [
+          "r",
+          "Рецепты"
+        ],
+        [
+          "pf",
+          "Заготовки ПФ"
+        ]
+      ]
+    },
+    {
+      "id": "shawarma",
+      "title": "Шаурма · Шаверма",
+      "tabs": [
+        [
+          "r",
+          "Шаурма"
+        ],
+        [
+          "pf",
+          "Заготовки ПФ"
+        ]
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "title": "Сэндвичи КОК",
+      "tabs": [
+        [
+          "r",
+          "Сэндвичи"
+        ],
+        [
+          "info",
+          "Правила и полка"
+        ]
+      ]
+    },
+    {
+      "id": "bowls",
+      "title": "Боулы",
+      "tabs": [
+        [
+          "r",
+          "Рецепты"
+        ]
+      ]
+    },
+    {
+      "id": "rolls",
+      "title": "Роллы",
+      "tabs": [
+        [
+          "r",
+          "Роллы"
+        ],
+        [
+          "bake",
+          "Запечённые"
+        ],
+        [
+          "pf",
+          "Заготовки ПФ"
+        ]
+      ]
+    },
+    {
+      "id": "sushi",
+      "title": "Онигири · Сеты · Буррито",
+      "tabs": [
+        [
+          "onigiri",
+          "Онигири"
+        ],
+        [
+          "sets",
+          "Сеты"
+        ],
+        [
+          "burrito",
+          "Буррито"
+        ]
+      ]
+    }
+  ],
+  "operationalValues": [],
+  "approvedInstructions": []
+}

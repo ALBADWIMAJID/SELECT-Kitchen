@@ -1,0 +1,179 @@
+{
+  "audit_date": "2026-12-09",
+  "scope": "Independent source reconciliation was blocked by the absence of the workbook and PDFs. Internal findings compare separately traceable HTML datasets, rendering behavior and calculations. Filename codes from the brief remain candidates.",
+  "source_date_note": "HTML line 721 labels the factory dataset 2026-12-07. Underlying source-document approval dates are unknown.",
+  "definitions": {
+    "CONFLICT": "Observed discrepancy between recorded values, source sections, or rendered and described behavior.",
+    "UNVERIFIED": "Authority, scope, or outcome remains unverified.",
+    "CRITICAL": "Food-safety, holding, cooking or critical operational issue.",
+    "HIGH": "Ingredients, preparation, identity or PLU issue.",
+    "MEDIUM": "Weight, assortment or data consistency issue.",
+    "LOW": "Presentation or usability issue."
+  },
+  "conflicts": [
+    {
+      "id": "CF-01", "subject": "Перец халапеньо нарезанный п/ф", "plu": null, "field": "Shelf life after cutting",
+      "severity": "CRITICAL", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "367–369", "document_date": null, "value": "12 h at +2…+6 °C in the preparation card. The card explicitly mentions the table discrepancy."},
+        {"source": "pamyatka-povara (6).html", "locator": "688–689", "document_date": null, "value": "36 h at +2…+6 °C in the shelf table."},
+        {"source": "pamyatka-povara (6).html", "locator": "369, 689", "document_date": null, "value": "Both give 7 days for the separately described opened jar."}
+      ],
+      "impact": "Operators can see different holding limits for the same cut material.",
+      "verification_action": "Obtain the approved cut-jalapeño technical card and shelf standard. Have the food-safety owner confirm applicability, start event and approved labeling."
+    },
+    {
+      "id": "CF-02", "subject": "Заправленный рис для роллов", "plu": null, "field": "Holding mode and temperature",
+      "severity": "CRITICAL", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "509, 513–516", "document_date": null, "value": "Cooled dressed rice goes in a switched-off cooker or covered container. The card says 12 h and supplies no measured holding temperature."},
+        {"source": "pamyatka-povara (6).html", "locator": "689, 698, 970–973", "document_date": null, "value": "The shelf row says на подогреве for 12 h, while its r code renders +15…+25 °C. Shelf notes separately describe a rice cooker or thermos as the heating condition."}
+      ],
+      "impact": "The same ingredient appears to require incompatible holding procedures. The displayed condition adds a third cue for operators.",
+      "verification_action": "Have the food-safety owner confirm the holding mode, temperature or process controls, start event, and equipment scope against approved rice and shelf references."
+    },
+    {
+      "id": "CF-03", "subject": "Филе форели", "plu": null, "field": "Matched material identity and storage/defrost applicability",
+      "severity": "CRITICAL", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "415–417, 427–429", "document_date": null, "value": "Recipe ingredient is explicitly trout fillet."},
+        {"source": "pamyatka-povara (6).html", "locator": "684, 691, 709–711, 800–831, 895–903", "document_date": null, "value": "The alias maps филе форели to лосось. Fuzzy matching admits salmon and prepared mix rows. Routing maps trout text to df-fish, whose procedure is titled Лосось и угорь."}
+      ],
+      "impact": "The interface can present rules under a different material identity without proven applicability.",
+      "verification_action": "Obtain approved material-specific rules. Replace inferred operating links with explicit applicability verified by the food-safety owner."
+    },
+    {
+      "id": "CF-04", "subject": "К-пицца, тесто для пиццы", "plu": null, "field": "Dough portion and linked preparation card",
+      "severity": "HIGH", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "269, 273, 277", "document_date": null, "value": "Three К-пицца recipes each use 1 × 110 g dough portion."},
+        {"source": "pamyatka-povara (6).html", "locator": "282–288, 777, 804–810", "document_date": null, "value": "The 110 g ingredient links to pf-dough, which defines forming 600 g balls and contains no 110 g method."}
+      ],
+      "impact": "The available linked portioning instructions do not cover the recipe use.",
+      "verification_action": "Obtain the approved dough and К-пицца preparation rules and verify the link and portioning scope."
+    },
+    {
+      "id": "CF-05", "subject": "К-пицца бургер, огурец маринованный", "plu": null, "field": "Pickle cutting dimension",
+      "severity": "HIGH", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "269–270", "document_date": null, "value": "К-пицца бургер calls for 0.2–0.3 cm slices."},
+        {"source": "pamyatka-povara (6).html", "locator": "331–333, 770–788, 804–810", "document_date": null, "value": "The global link normalizes the ingredient onto a burger-prep card specifying 0.5 cm rings."}
+      ],
+      "impact": "Following the linked card can produce a different specification for К-пицца.",
+      "verification_action": "Have the recipe owner verify the distinct cuts and assign context-specific preparation IDs."
+    },
+    {
+      "id": "CF-06", "subject": "Клаб сэндвич с тунцом и свежими огурцами", "plu": null, "field": "Sauce identity and applicability of linked formulation",
+      "severity": "HIGH", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "387–389", "document_date": null, "value": "The sandwich ingredient is Соус майонезный для шапки п/ф, 40 g. No sauce formulation is given in the sandwich card."},
+        {"source": "pamyatka-povara (6).html", "locator": "567–570, 780, 804–810", "document_date": null, "value": "Global alias routes to Майонезный соус для запекания ПФ under rolls, which lists roe and two cheeses in addition to mayonnaise."}
+      ],
+      "impact": "An unverified recipe association can change the ingredient and allergen declaration.",
+      "verification_action": "Confirm the sauce identity, ingredients and allergen specification with the sandwich recipe and food-safety owners before carrying over the relationship."
+    },
+    {
+      "id": "CF-07", "subject": "Рис для роллов — приготовление", "plu": null, "field": "Displayed batch yield",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "509–516", "document_date": null, "value": "Selectors represent 1000–3000 g of dry rice. The recipe calls for measuring actual cooked rice for dressing."},
+        {"source": "pamyatka-povara (6).html", "locator": "975–989, 1570–1579", "document_date": null, "value": "The generic yield renderer labels the dry-rice input amount Выход. No explicit cooked yield is supplied."}
+      ],
+      "impact": "A displayed raw input can be mistaken for a cooked output quantity.",
+      "verification_action": "Label the selector as dry input. Use a distinct measured or approved cooked-output field."
+    },
+    {
+      "id": "CF-08", "subject": "Тесто для пиццы — замес", "plu": null, "field": "Input, output and remainder mass balance",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "283–284", "document_date": null, "value": {"ball_counts": [4, 6, 8, 10, 12, 14, 16], "input_g": [2524, 3780, 5048, 6304, 7572, 8830, 10096]}},
+        {"source": "pamyatka-povara (6).html", "locator": "285, 976–978", "document_date": null, "value": {"output_plus_remainder_g": [2529, 3793, 5058, 6322, 7587, 8851, 10104], "excess_g": [5, 13, 10, 18, 15, 21, 8]}}
+      ],
+      "impact": "The stored output and remainder exceed the listed input totals without a stated calculation or measurement basis.",
+      "verification_action": "Request the approved batch table and its stages, measurement basis, and tolerances. Preserve all original values until explained."
+    },
+    {
+      "id": "CF-09", "subject": "Сеты роллов", "plu": null, "field": "Set weight versus linked component-card weights",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "603–605, 611–613, 619–621, 630–631, 636–637", "document_date": null, "value": {"sets": ["№ 2", "Сумо", "Фукуи", "Лайт", "Филадельфия + Снежная Калифорния"], "card_weights_g": [922, 396, 374, 184, 202]}},
+        {"source": "pamyatka-povara (6).html", "locator": "415, 419, 427, 431, 443, 451, 491, 495, 499, 603–637", "document_date": null, "value": {"component_sums_g_before_condiments": [898, 393, 373, 178, 203]}},
+        {"source": "pamyatka-povara (6).html", "locator": "601–625", "document_date": null, "value": "The first seven sets separately mention 20 g ginger plus 10 g wasabi. Weight inclusion and set-specific component variations are unspecified."}
+      ],
+      "impact": "A linked component sum is insufficient to reconstruct the labeled set weight or the sales weight.",
+      "verification_action": "Obtain set technical cards and pick-list records. Confirm card component portions, garnish and packaging inclusion, and the weight stage."
+    },
+    {
+      "id": "CF-10", "subject": "Batch preparations with gram selectors", "plu": null, "field": "Nominal displayed yield versus sum of input rows",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "340–341, 377–382, 521–534, 563–580", "document_date": null, "value": "Twelve non-rice tables with gram selectors have at least one tier whose ingredient input sum differs from the selector value. For example, the BBQ mayonnaise input totals are 110, 548, and 1098 g."},
+        {"source": "pamyatka-povara (6).html", "locator": "377–378, 975–989", "document_date": null, "value": "The renderer labels the selector values as yield, e.g. 100, 500, and 1000 g for BBQ mayonnaise. Input totals may legitimately differ from output when stage or loss is documented."}
+      ],
+      "impact": "The current data cannot establish whether the numbers are nominal tiers, measured yields or a mass-balance error. Rice is tracked separately in CF-07.",
+      "verification_action": "Use tools/audit/inspect-legacy-data.cjs to reproduce the candidate rows. Obtain the approved tier tables, weight stages and any allowances before deriving quantities."
+    },
+    {
+      "id": "CF-11", "subject": "Крабовый микс с креветкой спайси ПФ", "plu": null, "field": "Portion basis by batch tier",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "559–562, 975–989", "document_date": null, "value": "Choices are 1, 3, 5 and 10 portions."},
+        {"source": "pamyatka-povara (6).html", "locator": "560", "document_date": null, "value": "Inputs total 50, 150, 264 and 528 g, respectively. Input per portion changes from 50 g to 52.8 g."}
+      ],
+      "impact": "The application cannot establish a single nominal portion weight or loss at all tiers.",
+      "verification_action": "Confirm whether the larger tiers intentionally include an allowance and obtain the authoritative portion mass."
+    },
+    {
+      "id": "CF-12", "subject": "Калькулятор заправки риса", "plu": null, "field": "Oil rounding at half-gram boundary",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "513", "document_date": null, "value": "The card says 9 g of oil per kg cooked rice. For 1500 g, the exact amount is 13.5 g."},
+        {"source": "pamyatka-povara (6).html", "locator": "1623–1628", "document_date": null, "value": "The browser displays 13 g because Math.round(1500 * 0.009) receives 13.499999999999998."}
+      ],
+      "impact": "The chosen numeric representation changes the displayed quantity at some rounding boundaries.",
+      "verification_action": "Confirm the grams and rounding policy, then test exact boundary calculations against the approved policy."
+    },
+    {
+      "id": "CF-13", "subject": "Мини ролл с филе форели и Мини ролл с огурцом", "plu": null, "field": "Recipe-card weight and quantified inputs",
+      "severity": "MEDIUM", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "415, 419", "document_date": null, "value": "Each nominal card weight is 110 g."},
+        {"source": "pamyatka-povara (6).html", "locator": "416–417, 420–421", "document_date": null, "value": "Two gram-denominated ingredients total 120 g in each card, with one nori sheet listed separately. Both procedures mention trimming edges."}
+      ],
+      "impact": "Nominal weight and pre-trim inputs describe potentially different stages. The weight basis and measured loss cannot be inferred.",
+      "verification_action": "Obtain technical and sales records for the two mini-rolls. Verify trim loss, finished output and sales-weight fields independently."
+    },
+    {
+      "id": "CF-14", "subject": "Бекон для пиццы", "plu": null, "field": "Ingredient state and preparation-link scope",
+      "severity": "HIGH", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "238–240, 272–274, 693", "document_date": null, "value": "Pizza cards name Бекон in slices and describe slicing or placing it. The pizza shelf row names Бекон."},
+        {"source": "pamyatka-povara (6).html", "locator": "334–336, 689, 770–788", "document_date": null, "value": "Both plain and fried bacon aliases open the same burger card Бекон жареный ПФ. The shelf table has a separate fried-bacon row."}
+      ],
+      "impact": "A global alias conflates two potentially distinct preparation states and their associated instructions.",
+      "verification_action": "Verify the approved ingredient state and preparation scope for each pizza use, then map product-specific links."
+    },
+    {
+      "id": "CF-15", "subject": "Онигири с филе форели спайс", "plu": null, "field": "Filling identity and linked formulation",
+      "severity": "HIGH", "evidence_status": "CONFLICT", "resolution_status": "OPEN_UNVERIFIED",
+      "values": [
+        {"source": "pamyatka-povara (6).html", "locator": "589–591", "document_date": null, "value": "The card names Замес форель спайси as its 16 g filling, with no formulation."},
+        {"source": "pamyatka-povara (6).html", "locator": "575–578, 785", "document_date": null, "value": "The alias opens Замес «Запечённая форель» ПФ, whose batch lists trout and mayonnaise sauce for baking without a named spicy component."}
+      ],
+      "impact": "The recipe can direct an operator to a differently named filling for another product scope.",
+      "verification_action": "Obtain the approved onigiri filling and verify whether the two names identify the same preparation."
+    }
+  ],
+  "external_checks": [
+    {"id": "XR-01", "subject": "Пицца Мексиканская, целая и кусок", "candidate_plu_labels": ["78039348", "78039349"], "evidence_status": "UNVERIFIED", "html_locator": "246–249", "html_evidence": "One 998 g card, with a divide-into-eight step and whole/slice storage note.", "missing_evidence": "Both cards and product pick list. Brief filenames alone cannot establish sales identity or portion weight."},
+    {"id": "XR-02", "subject": "Шаурма и Шаверма, отдельные продажи", "candidate_plu_labels": [], "evidence_status": "UNVERIFIED", "html_locator": "220, 346–361", "html_evidence": "Four combined-name finished recipes with no sales identifier fields.", "missing_evidence": "Technical records, assortment and pick list with exact product PLUs and scope."},
+    {"id": "XR-03", "subject": "Шаурма сырная и острая", "candidate_plu_labels": ["78039478", "78039479"], "evidence_status": "UNVERIFIED", "html_locator": "354–361", "html_evidence": "Two separate 216 g cards, differentiated ingredients and combined shawarma/shaverma names.", "missing_evidence": "Official technical cards, product identifiers, recipe matching and applicability."},
+    {"id": "XR-04", "subject": "Сэндвичи, выход сборки и вес продажи", "evidence_status": "UNVERIFIED", "html_locator": "387–406, 653–661", "html_evidence": "Cards list 208/220/240/230 g with two portions of approximately 104/110/120/115 g respectively. The operating guide says one triangle equals one portion.", "missing_evidence": "Pick-list or authorized PLU-specific sales weights and any actual measured yield."},
+    {"id": "XR-05", "subject": "Роллы, вес между источниками", "evidence_status": "UNVERIFIED", "html_locator": "415–506, 599–638", "html_evidence": "Several recipe and set weights are internally comparable. See CF-09 and CF-13 for limited arithmetic checks.", "missing_evidence": "Pick list, photo assortment, and scope-matched technical cards distinguishing output from sales weight."},
+    {"id": "XR-06", "subject": "К-пицца, уровни ассортимента", "evidence_status": "UNVERIFIED", "html_locator": "217–218, 267–279", "html_evidence": "UI tab with three records.", "missing_evidence": "Workbook and assortment PDF with explicit cluster/address-program scope."},
+    {"id": "XR-07", "subject": "Покрытие ассортимента и SKU", "evidence_status": "UNVERIFIED", "html_locator": "228–649, 671–677", "html_evidence": "99 recipe records containing route IDs. The 11 SAP-coded retail ingredients belong to a separate guide.", "missing_evidence": "Verified sales SKU master and assortment per applicable scope, needed for products with missing recipes and recipes without applicable PLUs."},
+    {"id": "XR-08", "subject": "Перец халапеньо, применимый срок", "evidence_status": "UNVERIFIED", "html_locator": "367–369, 689", "html_evidence": "CF-01 establishes an HTML discrepancy only.", "missing_evidence": "Approved cut-pepper card, shelf-life standard, amendment and store/product applicability."},
+    {"id": "XR-09", "subject": "Режимы приготовления и таймеры", "evidence_status": "UNVERIFIED", "html_locator": "198, 211, 270, 274, 278, 303–324, 348, 352, 356, 360, 1017–1024", "html_evidence": "Whole pizza, К-пицца, salamander, grill, and patty procedures use different scopes and times. Some inline timers represent the upper endpoint of a range or one side of a step.", "missing_evidence": "Approved equipment- and product-specific temperatures, durations, start events and timer semantics."},
+    {"id": "XR-10", "subject": "Перец зелёный сладкий зачищенный п/ф", "evidence_status": "UNVERIFIED", "html_locator": "247–248, 687", "html_evidence": "Mexican pizza lists green pepper strips and the shelf table lists cleaned sweet green pepper.", "missing_evidence": "Technical card establishing material stage, cutting specifications, weights, losses and applicability."}
+  ]
+}

@@ -1,0 +1,3760 @@
+{
+  "formatVersion": 1,
+  "workbookTiers": {
+    "low": [
+      {
+        "plu": "78037890",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 4,
+          "range": "A4:H4"
+        }
+      },
+      {
+        "plu": "78037889",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 5,
+          "range": "A5:H5"
+        }
+      },
+      {
+        "plu": "78037898",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 6,
+          "range": "A6:H6"
+        }
+      },
+      {
+        "plu": "78037897",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 7,
+          "range": "A7:H7"
+        }
+      },
+      {
+        "plu": "78037894",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 8,
+          "range": "A8:H8"
+        }
+      },
+      {
+        "plu": "78037893",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 9,
+          "range": "A9:H9"
+        }
+      },
+      {
+        "plu": "78037902",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 10,
+          "range": "A10:H10"
+        }
+      },
+      {
+        "plu": "78037901",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 11,
+          "range": "A11:H11"
+        }
+      },
+      {
+        "plu": "78037904",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 14,
+          "range": "A14:H14"
+        }
+      },
+      {
+        "plu": "78037903",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 15,
+          "range": "A15:H15"
+        }
+      },
+      {
+        "plu": "78037927",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 16,
+          "range": "A16:H16"
+        }
+      },
+      {
+        "plu": "78037929",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 17,
+          "range": "A17:H17"
+        }
+      },
+      {
+        "plu": "78037928",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 18,
+          "range": "A18:H18"
+        }
+      },
+      {
+        "plu": "78037930",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 19,
+          "range": "A19:H19"
+        }
+      },
+      {
+        "plu": "78037934",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 21,
+          "range": "A21:H21"
+        }
+      },
+      {
+        "plu": "78037980",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 22,
+          "range": "A22:H22"
+        }
+      },
+      {
+        "plu": "78038075",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 23,
+          "range": "A23:H23"
+        }
+      },
+      {
+        "plu": "78038076",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 24,
+          "range": "A24:H24"
+        }
+      },
+      {
+        "plu": "78038123",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 26,
+          "range": "A26:H26"
+        }
+      },
+      {
+        "plu": "78038077",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 27,
+          "range": "A27:H27"
+        }
+      },
+      {
+        "plu": "78038051",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 28,
+          "range": "A28:H28"
+        }
+      },
+      {
+        "plu": "78038048",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 30,
+          "range": "A30:H30"
+        }
+      },
+      {
+        "plu": "78038047",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 31,
+          "range": "A31:H31"
+        }
+      },
+      {
+        "plu": "78038020",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 33,
+          "range": "A33:H33"
+        }
+      },
+      {
+        "plu": "78038011",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 36,
+          "range": "A36:H36"
+        }
+      },
+      {
+        "plu": "78038015",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 37,
+          "range": "A37:H37"
+        }
+      },
+      {
+        "plu": "78038010",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 38,
+          "range": "A38:H38"
+        }
+      },
+      {
+        "plu": "78038079",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 39,
+          "range": "A39:H39"
+        }
+      },
+      {
+        "plu": "78038129",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 42,
+          "range": "A42:H42"
+        }
+      },
+      {
+        "plu": "78038078",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 45,
+          "range": "A45:H45"
+        }
+      },
+      {
+        "plu": "78038132",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 47,
+          "range": "A47:H47"
+        }
+      },
+      {
+        "plu": "78038080",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 50,
+          "range": "A50:H50"
+        }
+      },
+      {
+        "plu": "78038514",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 55,
+          "range": "A55:H55"
+        }
+      },
+      {
+        "plu": "4130566",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 56,
+          "range": "A56:H56"
+        }
+      },
+      {
+        "plu": "4130670",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 57,
+          "range": "A57:H57"
+        }
+      },
+      {
+        "plu": "78039344",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 61,
+          "range": "A61:H61"
+        }
+      },
+      {
+        "plu": "78039345",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 62,
+          "range": "A62:H62"
+        }
+      },
+      {
+        "plu": "78039346",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 63,
+          "range": "A63:H63"
+        }
+      },
+      {
+        "plu": "78039484",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 64,
+          "range": "A64:H64"
+        }
+      },
+      {
+        "plu": "78039432",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 65,
+          "range": "A65:H65"
+        }
+      }
+    ],
+    "base": [
+      {
+        "plu": "78037892",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 2,
+          "range": "A2:H2"
+        }
+      },
+      {
+        "plu": "78037891",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 3,
+          "range": "A3:H3"
+        }
+      },
+      {
+        "plu": "78037900",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 12,
+          "range": "A12:H12"
+        }
+      },
+      {
+        "plu": "78037899",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 13,
+          "range": "A13:H13"
+        }
+      },
+      {
+        "plu": "78037933",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 20,
+          "range": "A20:H20"
+        }
+      },
+      {
+        "plu": "78037976",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 25,
+          "range": "A25:H25"
+        }
+      },
+      {
+        "plu": "78038017",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 29,
+          "range": "A29:H29"
+        }
+      },
+      {
+        "plu": "78038018",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 32,
+          "range": "A32:H32"
+        }
+      },
+      {
+        "plu": "78037978",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 40,
+          "range": "A40:H40"
+        }
+      },
+      {
+        "plu": "78038082",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 46,
+          "range": "A46:H46"
+        }
+      },
+      {
+        "plu": "78038081",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 49,
+          "range": "A49:H49"
+        }
+      },
+      {
+        "plu": "78039481",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 66,
+          "range": "A66:H66"
+        }
+      },
+      {
+        "plu": "78039480",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 67,
+          "range": "A67:H67"
+        }
+      },
+      {
+        "plu": "78039479",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 68,
+          "range": "A68:H68"
+        }
+      },
+      {
+        "plu": "78039478",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 69,
+          "range": "A69:H69"
+        }
+      },
+      {
+        "plu": "78039348",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 70,
+          "range": "A70:H70"
+        }
+      },
+      {
+        "plu": "78039349",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 71,
+          "range": "A71:H71"
+        }
+      }
+    ],
+    "high": [
+      {
+        "plu": "78037977",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 34,
+          "range": "A34:H34"
+        }
+      },
+      {
+        "plu": "78038016",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 35,
+          "range": "A35:H35"
+        }
+      },
+      {
+        "plu": "78038019",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 41,
+          "range": "A41:H41"
+        }
+      },
+      {
+        "plu": "78039674",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 48,
+          "range": "A48:H48"
+        }
+      },
+      {
+        "plu": "78038131",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 51,
+          "range": "A51:H51"
+        }
+      },
+      {
+        "plu": "78038426",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 52,
+          "range": "A52:H52"
+        }
+      },
+      {
+        "plu": "78038428",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 53,
+          "range": "A53:H53"
+        }
+      },
+      {
+        "plu": "78038314",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 54,
+          "range": "A54:H54"
+        }
+      }
+    ],
+    "addressProgram": [
+      {
+        "plu": "78038429",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 58,
+          "range": "A58:H58"
+        }
+      },
+      {
+        "plu": "78038430",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 59,
+          "range": "A59:H59"
+        }
+      },
+      {
+        "plu": "78038431",
+        "locator": {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 60,
+          "range": "A60:H60"
+        }
+      }
+    ]
+  },
+  "guideTiers": {
+    "low": {
+      "declaredCount": 40,
+      "positions": [
+        {
+          "nameRaw": "Пицца BBQ кусок 120г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 1,
+            "nativeNonemptyLine": 7
+          },
+          "plu": "78037890",
+          "candidatePlus": [
+            "78037890"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца BBQ 980г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 2,
+            "nativeNonemptyLine": 8
+          },
+          "plu": "78037889",
+          "candidatePlus": [
+            "78037889"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА кусок 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 3,
+            "nativeNonemptyLine": 9
+          },
+          "plu": "78037898",
+          "candidatePlus": [
+            "78037898"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА 815г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 4,
+            "nativeNonemptyLine": 10
+          },
+          "plu": "78037897",
+          "candidatePlus": [
+            "78037897"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 5,
+            "nativeNonemptyLine": 11
+          },
+          "plu": "78037894",
+          "candidatePlus": [
+            "78037894"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 6,
+            "nativeNonemptyLine": 12
+          },
+          "plu": "78037893",
+          "candidatePlus": [
+            "78037893"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 7,
+            "nativeNonemptyLine": 13
+          },
+          "plu": "78037902",
+          "candidatePlus": [
+            "78037902"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ 920г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 8,
+            "nativeNonemptyLine": 14
+          },
+          "plu": "78037901",
+          "candidatePlus": [
+            "78037901"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 9,
+            "nativeNonemptyLine": 15
+          },
+          "plu": "78037904",
+          "candidatePlus": [
+            "78037904"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 10,
+            "nativeNonemptyLine": 16
+          },
+          "plu": "78037903",
+          "candidatePlus": [
+            "78037903"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца Том ям кусок 112г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 11,
+            "nativeNonemptyLine": 17
+          },
+          "plu": "78039484",
+          "candidatePlus": [
+            "78039484"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца Том ям 900г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПИЦЦА",
+            "row": 12,
+            "nativeNonemptyLine": 18
+          },
+          "plu": "78039432",
+          "candidatePlus": [
+            "78039432"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Мини ролл с огурцом + мини ролл с форелью 122г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 1,
+            "nativeNonemptyLine": 21
+          },
+          "plu": "78038123",
+          "candidatePlus": [
+            "78038123"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Филадельфия лайт + Снежная калифорния 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 2,
+            "nativeNonemptyLine": 22
+          },
+          "plu": "78038079",
+          "candidatePlus": [
+            "78038079"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Лайт 195г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 3,
+            "nativeNonemptyLine": 23
+          },
+          "plu": "78038129",
+          "candidatePlus": [
+            "78038129"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Филадельфия + Снежная Калифорния 215г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 4,
+            "nativeNonemptyLine": 24
+          },
+          "plu": "78038078",
+          "candidatePlus": [
+            "78038078"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Фукуи 400г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 5,
+            "nativeNonemptyLine": 25
+          },
+          "plu": "78038132",
+          "candidatePlus": [
+            "78038132"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет НА ДВОИХ 515г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СЕТЫ",
+            "row": 6,
+            "nativeNonemptyLine": 26
+          },
+          "plu": "78038080",
+          "candidatePlus": [
+            "78038080"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Чикенбургер с хрустящим беконом 160г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПРОЧЕЕ",
+            "row": 1,
+            "nativeNonemptyLine": 29
+          },
+          "plu": "78037934",
+          "candidatePlus": [
+            "78037934"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Япо буррито сурими 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПРОЧЕЕ",
+            "row": 2,
+            "nativeNonemptyLine": 30
+          },
+          "plu": "78038077",
+          "candidatePlus": [
+            "78038077"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Боул рисом мяса кур.зап.соус.сп. 230г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ПРОЧЕЕ",
+            "row": 3,
+            "nativeNonemptyLine": 31
+          },
+          "plu": "78038514",
+          "candidatePlus": [
+            "78038514"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Шаурма мини 170г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ШАУРМА",
+            "row": 1,
+            "nativeNonemptyLine": 34
+          },
+          "plu": "78037928",
+          "candidatePlus": [
+            "78037928"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Шаурма 220г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ШАУРМА",
+            "row": 2,
+            "nativeNonemptyLine": 35
+          },
+          "plu": "78037930",
+          "candidatePlus": [
+            "78037930"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Мини ролл с огурцом 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 1,
+            "nativeNonemptyLine": 38
+          },
+          "plu": "78037980",
+          "candidatePlus": [
+            "78037980"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Самурай 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 2,
+            "nativeNonemptyLine": 39
+          },
+          "plu": "78038051",
+          "candidatePlus": [
+            "78038051"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Осака 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 3,
+            "nativeNonemptyLine": 40
+          },
+          "plu": "78038048",
+          "candidatePlus": [
+            "78038048"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл ОКИНАВА 170г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 4,
+            "nativeNonemptyLine": 41
+          },
+          "plu": "78038047",
+          "candidatePlus": [
+            "78038047"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Сяке Маки 155г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 5,
+            "nativeNonemptyLine": 42
+          },
+          "plu": "78038020",
+          "candidatePlus": [
+            "78038020"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Снежная Калифорния 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 6,
+            "nativeNonemptyLine": 43
+          },
+          "plu": "78038011",
+          "candidatePlus": [
+            "78038011"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Дракон Лайт 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 7,
+            "nativeNonemptyLine": 44
+          },
+          "plu": "78038015",
+          "candidatePlus": [
+            "78038015"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Филадельфия Лайт 185г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 8,
+            "nativeNonemptyLine": 45
+          },
+          "plu": "78038010",
+          "candidatePlus": [
+            "78038010"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Дракон 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 9,
+            "nativeNonemptyLine": 46
+          },
+          "plu": "78038012",
+          "candidatePlus": [
+            "78038012"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Филадельфия 215г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 10,
+            "nativeNonemptyLine": 47
+          },
+          "plu": "78038009",
+          "candidatePlus": [
+            "78038009"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл с креветкой спайси и соусом унаги 226г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 11,
+            "nativeNonemptyLine": 48
+          },
+          "plu": "78039344",
+          "candidatePlus": [
+            "78039344"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Япо-буррито с креветкой спайси 208г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 12,
+            "nativeNonemptyLine": 49
+          },
+          "plu": "78039345",
+          "candidatePlus": [
+            "78039345"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Фреш ролл с форелью спайси 230г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "РОЛЛЫ",
+            "row": 13,
+            "nativeNonemptyLine": 50
+          },
+          "plu": "78039346",
+          "candidatePlus": [
+            "78039346"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Онигири с креветкой ванамей и сурими спайс 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ОНИГИРИ",
+            "row": 1,
+            "nativeNonemptyLine": 53
+          },
+          "plu": "78038075",
+          "candidatePlus": [
+            "78038075"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Онигири с филе форели слабосоленым спайс 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ОНИГИРИ",
+            "row": 2,
+            "nativeNonemptyLine": 54
+          },
+          "plu": "78038076",
+          "candidatePlus": [
+            "78038076"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "СП WIKE Соус соевый",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СОУСЫ",
+            "row": 1,
+            "nativeNonemptyLine": 57
+          },
+          "plu": "4130566",
+          "candidatePlus": [
+            "4130566"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "СП WIKE Имбирь маринованный",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "СОУСЫ",
+            "row": 2,
+            "nativeNonemptyLine": 58
+          },
+          "plu": "4130670",
+          "candidatePlus": [
+            "4130670"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        }
+      ]
+    },
+    "base": {
+      "declaredCount": 55,
+      "positions": [
+        {
+          "nameRaw": "Пицца BBQ кусок 120г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 1,
+            "nativeNonemptyLine": 7
+          },
+          "plu": "78037890",
+          "candidatePlus": [
+            "78037890"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца BBQ 980г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 2,
+            "nativeNonemptyLine": 8
+          },
+          "plu": "78037889",
+          "candidatePlus": [
+            "78037889"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА кусок 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 3,
+            "nativeNonemptyLine": 9
+          },
+          "plu": "78037898",
+          "candidatePlus": [
+            "78037898"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА 815г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 4,
+            "nativeNonemptyLine": 10
+          },
+          "plu": "78037897",
+          "candidatePlus": [
+            "78037897"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 5,
+            "nativeNonemptyLine": 11
+          },
+          "plu": "78037894",
+          "candidatePlus": [
+            "78037894"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 6,
+            "nativeNonemptyLine": 12
+          },
+          "plu": "78037893",
+          "candidatePlus": [
+            "78037893"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 7,
+            "nativeNonemptyLine": 13
+          },
+          "plu": "78037902",
+          "candidatePlus": [
+            "78037902"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ 920г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 8,
+            "nativeNonemptyLine": 14
+          },
+          "plu": "78037901",
+          "candidatePlus": [
+            "78037901"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 9,
+            "nativeNonemptyLine": 15
+          },
+          "plu": "78037904",
+          "candidatePlus": [
+            "78037904"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 10,
+            "nativeNonemptyLine": 16
+          },
+          "plu": "78037903",
+          "candidatePlus": [
+            "78037903"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца Том ям кусок 112г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 11,
+            "nativeNonemptyLine": 17
+          },
+          "plu": "78039484",
+          "candidatePlus": [
+            "78039484"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца Том ям 900г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 12,
+            "nativeNonemptyLine": 18
+          },
+          "plu": "78039432",
+          "candidatePlus": [
+            "78039432"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 13,
+            "nativeNonemptyLine": 19
+          },
+          "plu": "78037892",
+          "candidatePlus": [
+            "78037892"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО 880г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 14,
+            "nativeNonemptyLine": 20
+          },
+          "plu": "78037891",
+          "candidatePlus": [
+            "78037891"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 15,
+            "nativeNonemptyLine": 21
+          },
+          "plu": "78037900",
+          "candidatePlus": [
+            "78037900"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ 910г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 16,
+            "nativeNonemptyLine": 22
+          },
+          "plu": "78037899",
+          "candidatePlus": [
+            "78037899"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 17,
+            "nativeNonemptyLine": 23
+          },
+          "plu": "78039348",
+          "candidatePlus": [
+            "78039348"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПИЦЦА",
+            "row": 18,
+            "nativeNonemptyLine": 24
+          },
+          "plu": "78039349",
+          "candidatePlus": [
+            "78039349"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Мини ролл с огурцом + мини ролл с форелью 122г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 1,
+            "nativeNonemptyLine": 27
+          },
+          "plu": "78038123",
+          "candidatePlus": [
+            "78038123"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Филадельфия лайт + Снежная калифорния 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 2,
+            "nativeNonemptyLine": 28
+          },
+          "plu": "78038079",
+          "candidatePlus": [
+            "78038079"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Лайт 195г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 3,
+            "nativeNonemptyLine": 29
+          },
+          "plu": "78038129",
+          "candidatePlus": [
+            "78038129"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Филадельфия + Снежная Калифорния 215г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 4,
+            "nativeNonemptyLine": 30
+          },
+          "plu": "78038078",
+          "candidatePlus": [
+            "78038078"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Фукуи 400г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 5,
+            "nativeNonemptyLine": 31
+          },
+          "plu": "78038132",
+          "candidatePlus": [
+            "78038132"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет НА ДВОИХ 515г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 6,
+            "nativeNonemptyLine": 32
+          },
+          "plu": "78038080",
+          "candidatePlus": [
+            "78038080"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет СУМО 365г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 7,
+            "nativeNonemptyLine": 33
+          },
+          "plu": "78038082",
+          "candidatePlus": [
+            "78038082"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет №1 610г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СЕТЫ",
+            "row": 8,
+            "nativeNonemptyLine": 34
+          },
+          "plu": "78038081",
+          "candidatePlus": [
+            "78038081"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Чикенбургер с хрустящим беконом 160г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 1,
+            "nativeNonemptyLine": 37
+          },
+          "plu": "78037934",
+          "candidatePlus": [
+            "78037934"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Япо буррито сурими 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 2,
+            "nativeNonemptyLine": 38
+          },
+          "plu": "78038077",
+          "candidatePlus": [
+            "78038077"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Боул рисом мяса кур.зап.соус.сп. 230г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 3,
+            "nativeNonemptyLine": 39
+          },
+          "plu": "78038514",
+          "candidatePlus": [
+            "78038514"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Бургер гриль с сыром 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ПРОЧЕЕ",
+            "row": 4,
+            "nativeNonemptyLine": 40
+          },
+          "plu": "78037933",
+          "candidatePlus": [
+            "78037933"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Шаурма мини 170г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 1,
+            "nativeNonemptyLine": 43
+          },
+          "plu": "78037928",
+          "candidatePlus": [
+            "78037928"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Шаурма 220г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 2,
+            "nativeNonemptyLine": 44
+          },
+          "plu": "78037930",
+          "candidatePlus": [
+            "78037930"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Шаурма острая с халапеньо 216г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 3,
+            "nativeNonemptyLine": 45
+          },
+          "plu": "78039479",
+          "candidatePlus": [
+            "78039479"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Шаурма сырная с чеддером 216г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ШАУРМА",
+            "row": 4,
+            "nativeNonemptyLine": 46
+          },
+          "plu": "78039478",
+          "candidatePlus": [
+            "78039478"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Мини ролл с огурцом 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 1,
+            "nativeNonemptyLine": 49
+          },
+          "plu": "78037980",
+          "candidatePlus": [
+            "78037980"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Самурай 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 2,
+            "nativeNonemptyLine": 50
+          },
+          "plu": "78038051",
+          "candidatePlus": [
+            "78038051"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Осака 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 3,
+            "nativeNonemptyLine": 51
+          },
+          "plu": "78038048",
+          "candidatePlus": [
+            "78038048"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл ОКИНАВА 170г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 4,
+            "nativeNonemptyLine": 52
+          },
+          "plu": "78038047",
+          "candidatePlus": [
+            "78038047"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Сяке Маки 155г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 5,
+            "nativeNonemptyLine": 53
+          },
+          "plu": "78038020",
+          "candidatePlus": [
+            "78038020"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Снежная Калифорния 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 6,
+            "nativeNonemptyLine": 54
+          },
+          "plu": "78038011",
+          "candidatePlus": [
+            "78038011"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Дракон Лайт 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 7,
+            "nativeNonemptyLine": 55
+          },
+          "plu": "78038015",
+          "candidatePlus": [
+            "78038015"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Филадельфия Лайт 185г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 8,
+            "nativeNonemptyLine": 56
+          },
+          "plu": "78038010",
+          "candidatePlus": [
+            "78038010"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Дракон 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 9,
+            "nativeNonemptyLine": 57
+          },
+          "plu": "78038012",
+          "candidatePlus": [
+            "78038012"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Филадельфия 215г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 10,
+            "nativeNonemptyLine": 58
+          },
+          "plu": "78038009",
+          "candidatePlus": [
+            "78038009"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл с креветкой спайси и соусом унаги 226г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 11,
+            "nativeNonemptyLine": 59
+          },
+          "plu": "78039344",
+          "candidatePlus": [
+            "78039344"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Япо-буррито с креветкой спайси 208г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 12,
+            "nativeNonemptyLine": 60
+          },
+          "plu": "78039345",
+          "candidatePlus": [
+            "78039345"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Фреш ролл с форелью спайси 230г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 13,
+            "nativeNonemptyLine": 61
+          },
+          "plu": "78039346",
+          "candidatePlus": [
+            "78039346"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 14,
+            "nativeNonemptyLine": 62
+          },
+          "plu": "78037976",
+          "candidatePlus": [
+            "78037976"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл запеченный с огурцом 250г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 15,
+            "nativeNonemptyLine": 63
+          },
+          "plu": "78038017",
+          "candidatePlus": [
+            "78038017"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Калифорния запеченный 246г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 16,
+            "nativeNonemptyLine": 64
+          },
+          "plu": "78038018",
+          "candidatePlus": [
+            "78038018"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Лава ролл с филе форели слабосоленым 250г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "РОЛЛЫ",
+            "row": 17,
+            "nativeNonemptyLine": 65
+          },
+          "plu": "78037978",
+          "candidatePlus": [
+            "78037978"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Онигири с креветкой ванамей и сурими спайс 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ОНИГИРИ",
+            "row": 1,
+            "nativeNonemptyLine": 68
+          },
+          "plu": "78038075",
+          "candidatePlus": [
+            "78038075"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Онигири с филе форели слабосоленым спайс 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ОНИГИРИ",
+            "row": 2,
+            "nativeNonemptyLine": 69
+          },
+          "plu": "78038076",
+          "candidatePlus": [
+            "78038076"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "СП WIKE Соус соевый",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СОУСЫ",
+            "row": 1,
+            "nativeNonemptyLine": 72
+          },
+          "plu": "4130566",
+          "candidatePlus": [
+            "4130566"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "СП WIKE Имбирь маринованный",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "СОУСЫ",
+            "row": 2,
+            "nativeNonemptyLine": 73
+          },
+          "plu": "4130670",
+          "candidatePlus": [
+            "4130670"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        }
+      ]
+    },
+    "high": {
+      "declaredCount": 63,
+      "positions": [
+        {
+          "nameRaw": "Пицца BBQ кусок 120г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 1,
+            "nativeNonemptyLine": 7
+          },
+          "plu": "78037890",
+          "candidatePlus": [
+            "78037890"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца BBQ 980г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 2,
+            "nativeNonemptyLine": 8
+          },
+          "plu": "78037889",
+          "candidatePlus": [
+            "78037889"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА кусок 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 3,
+            "nativeNonemptyLine": 9
+          },
+          "plu": "78037898",
+          "candidatePlus": [
+            "78037898"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МАРГАРИТА 815г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 4,
+            "nativeNonemptyLine": 10
+          },
+          "plu": "78037897",
+          "candidatePlus": [
+            "78037897"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 5,
+            "nativeNonemptyLine": 11
+          },
+          "plu": "78037894",
+          "candidatePlus": [
+            "78037894"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 6,
+            "nativeNonemptyLine": 12
+          },
+          "plu": "78037893",
+          "candidatePlus": [
+            "78037893"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 7,
+            "nativeNonemptyLine": 13
+          },
+          "plu": "78037902",
+          "candidatePlus": [
+            "78037902"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ПЕППЕРОНИ 920г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 8,
+            "nativeNonemptyLine": 14
+          },
+          "plu": "78037901",
+          "candidatePlus": [
+            "78037901"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 9,
+            "nativeNonemptyLine": 15
+          },
+          "plu": "78037904",
+          "candidatePlus": [
+            "78037904"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 10,
+            "nativeNonemptyLine": 16
+          },
+          "plu": "78037903",
+          "candidatePlus": [
+            "78037903"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца Том ям кусок 112г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 11,
+            "nativeNonemptyLine": 17
+          },
+          "plu": "78039484",
+          "candidatePlus": [
+            "78039484"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца Том ям 900г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 12,
+            "nativeNonemptyLine": 18
+          },
+          "plu": "78039432",
+          "candidatePlus": [
+            "78039432"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 13,
+            "nativeNonemptyLine": 19
+          },
+          "plu": "78037892",
+          "candidatePlus": [
+            "78037892"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца АЛЬФРЕДО 880г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 14,
+            "nativeNonemptyLine": 20
+          },
+          "plu": "78037891",
+          "candidatePlus": [
+            "78037891"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ кусок 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 15,
+            "nativeNonemptyLine": 21
+          },
+          "plu": "78037900",
+          "candidatePlus": [
+            "78037900"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Пицца МЯСНАЯ 910г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 16,
+            "nativeNonemptyLine": 22
+          },
+          "plu": "78037899",
+          "candidatePlus": [
+            "78037899"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 17,
+            "nativeNonemptyLine": 23
+          },
+          "plu": "78039348",
+          "candidatePlus": [
+            "78039348"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПИЦЦА",
+            "row": 18,
+            "nativeNonemptyLine": 24
+          },
+          "plu": "78039349",
+          "candidatePlus": [
+            "78039349"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Мини ролл с огурцом + мини ролл с форелью 122г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 1,
+            "nativeNonemptyLine": 27
+          },
+          "plu": "78038123",
+          "candidatePlus": [
+            "78038123"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Филадельфия лайт + Снежная калифорния 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 2,
+            "nativeNonemptyLine": 28
+          },
+          "plu": "78038079",
+          "candidatePlus": [
+            "78038079"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Лайт 195г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 3,
+            "nativeNonemptyLine": 29
+          },
+          "plu": "78038129",
+          "candidatePlus": [
+            "78038129"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Филадельфия + Снежная Калифорния 215г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 4,
+            "nativeNonemptyLine": 30
+          },
+          "plu": "78038078",
+          "candidatePlus": [
+            "78038078"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Фукуи 400г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 5,
+            "nativeNonemptyLine": 31
+          },
+          "plu": "78038132",
+          "candidatePlus": [
+            "78038132"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет НА ДВОИХ 515г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 6,
+            "nativeNonemptyLine": 32
+          },
+          "plu": "78038080",
+          "candidatePlus": [
+            "78038080"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет СУМО 365г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 7,
+            "nativeNonemptyLine": 33
+          },
+          "plu": "78038082",
+          "candidatePlus": [
+            "78038082"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет №1 610г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 8,
+            "nativeNonemptyLine": 34
+          },
+          "plu": "78038081",
+          "candidatePlus": [
+            "78038081"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Сет №2 922г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 9,
+            "nativeNonemptyLine": 35
+          },
+          "plu": "78039674",
+          "candidatePlus": [
+            "78039674"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сет Премиум 810г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ",
+            "row": 10,
+            "nativeNonemptyLine": 36
+          },
+          "plu": "78038131",
+          "candidatePlus": [
+            "78038131"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Чикенбургер с хрустящим беконом 160г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 1,
+            "nativeNonemptyLine": 39
+          },
+          "plu": "78037934",
+          "candidatePlus": [
+            "78037934"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Япо буррито сурими 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 2,
+            "nativeNonemptyLine": 40
+          },
+          "plu": "78038077",
+          "candidatePlus": [
+            "78038077"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Боул рисом мяса кур.зап.соус.сп. 230г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 3,
+            "nativeNonemptyLine": 41
+          },
+          "plu": "78038514",
+          "candidatePlus": [
+            "78038514"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Бургер гриль с сыром 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ПРОЧЕЕ",
+            "row": 4,
+            "nativeNonemptyLine": 42
+          },
+          "plu": "78037933",
+          "candidatePlus": [
+            "78037933"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Шаурма мини 170г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 1,
+            "nativeNonemptyLine": 45
+          },
+          "plu": "78037928",
+          "candidatePlus": [
+            "78037928"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Шаурма 220г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 2,
+            "nativeNonemptyLine": 46
+          },
+          "plu": "78037930",
+          "candidatePlus": [
+            "78037930"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Шаурма острая с халапеньо 216г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 3,
+            "nativeNonemptyLine": 47
+          },
+          "plu": "78039479",
+          "candidatePlus": [
+            "78039479"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Шаурма сырная с чеддером 216г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ШАУРМА",
+            "row": 4,
+            "nativeNonemptyLine": 48
+          },
+          "plu": "78039478",
+          "candidatePlus": [
+            "78039478"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Мини ролл с огурцом 110г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 1,
+            "nativeNonemptyLine": 51
+          },
+          "plu": "78037980",
+          "candidatePlus": [
+            "78037980"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Самурай 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 2,
+            "nativeNonemptyLine": 52
+          },
+          "plu": "78038051",
+          "candidatePlus": [
+            "78038051"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Осака 200г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 3,
+            "nativeNonemptyLine": 53
+          },
+          "plu": "78038048",
+          "candidatePlus": [
+            "78038048"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл ОКИНАВА 170г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 4,
+            "nativeNonemptyLine": 54
+          },
+          "plu": "78038047",
+          "candidatePlus": [
+            "78038047"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Сяке Маки 155г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 5,
+            "nativeNonemptyLine": 55
+          },
+          "plu": "78038020",
+          "candidatePlus": [
+            "78038020"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Снежная Калифорния 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 6,
+            "nativeNonemptyLine": 56
+          },
+          "plu": "78038011",
+          "candidatePlus": [
+            "78038011"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Дракон Лайт 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 7,
+            "nativeNonemptyLine": 57
+          },
+          "plu": "78038015",
+          "candidatePlus": [
+            "78038015"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Филадельфия Лайт 185г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 8,
+            "nativeNonemptyLine": 58
+          },
+          "plu": "78038010",
+          "candidatePlus": [
+            "78038010"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Дракон 190г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 9,
+            "nativeNonemptyLine": 59
+          },
+          "plu": "78038012",
+          "candidatePlus": [
+            "78038012"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Филадельфия 215г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 10,
+            "nativeNonemptyLine": 60
+          },
+          "plu": "78038009",
+          "candidatePlus": [
+            "78038009"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл с креветкой спайси и соусом унаги 226г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 11,
+            "nativeNonemptyLine": 61
+          },
+          "plu": "78039344",
+          "candidatePlus": [
+            "78039344"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Япо-буррито с креветкой спайси 208г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 12,
+            "nativeNonemptyLine": 62
+          },
+          "plu": "78039345",
+          "candidatePlus": [
+            "78039345"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Фреш ролл с форелью спайси 230г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 13,
+            "nativeNonemptyLine": 63
+          },
+          "plu": "78039346",
+          "candidatePlus": [
+            "78039346"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 14,
+            "nativeNonemptyLine": 64
+          },
+          "plu": "78037976",
+          "candidatePlus": [
+            "78037976"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл запеченный с огурцом 250г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 15,
+            "nativeNonemptyLine": 65
+          },
+          "plu": "78038017",
+          "candidatePlus": [
+            "78038017"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл Калифорния запеченный 246г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 16,
+            "nativeNonemptyLine": 66
+          },
+          "plu": "78038018",
+          "candidatePlus": [
+            "78038018"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Лава ролл с филе форели слабосоленым 250г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 17,
+            "nativeNonemptyLine": 67
+          },
+          "plu": "78037978",
+          "candidatePlus": [
+            "78037978"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Лава ролл с креветкой ванамей 250г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 18,
+            "nativeNonemptyLine": 68
+          },
+          "plu": "78037977",
+          "candidatePlus": [
+            "78037977"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл с креветкой ванамей и соусом манго 212г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 19,
+            "nativeNonemptyLine": 69
+          },
+          "plu": "78038016",
+          "candidatePlus": [
+            "78038016"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Ролл с филе форели и соусом манго 194г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ",
+            "row": 20,
+            "nativeNonemptyLine": 70
+          },
+          "plu": "78038019",
+          "candidatePlus": [
+            "78038019"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Онигири с креветкой ванамей и сурими спайс 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ОНИГИРИ",
+            "row": 1,
+            "nativeNonemptyLine": 73
+          },
+          "plu": "78038075",
+          "candidatePlus": [
+            "78038075"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Онигири с филе форели слабосоленым спайс 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ОНИГИРИ",
+            "row": 2,
+            "nativeNonemptyLine": 74
+          },
+          "plu": "78038076",
+          "candidatePlus": [
+            "78038076"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "СП WIKE Соус соевый",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СОУСЫ",
+            "row": 1,
+            "nativeNonemptyLine": 77
+          },
+          "plu": "4130566",
+          "candidatePlus": [
+            "4130566"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "СП WIKE Имбирь маринованный",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СОУСЫ",
+            "row": 2,
+            "nativeNonemptyLine": 78
+          },
+          "plu": "4130670",
+          "candidatePlus": [
+            "4130670"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Наггетсы куриные жареные 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ФРИТЮР",
+            "row": 1,
+            "nativeNonemptyLine": 81
+          },
+          "plu": "78038426",
+          "candidatePlus": [
+            "78038426"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "МЛ Картофель фри 100г",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ФРИТЮР",
+            "row": 2,
+            "nativeNonemptyLine": 82
+          },
+          "plu": "78038428",
+          "candidatePlus": [
+            "78038428"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        },
+        {
+          "nameRaw": "Сырные палочки",
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ФРИТЮР",
+            "row": 3,
+            "nativeNonemptyLine": 83
+          },
+          "plu": "78038314",
+          "candidatePlus": [
+            "78038314"
+          ],
+          "matchStatus": "SOURCE_SUPPORTED_MATCH"
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "low": {
+      "workbookTierCount": 40,
+      "workbookCumulativeCount": 40,
+      "guidePrintedCount": 40,
+      "guideMatchedCount": 40,
+      "sharedCount": 38,
+      "workbookOnlyPlus": [
+        "78037927",
+        "78037929"
+      ],
+      "guideOnlyPlus": [
+        "78038009",
+        "78038012"
+      ],
+      "guideUnmatchedPositions": []
+    },
+    "base": {
+      "workbookTierCount": 17,
+      "workbookCumulativeCount": 57,
+      "guidePrintedCount": 55,
+      "guideMatchedCount": 55,
+      "sharedCount": 53,
+      "workbookOnlyPlus": [
+        "78037927",
+        "78037929",
+        "78039480",
+        "78039481"
+      ],
+      "guideOnlyPlus": [
+        "78038009",
+        "78038012"
+      ],
+      "guideUnmatchedPositions": []
+    },
+    "high": {
+      "workbookTierCount": 8,
+      "workbookCumulativeCount": 65,
+      "guidePrintedCount": 63,
+      "guideMatchedCount": 63,
+      "sharedCount": 61,
+      "workbookOnlyPlus": [
+        "78037927",
+        "78037929",
+        "78039480",
+        "78039481"
+      ],
+      "guideOnlyPlus": [
+        "78038009",
+        "78038012"
+      ],
+      "guideUnmatchedPositions": []
+    }
+  },
+  "guideCumulativeByMatchedIdentity": true,
+  "workbookCumulativeStatus": "DERIVED_COMPARISON_USING_GUIDE_SCOPE",
+  "storeMembership": {
+    "status": "UNKNOWN",
+    "records": [],
+    "basis": "No store tier or program field in the available worksheet."
+  },
+  "addressProgram": {
+    "listedProducts": 3,
+    "storeEligibility": "UNKNOWN",
+    "sandwichProgram": {
+      "productPlus": [
+        "78038277",
+        "78038276",
+        "78038275",
+        "78038274"
+      ],
+      "documentedStoreRows": [
+        {
+          "sapCode": "2068",
+          "storeName": "Киевская",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 1
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 254,
+              "range": "A254:C254"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2701",
+          "storeName": "Волжский б-р",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 2
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 36,
+              "range": "A36:C36"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B327",
+          "storeName": "Метрополис",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 3
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 170,
+              "range": "A170:C170"
+            },
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 298,
+              "range": "A298:C298"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B129",
+          "storeName": "Русаковская 31",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 4
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 50,
+              "range": "A50:C50"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2000",
+          "storeName": "Новокосино",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 5
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 251,
+              "range": "A251:C251"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B142",
+          "storeName": "Милашенкова-4",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 6
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 191,
+              "range": "A191:C191"
+            },
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 398,
+              "range": "A398:C398"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B320",
+          "storeName": "Восстания",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 7
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 175,
+              "range": "A175:C175"
+            },
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 340,
+              "range": "A340:C340"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2060",
+          "storeName": "Крылатское",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 8
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 268,
+              "range": "A268:C268"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2637",
+          "storeName": "Славянка",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 9
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 45,
+              "range": "A45:C45"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2076",
+          "storeName": "Зеленоград",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 10
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 291,
+              "range": "A291:C291"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B322",
+          "storeName": "Руднева",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 11
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 188,
+              "range": "A188:C188"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B324",
+          "storeName": "Павелецкая Плаза",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 12
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 67,
+              "range": "A67:C67"
+            },
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 304,
+              "range": "A304:C304"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B153",
+          "storeName": "Щука",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 13
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 180,
+              "range": "A180:C180"
+            },
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 347,
+              "range": "A347:C347"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2341",
+          "storeName": "Зеленоград-3",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 14
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 293,
+              "range": "A293:C293"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B500",
+          "storeName": "Одинцово, Ракетчиков 11",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 15
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 106,
+              "range": "A106:C106"
+            },
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 349,
+              "range": "A349:C349"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2414",
+          "storeName": "ЖК Измайловский",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 16
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 276,
+              "range": "A276:C276"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2273",
+          "storeName": "Норд",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 17
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 187,
+              "range": "A187:C187"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B447",
+          "storeName": "Плесецкая",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 18
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 289,
+              "range": "A289:C289"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2333",
+          "storeName": "Шипиловский",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 19
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 274,
+              "range": "A274:C274"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "B213",
+          "storeName": "Дунайский",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 20
+          },
+          "workbookCodeMatches": [
+            {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 286,
+              "range": "A286:C286"
+            }
+          ],
+          "currentEligibility": "UNVERIFIED"
+        },
+        {
+          "sapCode": "2572",
+          "storeName": "Красногорск Подмосковный",
+          "scope": "SANDWICH_ADDRESS_PROGRAM",
+          "clusterMembership": null,
+          "currentEligibilityVerified": false,
+          "source": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 2,
+            "section": "Адресная программа",
+            "row": 21
+          },
+          "workbookCodeMatches": [],
+          "currentEligibility": "UNVERIFIED"
+        }
+      ],
+      "verifiedCurrentEligibility": false,
+      "workbookCodeOverlap": 20
+    }
+  },
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+}

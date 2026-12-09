@@ -2,7 +2,12 @@ import { z } from 'zod'
 import { datasetManifest, type DatasetManifest } from '../domain/schemas/dataset.ts'
 import { publishedSnapshot } from '../domain/publication/policy.ts'
 import { ValidationError } from '../domain/validation/validate.ts'
-import type { TextScale, UserPreferencesRepository } from '../data/repositories/contracts.ts'
+import type {
+  FavoriteKey,
+  FavoritesRepository,
+  TextScale,
+  UserPreferencesRepository,
+} from '../data/repositories/contracts.ts'
 
 export type StorageCode =
   | 'DATABASE_UNAVAILABLE'
@@ -35,7 +40,12 @@ function classify(error: unknown, fallback: StorageCode): StorageError {
 const stores = ['manifests', 'snapshots', 'active', 'preferences'] as const
 const scaleSchema = z.union([z.literal(100), z.literal(115), z.literal(130)])
 type Store = (typeof stores)[number]
-export class KitchenDatabase implements UserPreferencesRepository {
+function isFavorite(key: unknown): key is FavoriteKey {
+  return (
+    typeof key === 'string' && /^(?:product\/sku:[0-9]{1,18}|recipe\/[a-z0-9][a-z0-9-]{0,80})$/.test(key)
+  )
+}
+export class KitchenDatabase implements UserPreferencesRepository, FavoritesRepository {
   private readonly db: IDBDatabase
   private constructor(db: IDBDatabase) {
     this.db = db
@@ -173,6 +183,21 @@ export class KitchenDatabase implements UserPreferencesRepository {
     if (!scaleSchema.safeParse(value).success) throw new StorageError('INVALID_DATA')
     return this.transaction(['preferences'], 'readwrite', (tx, done) => {
       tx.objectStore('preferences').put(value, 'textScale')
+      done()
+    })
+  }
+  favorites(): Promise<FavoriteKey[]> {
+    return this.transaction(['preferences'], 'readonly', (tx, done) => {
+      const request = tx.objectStore('preferences').getAllKeys()
+      request.onsuccess = () => done(request.result.filter(isFavorite))
+    })
+  }
+  async saveFavorite(key: FavoriteKey, selected: boolean): Promise<void> {
+    if (!isFavorite(key)) throw new StorageError('INVALID_DATA')
+    return this.transaction(['preferences'], 'readwrite', (tx, done) => {
+      const store = tx.objectStore('preferences')
+      if (selected) store.put(true, key)
+      else store.delete(key)
       done()
     })
   }

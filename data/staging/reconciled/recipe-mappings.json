@@ -1,0 +1,3074 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "records": [
+    {
+      "skuId": "sku:78037889",
+      "recipeId": "pz-bbq",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 250,
+        "lineEnd": 253
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 5,
+          "range": "A5:H5"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            166.34,
+            474.27,
+            278.75,
+            611.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            166.34,
+            511.27
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037890",
+      "recipeId": "pz-bbq",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 250,
+        "lineEnd": 253
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 4,
+          "range": "A4:H4"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            166.34,
+            612.27,
+            278.9,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            166.34,
+            649.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037891",
+      "recipeId": "pz-alfredo",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 242,
+        "lineEnd": 245
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 3,
+          "range": "A3:H3"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            438.94,
+            477.27,
+            551.8,
+            611.522
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            438.94,
+            511.27
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037892",
+      "recipeId": "pz-alfredo",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 242,
+        "lineEnd": 245
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 2,
+          "range": "A2:H2"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            438.1,
+            615.27,
+            551.95,
+            754.017
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            438.1,
+            661.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037893",
+      "recipeId": "pz-ham",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 234,
+        "lineEnd": 237
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 9,
+          "range": "A9:H9"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            45.6,
+            475.02,
+            164.1,
+            611.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            45.6,
+            523.27
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037894",
+      "recipeId": "pz-ham",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 234,
+        "lineEnd": 237
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 8,
+          "range": "A8:H8"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            40.15,
+            613.02,
+            164.1,
+            754.021
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            45.36,
+            661.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037897",
+      "recipeId": "pz-margarita",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 254,
+        "lineEnd": 257
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 7,
+          "range": "A7:H7"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            300.53,
+            613.77,
+            431.85,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            300.53,
+            652.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037898",
+      "recipeId": "pz-margarita",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 254,
+        "lineEnd": 257
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 6,
+          "range": "A6:H6"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            298.82,
+            62.457,
+            432.0,
+            198.953
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            300.05,
+            112.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037899",
+      "recipeId": "pz-meat",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 238,
+        "lineEnd": 241
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 13,
+          "range": "A13:H13"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            166.34,
+            613.77,
+            279.5,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            166.34,
+            652.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037900",
+      "recipeId": "pz-meat",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 238,
+        "lineEnd": 241
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 12,
+          "range": "A12:H12"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            166.34,
+            62.457,
+            279.65,
+            198.96
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            166.34,
+            112.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037901",
+      "recipeId": "pz-pepperoni",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 230,
+        "lineEnd": 233
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 11,
+          "range": "A11:H11"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            46.68,
+            616.97,
+            163.9,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            46.68,
+            652.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037902",
+      "recipeId": "pz-pepperoni",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 230,
+        "lineEnd": 233
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 10,
+          "range": "A10:H10"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            45.6,
+            65.657,
+            163.9,
+            198.96
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            45.6,
+            112.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037903",
+      "recipeId": "pz-4cheese",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 258,
+        "lineEnd": 261
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 15,
+          "range": "A15:H15"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            437.74,
+            615.27,
+            553.3,
+            754.021
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            437.74,
+            664.3
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037904",
+      "recipeId": "pz-4cheese",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 258,
+        "lineEnd": 261
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 14,
+          "range": "A14:H14"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            437.74,
+            63.957,
+            553.45,
+            198.96
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            437.74,
+            112.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037927",
+      "recipeId": "sw-mini",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 350,
+        "lineEnd": 353
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 16,
+          "range": "A16:H16"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            434.35,
+            617.77,
+            552.82,
+            753.978
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            434.35,
+            654.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037928",
+      "recipeId": "sw-mini",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 350,
+        "lineEnd": 353
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 18,
+          "range": "A18:H18"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            296.45,
+            338.07,
+            411.75,
+            471.22
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            296.45,
+            375.41
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037929",
+      "recipeId": "sw-chicken",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 346,
+        "lineEnd": 349
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 17,
+          "range": "A17:H17"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            304.49,
+            616.27,
+            428.7,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            304.49,
+            654.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037930",
+      "recipeId": "sw-chicken",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 346,
+        "lineEnd": 349
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 19,
+          "range": "A19:H19"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            296.45,
+            481.47,
+            410.6,
+            614.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            296.45,
+            516.79
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037933",
+      "recipeId": "bg-cheese",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 291,
+        "lineEnd": 295
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 20,
+          "range": "A20:H20"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            41.88,
+            619.47,
+            157.32,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            41.88,
+            666.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037934",
+      "recipeId": "bg-chicken",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 296,
+        "lineEnd": 300
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 21,
+          "range": "A21:H21"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            169.7,
+            616.27,
+            291.35,
+            754.016
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            169.7,
+            666.82
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037976",
+      "recipeId": "rl-gunkan",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 423,
+        "lineEnd": 426
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 25,
+          "range": "A25:H25"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            309.89,
+            205.81,
+            425.25,
+            338.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            309.89,
+            256.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037977",
+      "recipeId": "rl-lava-shrimp",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 467,
+        "lineEnd": 471
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 34,
+          "range": "A34:H34"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            310.49,
+            340.77,
+            425.8,
+            473.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            310.49,
+            379.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037978",
+      "recipeId": "rl-lava-trout",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 472,
+        "lineEnd": 476
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 40,
+          "range": "A40:H40"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            436.27,
+            342.27,
+            557.35,
+            473.025
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            436.27,
+            379.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037979",
+      "recipeId": "rl-mini-trout",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 415,
+        "lineEnd": 418
+      },
+      "skuLocators": [
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            174.26,
+            621.77,
+            299.75,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            174.26,
+            660.22
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037980",
+      "recipeId": "rl-mini-cuc",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 419,
+        "lineEnd": 422
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 22,
+          "range": "A22:H22"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            45.12,
+            624.97,
+            163.1,
+            754.016
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            45.12,
+            660.22
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038009",
+      "recipeId": "rl-phil",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 427,
+        "lineEnd": 430
+      },
+      "skuLocators": [
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            434.13,
+            623.27,
+            557.35,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            435.07,
+            660.22
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038010",
+      "recipeId": "rl-phil-light",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 431,
+        "lineEnd": 434
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 38,
+          "range": "A38:H38"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            306.7,
+            621.77,
+            425.8,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            310.13,
+            672.22
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038011",
+      "recipeId": "rl-snow-cal",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 451,
+        "lineEnd": 454
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 36,
+          "range": "A36:H36"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            433.77,
+            491.77,
+            555.85,
+            619.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            437.86,
+            537.79
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038012",
+      "recipeId": "rl-dragon",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 439,
+        "lineEnd": 442
+      },
+      "skuLocators": [
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            174.74,
+            340.77,
+            299.75,
+            473.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            174.74,
+            379.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038015",
+      "recipeId": "rl-dragon-light",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 443,
+        "lineEnd": 446
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 37,
+          "range": "A37:H37"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            46.08,
+            343.97,
+            163.1,
+            473.017
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            46.08,
+            379.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038017",
+      "recipeId": "bk-cucumber",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 487,
+        "lineEnd": 490
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 29,
+          "range": "A29:H29"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            45.6,
+            208.02,
+            163.55,
+            338.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            46.44,
+            256.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038018",
+      "recipeId": "bk-california",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 491,
+        "lineEnd": 494
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 32,
+          "range": "A32:H32"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            174.5,
+            207.27,
+            299.0,
+            338.521
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            174.5,
+            256.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038019",
+      "recipeId": "rl-mango",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 435,
+        "lineEnd": 438
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 41,
+          "range": "A41:H41"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            305.95,
+            490.27,
+            434.3,
+            619.519
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            310.13,
+            537.79
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038020",
+      "recipeId": "bk-sake",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 479,
+        "lineEnd": 482
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 33,
+          "range": "A33:H33"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            43.5,
+            489.52,
+            163.55,
+            619.17
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            44.76,
+            525.79
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038047",
+      "recipeId": "rl-okinawa",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 447,
+        "lineEnd": 450
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 31,
+          "range": "A31:H31"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            432.27,
+            208.57,
+            556.7,
+            338.521
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            435.67,
+            244.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038048",
+      "recipeId": "rl-osaka",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 463,
+        "lineEnd": 466
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 30,
+          "range": "A30:H30"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            39.0,
+            74.27,
+            163.3,
+            203.516
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            44.52,
+            121.7
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038051",
+      "recipeId": "rl-samurai",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 459,
+        "lineEnd": 462
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 28,
+          "range": "A28:H28"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 4,
+          "cropRegionPoints": [
+            174.62,
+            71.828,
+            299.5,
+            203.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            174.62,
+            121.7
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038075",
+      "recipeId": "on-shrimp-surimi",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 585,
+        "lineEnd": 588
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 23,
+          "range": "A23:H23"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            165.62,
+            195.82,
+            284.7,
+            318.82
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            165.62,
+            241.37
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038076",
+      "recipeId": "on-trout",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 589,
+        "lineEnd": 592
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 24,
+          "range": "A24:H24"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            300.29,
+            196.32,
+            422.03,
+            318.821
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            300.29,
+            241.37
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038077",
+      "recipeId": "bur-surimi",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 645,
+        "lineEnd": 648
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 27,
+          "range": "A27:H27"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            40.68,
+            197.67,
+            152.475,
+            318.82
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            40.68,
+            241.37
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038078",
+      "recipeId": "set-phil-cal",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 636,
+        "lineEnd": 638
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 45,
+          "range": "A45:H45"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            309.29,
+            499.22,
+            423.63,
+            628.468
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            309.29,
+            546.67
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038079",
+      "recipeId": "set-phil-light-cal",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 633,
+        "lineEnd": 635
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 39,
+          "range": "A39:H39"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            173.66,
+            499.22,
+            298.25,
+            628.47
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            173.66,
+            546.67
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038080",
+      "recipeId": "set-duo",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 607,
+        "lineEnd": 610
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 50,
+          "range": "A50:H50"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            435.07,
+            632.22,
+            553.62,
+            755.519
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            435.07,
+            661.78
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038081",
+      "recipeId": "set-1",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 599,
+        "lineEnd": 602
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 49,
+          "range": "A49:H49"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            45.96,
+            633.82,
+            159.5,
+            755.517
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            45.96,
+            661.78
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038082",
+      "recipeId": "set-sumo",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 611,
+        "lineEnd": 614
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 46,
+          "range": "A46:H46"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            309.05,
+            630.72,
+            421.4,
+            755.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            309.05,
+            661.78
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038123",
+      "recipeId": "set-mini-mix",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 627,
+        "lineEnd": 629
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 26,
+          "range": "A26:H26"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            46.44,
+            498.47,
+            163.55,
+            628.47
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            46.44,
+            546.67
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038129",
+      "recipeId": "set-light",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 630,
+        "lineEnd": 632
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 42,
+          "range": "A42:H42"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            46.2,
+            374.77,
+            158.27,
+            493.97
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            46.2,
+            400.13
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038131",
+      "recipeId": "set-premium",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 615,
+        "lineEnd": 618
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 51,
+          "range": "A51:H51"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            171.14,
+            370.97,
+            279.72,
+            493.97
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            171.14,
+            400.13
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038132",
+      "recipeId": "set-fukui",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU. The commercial title mass and legacy card mass differ.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 619,
+        "lineEnd": 622
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 47,
+          "range": "A47:H47"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            296.33,
+            373.52,
+            415.579,
+            493.968
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            296.33,
+            400.13
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038274",
+      "recipeId": "sand-turkey",
+      "relationship": "RELATED_WHOLE_ASSEMBLY",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "basis": "The sandwich program lists the matching named triangle for sale. Preserve the legacy whole assembly and the documented sale portion as separate values.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 392,
+        "lineEnd": 396
+      },
+      "skuLocators": [
+        {
+          "filename": "Мануал сэндвичи в КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+          "pageNumber": 1,
+          "section": "Вводимый ассортимент",
+          "row": 4
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038275",
+      "recipeId": "sand-chick-moz",
+      "relationship": "RELATED_WHOLE_ASSEMBLY",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "basis": "The sandwich program lists the matching named triangle for sale. Preserve the legacy whole assembly and the documented sale portion as separate values.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 402,
+        "lineEnd": 406
+      },
+      "skuLocators": [
+        {
+          "filename": "Мануал сэндвичи в КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+          "pageNumber": 1,
+          "section": "Вводимый ассортимент",
+          "row": 3
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038276",
+      "recipeId": "sand-chick-pep",
+      "relationship": "RELATED_WHOLE_ASSEMBLY",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "basis": "The sandwich program lists the matching named triangle for sale. Preserve the legacy whole assembly and the documented sale portion as separate values.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 397,
+        "lineEnd": 401
+      },
+      "skuLocators": [
+        {
+          "filename": "Мануал сэндвичи в КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+          "pageNumber": 1,
+          "section": "Вводимый ассортимент",
+          "row": 2
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038277",
+      "recipeId": "sand-tuna",
+      "relationship": "RELATED_WHOLE_ASSEMBLY",
+      "matchStatus": "SOURCE_SUPPORTED_MATCH",
+      "basis": "The sandwich program lists the matching named triangle for sale. Preserve the legacy whole assembly and the documented sale portion as separate values.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 387,
+        "lineEnd": 391
+      },
+      "skuLocators": [
+        {
+          "filename": "Мануал сэндвичи в КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+          "pageNumber": 1,
+          "section": "Вводимый ассортимент",
+          "row": 1
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038429",
+      "recipeId": "k-burger",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 268,
+        "lineEnd": 271
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 58,
+          "range": "A58:H58"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            42.84,
+            263.79,
+            159.603,
+            382.441
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            42.84,
+            301.61
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038430",
+      "recipeId": "k-grill",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 272,
+        "lineEnd": 275
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 59,
+          "range": "A59:H59"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            174.5,
+            266.21,
+            290.37,
+            382.44
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            174.5,
+            301.61
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038431",
+      "recipeId": "k-pepbbq",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 276,
+        "lineEnd": 279
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 60,
+          "range": "A60:H60"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            308.21,
+            264.34,
+            421.9,
+            382.44
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            308.21,
+            301.61
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038514",
+      "recipeId": "bowl-chicken",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 409,
+        "lineEnd": 412
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 55,
+          "range": "A55:H55"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            52.44,
+            64.97,
+            162.809,
+            185.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            52.44,
+            105.14
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039345",
+      "recipeId": "bur-shrimp",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 641,
+        "lineEnd": 644
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 62,
+          "range": "A62:H62"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            435.43,
+            194.82,
+            558.9,
+            318.819
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            435.43,
+            241.37
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039348",
+      "recipeId": "pz-mexican",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 246,
+        "lineEnd": 249
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 70,
+          "range": "A70:H70"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            299.69,
+            477.27,
+            429.6,
+            611.52
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            299.69,
+            511.27
+          ]
+        },
+        {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Технологическая карта"
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039349",
+      "recipeId": "pz-mexican",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 246,
+        "lineEnd": 249
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 71,
+          "range": "A71:H71"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            299.81,
+            613.02,
+            430.5,
+            754.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            299.81,
+            661.3
+          ]
+        },
+        {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Технологическая карта"
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039432",
+      "recipeId": "pz-tomyam",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Whole product identity and nominal mass correspond to the legacy whole-pizza card.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 262,
+        "lineEnd": 265
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 65,
+          "range": "A65:H65"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 1,
+          "cropRegionPoints": [
+            45.36,
+            349.23,
+            163.55,
+            472.02
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            45.36,
+            388.25
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039478",
+      "recipeId": "sw-cheese",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 358,
+        "lineEnd": 361
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 69,
+          "range": "A69:H69"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            169.34,
+            336.17,
+            292.068,
+            471.216
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            169.34,
+            387.41
+          ]
+        },
+        {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Технологическая карта"
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039479",
+      "recipeId": "sw-spicy",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 354,
+        "lineEnd": 357
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 68,
+          "range": "A68:H68"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            41.28,
+            340.5,
+            159.8,
+            471.218
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            41.28,
+            387.41
+          ]
+        },
+        {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Технологическая карта"
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039480",
+      "recipeId": "sw-cheese",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 358,
+        "lineEnd": 361
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 67,
+          "range": "A67:H67"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            168.74,
+            480.39,
+            292.2,
+            614.016
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            168.74,
+            528.79
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039481",
+      "recipeId": "sw-spicy",
+      "relationship": "LEGACY_COMBINED_CARD_CANDIDATE",
+      "matchStatus": "AMBIGUOUS_MATCH",
+      "basis": "The combined card names both products. Procedure equivalence for this specific variant remains unapproved.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 354,
+        "lineEnd": 357
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 66,
+          "range": "A66:H66"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 3,
+          "cropRegionPoints": [
+            42.12,
+            484.74,
+            157.725,
+            614.018
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            42.12,
+            528.79
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039484",
+      "recipeId": "pz-tomyam",
+      "relationship": "RELATED_WHOLE_PREPARATION",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Separate slice PLU for the same pizza family. This is a whole-recipe reference and carries no slice sales weight.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 262,
+        "lineEnd": 265
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 64,
+          "range": "A64:H64"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 2,
+          "cropRegionPoints": [
+            44.76,
+            483.12,
+            164.379,
+            608.43
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            44.76,
+            526.75
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039674",
+      "recipeId": "set-2",
+      "relationship": "SAME_RECIPE_CANDIDATE",
+      "matchStatus": "CANDIDATE_MATCH",
+      "basis": "Reviewed product label and legacy card form or composition. The legacy row carries no PLU.",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 603,
+        "lineEnd": 606
+      },
+      "skuLocators": [
+        {
+          "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+          "sheet": "E кластеры Много лосося",
+          "row": 48,
+          "range": "A48:H48"
+        },
+        {
+          "filename": "Пик лист КОК.pdf",
+          "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+          "pageNumber": 5,
+          "cropRegionPoints": [
+            173.66,
+            635.87,
+            299.939,
+            755.514
+          ],
+          "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+          "printedPluBaselinePoints": [
+            173.66,
+            661.78
+          ]
+        }
+      ],
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    }
+  ],
+  "unmatchedSkus": [
+    {
+      "skuId": "sku:4130566",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:4130670",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:78038016",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:78038314",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:78038426",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:78038428",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:78039344",
+      "matchStatus": "UNMATCHED"
+    },
+    {
+      "skuId": "sku:78039346",
+      "matchStatus": "UNMATCHED"
+    }
+  ],
+  "unmatchedRecipes": [
+    {
+      "recipeId": "pf-dough",
+      "name": "Тесто для пиццы — замес",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 282,
+        "lineEnd": 288
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-beef-oven",
+      "name": "Котлета из говядины — пицца-печь",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 303,
+        "lineEnd": 305
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-beef-combi",
+      "name": "Котлета из говядины — пароконвектомат",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 306,
+        "lineEnd": 308
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-chick-oven",
+      "name": "Котлета из курицы — пицца-печь",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 309,
+        "lineEnd": 311
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-chick-combi",
+      "name": "Котлета из курицы — пароконвектомат",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 312,
+        "lineEnd": 314
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-reheat-oven",
+      "name": "Подогрев котлеты — пицца-печь",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 315,
+        "lineEnd": 317
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-reheat-grill",
+      "name": "Подогрев котлеты — пресс-гриль",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 318,
+        "lineEnd": 320
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-bun",
+      "name": "Булочка для гамбургера — пресс-гриль",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 321,
+        "lineEnd": 324
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-tomato",
+      "name": "Помидоры ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 325,
+        "lineEnd": 327
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-onion",
+      "name": "Лук красный ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 328,
+        "lineEnd": 330
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-pickle",
+      "name": "Огурец маринованный ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 331,
+        "lineEnd": 333
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-bacon",
+      "name": "Бекон жареный ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 334,
+        "lineEnd": 336
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-iceberg",
+      "name": "Салат Айсберг ПФ (рваный)",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 337,
+        "lineEnd": 339
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "pf-cream",
+      "name": "Сливочный соус ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 340,
+        "lineEnd": 343
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "sh-chicken",
+      "name": "Курица для шаурмы — нарезка",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 364,
+        "lineEnd": 366
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "sh-jalapeno",
+      "name": "Перец халапеньо — нарезка",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 367,
+        "lineEnd": 369
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "sh-cabbage",
+      "name": "Капуста для шаурмы — нарезка",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 370,
+        "lineEnd": 373
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "sh-cucumber",
+      "name": "Огурец для шаурмы — нарезка",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 374,
+        "lineEnd": 376
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "sh-bbq",
+      "name": "Соус Майонезный с BBQ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 377,
+        "lineEnd": 380
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "sh-spicy",
+      "name": "Соус «Спайси» ПФ (шаурма)",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 381,
+        "lineEnd": 384
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rl-cal-spicy",
+      "name": "Ролл «Калифорния спайси»",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 455,
+        "lineEnd": 458
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    },
+    {
+      "recipeId": "bk-chicken",
+      "name": "Ролл «Чикен» (запечённый)",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 483,
+        "lineEnd": 486
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    },
+    {
+      "recipeId": "bk-crab",
+      "name": "Ролл «Запечённый снежный краб»",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 495,
+        "lineEnd": 498
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    },
+    {
+      "recipeId": "bk-eel",
+      "name": "Ролл «Запечённый с угрем»",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 499,
+        "lineEnd": 502
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    },
+    {
+      "recipeId": "bk-trout",
+      "name": "Ролл «Запечённый с филе форели»",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 503,
+        "lineEnd": 506
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    },
+    {
+      "recipeId": "rp-rice",
+      "name": "Рис для роллов — приготовление",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 509,
+        "lineEnd": 516
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-wasabi",
+      "name": "Васаби ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 517,
+        "lineEnd": 520
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-wasabi-mayo",
+      "name": "Соус «Майонезный васаби» ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 521,
+        "lineEnd": 524
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-spicy",
+      "name": "Соус «Спайси» ПФ (роллы)",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 525,
+        "lineEnd": 528
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-mango",
+      "name": "Соус «Манго» ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 529,
+        "lineEnd": 532
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-lava",
+      "name": "Соус «Лава» ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 533,
+        "lineEnd": 537
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-cuc-sushi",
+      "name": "Огурец для суши без сердцевины ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 538,
+        "lineEnd": 540
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-cuc-onigiri",
+      "name": "Огурец для онигири ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 541,
+        "lineEnd": 543
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-cuc-slice",
+      "name": "Огурец слайс без сердцевины ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 544,
+        "lineEnd": 546
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-iceberg",
+      "name": "Салат «Айсберг» ПФ (соломка)",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 547,
+        "lineEnd": 550
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-crab-mayo",
+      "name": "Крабовый микс с майонезом ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 551,
+        "lineEnd": 554
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-crab-spicy",
+      "name": "Крабовый микс спайси ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 555,
+        "lineEnd": 558
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-crab-shrimp",
+      "name": "Крабовый микс с креветкой спайси ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 559,
+        "lineEnd": 562
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-shrimp-spicy",
+      "name": "Замес с креветкой спайси ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 563,
+        "lineEnd": 566
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-bake-sauce",
+      "name": "Майонезный соус для запекания ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 567,
+        "lineEnd": 570
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-mix-california",
+      "name": "Замес «Запечённая Калифорния» ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 571,
+        "lineEnd": 574
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-mix-trout",
+      "name": "Замес «Запечённая форель» ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 575,
+        "lineEnd": 578
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "rp-mix-eel",
+      "name": "Замес «Запечённый угорь» ПФ",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 579,
+        "lineEnd": 582
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "PREPARATION"
+    },
+    {
+      "recipeId": "on-shrimp",
+      "name": "Онигири с креветкой спайс",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 593,
+        "lineEnd": 596
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    },
+    {
+      "recipeId": "set-hiogo",
+      "name": "Сет «Хиого»",
+      "recipeLocator": {
+        "sourceId": "src:cbaa36afd875cc42",
+        "filename": "pamyatka-povara (6).html",
+        "lineStart": 623,
+        "lineEnd": 626
+      },
+      "matchStatus": "UNMATCHED",
+      "scope": "FINISHED_OR_SET"
+    }
+  ]
+}

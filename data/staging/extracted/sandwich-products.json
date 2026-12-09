@@ -1,0 +1,411 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "records": [
+    {
+      "plu": "78038277",
+      "productName": "Клаб сэндвич с тунцом и свежими огурцами 104г",
+      "salesMassObservation": {
+        "raw": "104г",
+        "unit": "g",
+        "grams": 104,
+        "basis": "SALE_NAME_HEADER"
+      },
+      "salePriceObservation": {
+        "raw": "169",
+        "value": 169,
+        "currency": "RUB",
+        "currentPriceVerified": false
+      },
+      "replacesPrintedPlu": "78037844",
+      "replacedProductRaw": "СПК Бриошь с тунцом 100г",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 1,
+        "section": "Вводимый ассортимент",
+        "row": 1
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "plu": "78038276",
+      "productName": "Клаб сэндвич с курицей, пепперони и ветчиной 120г",
+      "salesMassObservation": {
+        "raw": "120г",
+        "unit": "g",
+        "grams": 120,
+        "basis": "SALE_NAME_HEADER"
+      },
+      "salePriceObservation": {
+        "raw": "169",
+        "value": 169,
+        "currency": "RUB",
+        "currentPriceVerified": false
+      },
+      "replacesPrintedPlu": "78037531",
+      "replacedProductRaw": "СПК Клаб Сэндвич двойной с кур/бек.100г",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 1,
+        "section": "Вводимый ассортимент",
+        "row": 2
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "plu": "78038275",
+      "productName": "Клаб сэндвич с курицей и моцареллой 115г",
+      "salesMassObservation": {
+        "raw": "115г",
+        "unit": "g",
+        "grams": 115,
+        "basis": "SALE_NAME_HEADER"
+      },
+      "salePriceObservation": {
+        "raw": "169",
+        "value": 169,
+        "currency": "RUB",
+        "currentPriceVerified": false
+      },
+      "replacesPrintedPlu": "78037576",
+      "replacedProductRaw": "СПК Чиабатта с курицей и моцарелой 155г",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 1,
+        "section": "Вводимый ассортимент",
+        "row": 3
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "plu": "78038274",
+      "productName": "Клаб сэндвич с индейкой и томатами 110г",
+      "salesMassObservation": {
+        "raw": "110г",
+        "unit": "g",
+        "grams": 110,
+        "basis": "SALE_NAME_HEADER"
+      },
+      "salePriceObservation": {
+        "raw": "169",
+        "value": 169,
+        "currency": "RUB",
+        "currentPriceVerified": false
+      },
+      "replacesPrintedPlu": "78037620",
+      "replacedProductRaw": "СПК Сэндвич с мортаделлой/твор.сыр.100г",
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 1,
+        "section": "Вводимый ассортимент",
+        "row": 4
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    }
+  ],
+  "addressProgramStores": [
+    {
+      "sapCode": "2068",
+      "storeName": "Киевская",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 1
+      }
+    },
+    {
+      "sapCode": "2701",
+      "storeName": "Волжский б-р",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 2
+      }
+    },
+    {
+      "sapCode": "B327",
+      "storeName": "Метрополис",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 3
+      }
+    },
+    {
+      "sapCode": "B129",
+      "storeName": "Русаковская 31",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 4
+      }
+    },
+    {
+      "sapCode": "2000",
+      "storeName": "Новокосино",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 5
+      }
+    },
+    {
+      "sapCode": "B142",
+      "storeName": "Милашенкова-4",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 6
+      }
+    },
+    {
+      "sapCode": "B320",
+      "storeName": "Восстания",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 7
+      }
+    },
+    {
+      "sapCode": "2060",
+      "storeName": "Крылатское",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 8
+      }
+    },
+    {
+      "sapCode": "2637",
+      "storeName": "Славянка",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 9
+      }
+    },
+    {
+      "sapCode": "2076",
+      "storeName": "Зеленоград",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 10
+      }
+    },
+    {
+      "sapCode": "B322",
+      "storeName": "Руднева",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 11
+      }
+    },
+    {
+      "sapCode": "B324",
+      "storeName": "Павелецкая Плаза",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 12
+      }
+    },
+    {
+      "sapCode": "B153",
+      "storeName": "Щука",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 13
+      }
+    },
+    {
+      "sapCode": "2341",
+      "storeName": "Зеленоград-3",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 14
+      }
+    },
+    {
+      "sapCode": "B500",
+      "storeName": "Одинцово, Ракетчиков 11",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 15
+      }
+    },
+    {
+      "sapCode": "2414",
+      "storeName": "ЖК Измайловский",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 16
+      }
+    },
+    {
+      "sapCode": "2273",
+      "storeName": "Норд",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 17
+      }
+    },
+    {
+      "sapCode": "B447",
+      "storeName": "Плесецкая",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 18
+      }
+    },
+    {
+      "sapCode": "2333",
+      "storeName": "Шипиловский",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 19
+      }
+    },
+    {
+      "sapCode": "B213",
+      "storeName": "Дунайский",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 20
+      }
+    },
+    {
+      "sapCode": "2572",
+      "storeName": "Красногорск Подмосковный",
+      "scope": "SANDWICH_ADDRESS_PROGRAM",
+      "clusterMembership": null,
+      "currentEligibilityVerified": false,
+      "source": {
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "pageNumber": 2,
+        "section": "Адресная программа",
+        "row": 21
+      }
+    }
+  ],
+  "introductionDateObservation": {
+    "raw": "ориентировочно с 13 июля 2026",
+    "date": "2026-07-13",
+    "status": "TENTATIVE_SOURCE_DATE"
+  }
+}

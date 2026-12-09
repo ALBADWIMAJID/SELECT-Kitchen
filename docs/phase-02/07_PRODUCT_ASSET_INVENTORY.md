@@ -1,0 +1,7 @@
+# 07 · Product assets
+
+Private staging contains 74 original photographs and 66 QR crops. Sixty-six photos are tied to printed pick-list PLUs. Four sandwich manual photos have source-supported matching sale PLUs. Four combined Shawarma/Shaverma manual pictures remain ambiguous and unassigned to a sales PLU. Coverage is 70 of 75 commercial identities with a mapped photo. All 66 pick-list QR crops were decoded locally. Numeric payloads independently matched the printed PLUs in these 66 cases. No QR decode failed in the reviewed set. [Image manifest](../../data/staging/reconciled/image-manifest.json), [private QR manifest](../../data/staging/reconciled/qr-manifest.json), [local contact sheet](../../data/staging/assets/product-photo-contact-sheet.png).
+
+Pick-list p. 1 includes 13 product cells, p. 2 eight, p. 3 ten, p. 4 twenty, and p. 5 fifteen. Pages 6 and 7 cover procedures. The pick-list photos use original image objects with placement orientation preserved. Manual images use source page crops. Manifests carry source filenames, page, location, dimensions, identifier status and file hashes. Whole and sliced Mexican pizza use independent pick-list placements tied to their printed PLUs. The slice technical card's whole-pizza picture was excluded. The pilot has no actionable asset fields.
+
+The pipeline checks the staged paths and file hashes before reuse. `--refresh-assets` re-extracts from the originals and decodes the symbols locally. The verification report records the executed validation. [Validation report](08_DATA_VALIDATION_REPORT.md).

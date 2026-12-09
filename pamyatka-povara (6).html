@@ -1,0 +1,1645 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d69389">
+<title>SELECT · Памятки повара</title>
+<style>
+  :root{
+    --bg:#f7efe9; --card:#ffffff; --ink:#241f1d; --mut:#8a7f78; --line:#eadfd8;
+    --ok:#5da021; --okbg:#eef6e2;
+    --warnbg:#fdf3df; --warnbd:#e5b566;
+    --red:#cf4b3f; --redbg:#fbe9e5; --redbd:#e8a79e;
+    --blue:#2e6e63; --bluebg:#e7f4f1; --bluebd:#bfe0da;
+    --salmon:#d69389; --terra:#c16e60; --blush:#f1ddda; --green:#76b72d; --teal:#6bbaad;
+    --r:18px; --acc:#c16e60;
+  }
+  *{box-sizing:border-box}
+  html{font-size:16px}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-tap-highlight-color:transparent; touch-action:manipulation; line-height:1.45;
+  }
+  button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;touch-action:manipulation}
+  header{position:sticky;top:0;z-index:60;background:var(--salmon);border-bottom:3px solid var(--green);padding-top:env(safe-area-inset-top)}
+  .hrow{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:.25rem;height:3.5rem;padding:0 .5rem}
+  .hbtn{flex:0 0 auto;min-width:2.75rem;height:2.75rem;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;position:relative;color:#fff}
+  .hbtn:active{background:rgba(255,255,255,.25)}
+  .hbtn.off{visibility:hidden}
+  #hTitle{flex:1;font-weight:800;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 .25rem;color:#fff}
+  .brand{display:flex;align-items:center;gap:.45rem}
+  .brand .clover{width:1.5rem;height:1.5rem;color:var(--green);flex:0 0 auto}
+  .brand b{font-weight:900;letter-spacing:.06em;color:#241f1d;font-size:1.15rem}
+  .brand small{font-weight:600;font-size:.72rem;color:#fff;opacity:.95;line-height:1.1}
+  #fontBtn{font-weight:800;font-size:1rem;letter-spacing:-.5px}
+  #tBadge{position:absolute;top:2px;right:0;background:var(--red);color:#fff;font-size:.62rem;font-weight:800;min-width:1.05rem;height:1.05rem;border-radius:999px;display:none;align-items:center;justify-content:center;padding:0 3px}
+  .panelDrop{position:sticky;top:3.5rem;z-index:55;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(90,50,40,.12);display:none}
+  .panelDrop.open{display:block}
+  .panelIn{max-width:900px;margin:0 auto;padding:.7rem .9rem;max-height:65vh;overflow:auto}
+  .searchInput{width:100%;padding:.8rem 1rem;font-size:1.05rem;border:2px solid var(--line);border-radius:12px;background:var(--bg);outline:none}
+  .searchInput:focus{border-color:var(--salmon);background:#fff}
+  .sres{display:flex;align-items:center;gap:.7rem;width:100%;text-align:left;padding:.7rem .4rem;border-bottom:1px solid var(--line)}
+  .sres:active{background:#faf3ef}
+  .sres .em{font-size:1.4rem}
+  .sres b{display:block;font-size:.98rem}
+  .sres small{color:var(--mut)}
+  .empty{color:var(--mut);text-align:center;padding:1.2rem 0}
+  .trow{display:flex;align-items:center;gap:.7rem;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .trow .tt{flex:1}
+  .trow .tleft{font-weight:800;font-variant-numeric:tabular-nums;font-size:1.1rem}
+  .trow .tleft.done{color:var(--red)}
+  .tcancel{padding:.45rem .8rem;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:600;font-size:.85rem}
+  main{max-width:900px;margin:0 auto;padding:1rem .9rem 5.5rem}
+  .crumb{color:var(--mut);font-size:.85rem;margin:.1rem 0 .6rem}
+  .h1{font-size:1.4rem;font-weight:800;margin:.2rem 0 .3rem;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+  .sub{color:var(--mut);font-size:.92rem;margin-bottom:.9rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:.7rem}
+  .tile{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--acc);border-radius:var(--r);
+    padding:.95rem .95rem 1rem;display:flex;flex-direction:column;gap:.15rem;min-height:118px;text-align:left;
+    box-shadow:0 2px 6px rgba(120,70,55,.07)}
+  .tile:active{transform:scale(.97)}
+  .tile .em{font-size:2.05rem;line-height:1.15}
+  .tile b{font-size:1.02rem;margin-top:.3rem}
+  .tile small{color:var(--mut);font-size:.8rem}
+  .tile.util{border-top-color:var(--teal);background:linear-gradient(180deg,#eef7f4,#fff)}
+  .tile.upd{border-top-color:var(--green);background:linear-gradient(180deg,#f0f7e6,#fff)}
+  .tabs{display:flex;gap:.5rem;position:sticky;top:3.5rem;z-index:40;background:var(--bg);padding:.55rem 0 .65rem;flex-wrap:wrap}
+  .tab{flex:1;padding:.68rem .5rem;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:.92rem;text-align:center;white-space:nowrap}
+  .tab.on{background:var(--terra);color:#fff;border-color:var(--terra)}
+  .item{display:flex;align-items:center;gap:.8rem;width:100%;background:#fff;border:1px solid var(--line);border-radius:var(--r);
+    padding:.8rem .95rem;margin-bottom:.6rem;text-align:left;min-height:66px;box-shadow:0 2px 5px rgba(120,70,55,.05)}
+  .item:active{transform:scale(.985);background:#fdf9f6}
+  .item .em{font-size:1.75rem;flex:0 0 auto}
+  .item .it{flex:1;min-width:0}
+  .item b{display:block;font-size:1rem}
+  .item small{color:var(--mut);font-size:.82rem;display:block;margin-top:.1rem}
+  .pill{flex:0 0 auto;background:var(--green);color:#fff;border-radius:999px;padding:.28rem .65rem;font-weight:800;font-size:.82rem;white-space:nowrap}
+  .chev{color:#cbb9ae;font-size:1.2rem;flex:0 0 auto}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem;margin:.85rem 0;box-shadow:0 2px 5px rgba(120,70,55,.05)}
+  .card h2{margin:0 0 .6rem;font-size:1.06rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+  .card h2 .right{margin-left:auto;font-size:.8rem;color:var(--mut);font-weight:600}
+  .weight{background:var(--green);color:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.85rem;font-weight:800}
+  .cut{background:var(--blush);color:#a4544a;border-radius:999px;padding:.25rem .7rem;font-size:.82rem;font-weight:700}
+  .ing{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.5rem 0;border-bottom:1px dashed var(--line);width:100%;text-align:left}
+  .ing:last-child{border-bottom:none}
+  .ing > span:first-child::before{content:"\2661  ";color:var(--green);font-weight:700}
+  .ing .q{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .ing.link{cursor:pointer}
+  .ing.link:active{background:#faf3ef}
+  .ing.link span:first-child{color:var(--blue)}
+  .ing.link .q::after{content:" \203A";color:#cbb9ae}
+  .seg{display:inline-flex;background:#f2e7e0;border-radius:999px;padding:3px;margin-bottom:.5rem;flex-wrap:wrap}
+  .seg button{padding:.42rem .85rem;border-radius:999px;font-weight:700;font-size:.88rem;color:#7a6a5f}
+  .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(120,70,55,.25)}
+  .yield{font-size:.88rem;color:var(--mut);margin-top:.5rem}
+  .yield b{color:var(--ink)}
+  .pbarWrap{height:6px;background:#f2e7e0;border-radius:99px;overflow:hidden;margin:.2rem 0 .6rem}
+  .pbar{height:100%;width:0;background:var(--green);border-radius:99px;transition:width .25s}
+  .step{display:flex;gap:.75rem;padding:.7rem .5rem;border-radius:12px;cursor:pointer;align-items:flex-start}
+  .step + .step{border-top:1px solid #f5ece6}
+  .step:active{background:#faf3ef}
+  .step .num{flex:0 0 1.9rem;height:1.9rem;border-radius:50%;background:var(--blush);color:#a4544a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;margin-top:.1rem}
+  .step .stx{flex:1;font-size:.98rem}
+  .step.done{opacity:.5}
+  .step.done .num{background:var(--green);color:#fff}
+  .resetBtn{font-size:.8rem;font-weight:700;color:var(--blue);background:var(--bluebg);border-radius:999px;padding:.32rem .75rem}
+  .hint{font-size:.8rem;color:var(--mut);margin-top:.55rem}
+  .tchip{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;padding:.5rem .9rem;border-radius:999px;
+    background:var(--bluebg);border:1px solid var(--bluebd);color:var(--blue);font-weight:800;font-size:.92rem;
+    font-variant-numeric:tabular-nums;min-height:2.4rem}
+  .tchip.run{background:#4f9d8f;border-color:#4f9d8f;color:#fff}
+  .tchip.fin{background:var(--red);border-color:var(--red);color:#fff;animation:blink .7s infinite alternate}
+  @keyframes blink{from{opacity:1}to{opacity:.55}}
+  .warn{background:var(--warnbg);border:1px solid var(--warnbd);border-radius:12px;padding:.65rem .85rem;margin:.55rem 0;font-size:.93rem}
+  .warn.danger{background:var(--redbg);border-color:var(--redbd)}
+  .warn.info{background:var(--bluebg);border-color:var(--bluebd)}
+  .warn b:first-child{white-space:nowrap}
+  .quote{background:#faf0ec;border-left:4px solid var(--salmon);border-radius:8px;padding:.6rem .8rem;margin:.5rem 0;font-size:.92rem;color:#6b4a42;font-style:italic}
+  .schips{display:flex;gap:.5rem;flex-wrap:wrap}
+  .schip{background:var(--bluebg);color:var(--blue);border-radius:999px;padding:.4rem .8rem;font-weight:800;font-size:.9rem}
+  .schip.time{background:var(--okbg);color:#4c7d1a}
+  .schip.note{background:var(--bg);color:#7a6a5f;font-weight:600}
+  .src{color:#b3a49b;font-size:.78rem;margin-top:1rem;text-align:center}
+  .cond{display:inline-block;border-radius:8px;padding:.15rem .45rem;font-size:.78rem;font-weight:800;white-space:nowrap}
+  .cond.f{background:var(--bluebg);color:var(--blue)}
+  .cond.r{background:#f4ece6;color:#7a6a5f}
+  .cond.z{background:#e3ecf4;color:#33608c}
+  table.shelf{width:100%;border-collapse:collapse;font-size:.9rem}
+  table.shelf th{text-align:left;color:var(--mut);font-size:.78rem;font-weight:700;padding:.3rem .4rem;border-bottom:2px solid var(--line)}
+  table.shelf td{padding:.55rem .4rem;border-bottom:1px solid #f5ece6;vertical-align:top}
+  table.shelf td.tt{font-weight:800;white-space:nowrap}
+  table.shelf tr:last-child td{border-bottom:none}
+  .legend{display:flex;gap:.45rem;flex-wrap:wrap;font-size:.8rem;color:var(--mut);margin-bottom:.4rem}
+  details{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;margin:.85rem 0}
+  summary{font-weight:700;cursor:pointer}
+  details ul{margin:.6rem 0 .2rem;padding-left:1.2rem;color:var(--mut);font-size:.88rem}
+  #toast{position:fixed;left:50%;bottom:calc(1.1rem + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(150%);
+    background:#2b2320;color:#fff;padding:.8rem 1.2rem;border-radius:14px;font-weight:700;font-size:.95rem;z-index:90;
+    box-shadow:0 8px 24px rgba(60,30,20,.35);transition:transform .3s;max-width:92vw;text-align:center}
+  #toast.show{transform:translateX(-50%) translateY(0)}
+  .foot{color:#b3a49b;font-size:.78rem;text-align:center;margin-top:1.6rem}
+  .bigbtn{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;padding:.85rem 1rem;border-radius:12px;
+    font-weight:800;font-size:1rem;margin:.45rem 0;border:1px solid var(--line);background:var(--bg);min-height:3.1rem}
+  .bigbtn:active{transform:scale(.98)}
+  .bigbtn.pri{background:var(--terra);border-color:var(--terra);color:#fff}
+  .bigbtn.dgr{background:var(--redbg);border-color:var(--redbd);color:var(--red)}
+  .bigbtn.armed{background:var(--red);border-color:var(--red);color:#fff}
+  .docrow{display:flex;align-items:center;gap:.6rem;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .docrow .dn{flex:1;min-width:0}
+  .docrow .dn b{display:block;font-size:.92rem;word-break:break-word}
+  .docrow .dn small{color:var(--mut)}
+  .docbtn{padding:.5rem .8rem;border-radius:10px;background:var(--bluebg);color:var(--blue);font-weight:700;font-size:.85rem;white-space:nowrap}
+  .docbtn.del{background:var(--redbg);color:var(--red)}
+  .calcres{font-size:1.05rem;font-weight:800;margin-top:.6rem;color:#4c7d1a}
+  textarea.jsonfall{width:100%;min-height:140px;font-size:.75rem;font-family:ui-monospace,monospace;border:1px solid var(--line);border-radius:10px;padding:.5rem;margin-top:.5rem}
+  iframe.docview{width:100%;height:72vh;border:1px solid var(--line);border-radius:12px;background:#fff}
+  @media (min-width:640px){
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <button class="hbtn off" id="backBtn" data-act="back" aria-label="Назад">←</button>
+    <div id="hTitle"><span class="brand"><svg class="clover" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M12 12C12 6.8 8.9 3.6 6.3 4.7 3.9 5.7 4.3 9.6 12 12Z"/><path d="M12 12C17.2 12 20.4 8.9 19.3 6.3 18.3 3.9 14.4 4.3 12 12Z"/><path d="M12 12C12 17.2 15.1 20.4 17.7 19.3 20.1 18.3 19.7 14.4 12 12Z"/><path d="M12 12C6.8 12 3.6 15.1 4.7 17.7 5.7 20.1 9.6 19.7 12 12Z"/></g></svg><b>SELECT</b><small>кафе<br>Перекрёсток</small></span></div>
+    <button class="hbtn" id="fontBtn" data-act="font" aria-label="Размер текста">Аа</button>
+    <button class="hbtn" data-act="timersPanel" aria-label="Таймеры">⏱<span id="tBadge"></span></button>
+    <button class="hbtn" data-act="searchPanel" aria-label="Поиск">🔍</button>
+  </div>
+</header>
+
+<div class="panelDrop" id="searchPanel">
+  <div class="panelIn">
+    <input class="searchInput" id="searchInput" type="search" placeholder="Поиск: продукт, ингредиент, срок…" autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</div>
+
+<div class="panelDrop" id="timerPanel">
+  <div class="panelIn">
+    <div style="font-weight:800;margin-bottom:.4rem">⏱ Активные таймеры</div>
+    <div id="timerList"></div>
+  </div>
+</div>
+
+<main id="app"></main>
+<div id="toast"></div>
+<input type="file" id="jsonFile" accept=".json,application/json" hidden>
+<input type="file" id="pdfFile" accept="application/pdf,.pdf" multiple hidden>
+
+<script>
+"use strict";
+/* ═══════════════ ОБЩИЕ ФОРМУЛИРОВКИ ═══════════════ */
+const BAKE = {t:"Разогреваем печь до 300–350 °C и с помощью лопаты помещаем пиццу в печь. Выпекаем 2,5–3 мин, поворачивая пиццу для равномерного выпекания.", timer:180, tl:"выпекание"};
+const DOUGH = "Кладём шарик теста на стол, придаём форму плоского круга, формируем борты. Ладонями растягиваем тесто от центра к краям до размера скрина. Важно: толщина теста равномерная по всей окружности.";
+const SCREEN = "Перекладываем тесто на скрин.";
+const OIL = "Смазываем по кругу бортики теста (1,5 см) подсолнечным маслом с помощью силиконовой кисточки.";
+const SAUCET = "Томатный соус равномерно распределяем специальным половником, отступая 1,5 см от края.";
+const CHEESET = "Моцареллу равномерно насыпаем на соус по кругу от края к центру, закрывая сыром соус у бортов.";
+const CUT8 = "Разрезаем готовую пиццу ножом для пиццы на 8 одинаковых кусков. Важно: готовить и нарезать пиццу только в перчатках!";
+const GLOVE = "Готовить и нарезать пиццу необходимо в перчатках!";
+const R34 = "Выкладываем рис на шершавую часть листа Нори равномерно (на 3/4 листа), слегка прижимаем макисоном.";
+const RFLIP = "Выкладываем рис на шершавую часть листа Нори равномерно, слегка прижимаем макисоном и переворачиваем.";
+const SQ = "Сворачиваем ролл квадратной формы.";
+const C8 = "Повторно обжимаем ролл макисоном, подравниваем края, нарезаем ролл на 8 частей.";
+const UP = "Выкладываем ролл срезами вверх, как на фото.";
+const SALAM = {t:"Помещаем гастроёмкость в саламандру (200 °C) и запекаем 3–5 минут.", timer:300, tl:"саламандра"};
+const HATUP = "Выкладываем ролл в контейнер шапкой вверх, как на фото.";
+const ST_ROLL = [["❄ +2…+6 °C",""],["⏱ 24 ч","time"],["Готовые роллы / онигири","note"]];
+const ST_HOT = [["🌡 +15…+25 °C",""],["⏱ 12 ч","time"]];
+
+/* ═══════════════ КАТЕГОРИИ ═══════════════ */
+const CATS = {
+  pizza:      {title:"Пицца", emoji:"🍕", color:"#c16e60", tabs:[["r","Пиццы"],["k","К-пицца"],["pf","Тесто ПФ"]]},
+  burgers:    {title:"Бургеры", emoji:"🍔", color:"#cf8a4b", tabs:[["r","Рецепты"],["pf","Заготовки ПФ"]]},
+  shawarma:   {title:"Шаурма · Шаверма", emoji:"🌯", color:"#d69389", tabs:[["r","Шаурма"],["pf","Заготовки ПФ"]]},
+  sandwiches: {title:"Сэндвичи КОК", emoji:"🥪", color:"#76b72d", tabs:[["r","Сэндвичи"],["info","Правила и полка"]]},
+  bowls:      {title:"Боулы", emoji:"🥗", color:"#6bbaad", tabs:[["r","Рецепты"]]},
+  rolls:      {title:"Роллы", emoji:"🍣", color:"#58a89a", tabs:[["r","Роллы"],["bake","Запечённые"],["pf","Заготовки ПФ"]]},
+  sushi:      {title:"Онигири · Сеты · Буррито", emoji:"🍙", color:"#94c25a", tabs:[["onigiri","Онигири"],["sets","Сеты"],["burrito","Буррито"]]}
+};
+
+/* ═══════════════ РЕЦЕПТЫ ═══════════════ */
+const RECIPES = [
+/* ───────── ПИЦЦА ───────── */
+{id:"pz-pepperoni",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Пепперони",weight:"920 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус томатный","160 г"],["Сыр моцарелла тёртый","140 г"],["Масло подсолнечное","2 г"],["Пепперони","100 г"]],
+ steps:[DOUGH,SCREEN,OIL,SAUCET,CHEESET,"Пепперони выкладываем по кругу от края к центру.",BAKE,CUT8],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-ham",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Ветчина-грибы",weight:"950 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус томатный","160 г"],["Сыр моцарелла тёртый","140 г"],["Масло подсолнечное","2 г"],["Ветчина","70 г"],["Шампиньоны (полуслайсы)","50 г"]],
+ steps:[DOUGH,SCREEN,SAUCET+" "+CHEESET,"Слайсы ветчины равномерно распределяем по кругу от края к центру.","Шампиньоны нарезаем полуслайсами 4–6 мм, выкладываем в произвольной форме, максимально заполняя пустые места.",BAKE,CUT8],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-meat",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Мясная",weight:"910 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус томатный","160 г"],["Сыр моцарелла тёртый","140 г"],["Масло подсолнечное","2 г"],["Курица жареная для шаурмы (кубик 1×1 см)","40 г"],["Бекон (слайсы)","40 г"],["Ветчина","30 г"],["Пепперони","20 г"]],
+ steps:[DOUGH,SCREEN,SAUCET+" "+CHEESET,"Бекон нарезаем слайсами шириной 4–5 см, выкладываем на середину пиццы по кругу.","Ветчину и пепперони выкладываем по внешнему кругу и по 2 слайса в центр пиццы, чередуя их.","Курицу (кубик 1×1 см) выкладываем в произвольной форме, максимально заполняя пустые места.",BAKE,CUT8],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-alfredo",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Альфредо",weight:"880 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус Альфредо","110 г"],["Сыр моцарелла тёртый","120 г"],["Масло подсолнечное","2 г"],["Курица жареная для шаурмы (кубик 1×1 см)","80 г"],["Помидоры (кубик 1×1 см)","40 г"]],
+ steps:[DOUGH,SCREEN,OIL,"Соус Альфредо равномерно распределяем специальным половником, отступая 1,5 см от края.","Моцареллу равномерно насыпаем на соус по кругу от края к центру.","Курицу и помидоры (кубик 1×1 см) выкладываем в произвольной форме, максимально заполняя пустые места.",BAKE,CUT8],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-mexican",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Мексиканская",weight:"998 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус томатный","160 г"],["Сыр моцарелла тёртый","140 г"],["Масло подсолнечное","2 г"],["Ветчина","70 г"],["Лук красный (перья)","30 г"],["Перец халапеньо (кубик 0,5×0,5 см)","30 г"],["Помидоры (кубик 1×1 см)","30 г"],["Перец зелёный сладкий (соломка)","30 г"],["Соус «Барбекю»","40 г"]],
+ steps:[DOUGH,SCREEN,SAUCET+" "+CHEESET,"Слайсы ветчины распределяем по кругу от края к центру. Красный лук нарезаем перьями 3–5 мм и выкладываем по кругу, максимально заполняя пустые места.","Зелёный перец соломкой равномерно распределяем по кругу от края к центру.","Помидоры (кубик 1×1 см) выкладываем в произвольной форме, заполняя пустые места. Халапеньо (кубик 0,5×0,5 см) равномерно раскладываем по кругу от края к центру.",BAKE,"Разрезаем готовую пиццу на 8 одинаковых кусков. Сверху зигзагообразно наносим соус «Барбекю». "+GLOVE],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-bbq",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Барбекю",weight:"980 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус томатный","160 г"],["Сыр моцарелла тёртый","140 г"],["Масло подсолнечное","2 г"],["Курица жареная для шаурмы (кубик 1×1 см)","90 г"],["Лук красный (перья)","30 г"],["Соус «Барбекю»","40 г"]],
+ steps:[DOUGH,SCREEN,SAUCET+" "+CHEESET,"Курицу (кубик 1×1 см) выкладываем в произвольной форме.","Красный лук нарезаем перьями 3–5 мм, выкладываем по кругу, максимально заполняя пустые места.",BAKE,"Разрезаем готовую пиццу ножом для пиццы на 8 одинаковых кусков.","Сверху на пиццу зигзагообразно наносим соус «Барбекю». "+GLOVE],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-margarita",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Маргарита",weight:"815 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус томатный","160 г"],["Сыр моцарелла тёртый","180 г"],["Масло подсолнечное","2 г"],["Помидоры (кубик 1×1 см)","100 г"]],
+ steps:[DOUGH,SCREEN,OIL,SAUCET,CHEESET,"Помидоры (кубик 1×1 см) выкладываем по пицце в произвольной форме.",BAKE,CUT8],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-4cheese",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Четыре сыра",weight:"835 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус сливочный","80 г"],["Сыр моцарелла тёртый","130 г"],["Масло подсолнечное","2 г"],["Сыр Чеддер","30 г"],["Сыр Горгонзола","30 г"],["Сыр Пармезан","30 г"]],
+ steps:[DOUGH,SCREEN,OIL,"Сливочный соус равномерно распределяем специальным половником, отступая 1,5 см от края.",CHEESET,"Тёртые на крупной тёрке Чеддер и Горгонзолу равномерно посыпаем поверх моцареллы.",BAKE,"Готовую пиццу равномерно посыпаем сыром Пармезан и разрезаем ножом для пиццы на 8 одинаковых кусков. "+GLOVE],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"pz-tomyam",cat:"pizza",tab:"r",emoji:"🍕",name:"Пицца Том Ям",weight:"900 г",src:"Памятка по приготовлению пиццы",
+ ing:[["Тесто для пиццы 600 г п/ф","1 шт"],["Соус Том Ям","80 г (40 + 40)"],["Сыр моцарелла тёртый","120 г"],["Масло подсолнечное","2 г"],["Курица жареная для шаурмы (кубик 1×1 см)","100 г"],["Шампиньоны (полуслайсы)","30 г"],["Помидоры (кубик 1×1 см)","40 г"],["Перец зелёный сладкий (соломка)","30 г"]],
+ steps:[DOUGH,SCREEN,OIL,"Соус Том Ям (40 г) равномерно распределяем по пицце, отступая 1,5 см от края. Моцареллу насыпаем на соус по кругу от края к центру, закрывая сыром соус у бортов.","Курицу и помидоры (кубик 1×1 см) выкладываем в произвольной форме, максимально заполняя пустые места.","Шампиньоны нарезаем полуслайсами 4–6 мм, выкладываем в произвольной форме, заполняя пустые места. Зелёный перец соломкой распределяем по кругу от края к центру.",BAKE,"Разрезаем готовую пиццу на 8 одинаковых кусков. Сверху зигзагообразно наносим ещё 40 г соуса Том Ям. "+GLOVE],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+
+/* ───────── К-ПИЦЦА ───────── */
+{id:"k-burger",cat:"pizza",tab:"k",emoji:"🍕",name:"К-пицца бургер",weight:"192 г",src:"Памятка по приготовлению К-пиццы",
+ ing:[["Тесто для пиццы 110 г пф","1 шт"],["Соус томатный","16 г"],["Сыр моцарелла тёртый","30 г"],["Огурцы маринованные (слайс)","10 г"],["Котлета говяжья жареная (кубик 1×1 см)","26 г"],["Соус «Барбекю»","14 г"],["Приправа «Лук жареный»","10 г"]],
+ steps:["Кладём шарик теста на стол, придаём прямоугольно-вытянутую форму. Докером ДВАЖДЫ проводим по тесту, формируя мелкие отверстия. Важно: не формируем борты — толщина теста равномерная по всей длине.","Перекладываем тесто в форму для К-пиццы так, чтобы оно равномерно распределилось по дну формы.","Томатный соус равномерно распределяем по всей поверхности теста, моцареллу равномерно посыпаем на томатный соус по всей поверхности.","Огурец маринованный (слайсы 0,2–0,3 см) и обжаренную говяжью котлету, нарезанную кубиком 1×1 см, равномерно раскладываем поверх моцареллы.",{t:"Разогреваем печь до 300–350 °C, с помощью лопаты помещаем форму с пиццей в печь. Выпекаем по таймеру 5 минут.",timer:300,tl:"К-пицца в печи"},"Достаём форму с пиццей из печи, выкладываем на железный стол / гастроёмкость. Важно: выкладывать горячую форму на стол с разделочным покрытием строго запрещено!","Готовую пиццу с помощью лопатки перекладываем из формы в контейнер. Сверху зигзагообразно наносим соус барбекю и посыпаем жареным луком.",{t:"Ждём, когда пицца остынет — около 5 минут, после этого закрываем контейнер крышкой.",timer:300,tl:"остывание К-пиццы"}],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"k-grill",cat:"pizza",tab:"k",emoji:"🍕",name:"К-пицца мясная гриль",weight:"192 г",src:"Памятка по приготовлению К-пиццы",
+ ing:[["Тесто для пиццы 110 г пф","1 шт"],["Соус томатный","16 г"],["Сыр моцарелла тёртый","30 г"],["Пепперони","8 г"],["Бекон (слайс)","16 г"],["Курица жареная для шаурмы (кубик 1×1 см)","20 г"],["Соус майонезный «Гриль тейсти»","16 г"]],
+ steps:["Кладём шарик теста на стол, придаём прямоугольно-вытянутую форму. Докером ДВАЖДЫ проводим по тесту, формируя мелкие отверстия. Важно: не формируем борты — толщина теста равномерная по всей длине.","Перекладываем тесто в форму для К-пиццы так, чтобы оно равномерно распределилось по дну формы.","Томатный соус равномерно распределяем по всей поверхности теста, моцареллу равномерно посыпаем на томатный соус по всей поверхности.","Сверху выкладываем пепперони и слайсы бекона в шахматном порядке, курицу для шаурмы нарезаем кубиком 1×1 см и раскладываем поверх пиццы.",{t:"Разогреваем печь до 300–350 °C, с помощью лопаты помещаем форму с пиццей в печь. Выпекаем по таймеру 5 минут.",timer:300,tl:"К-пицца в печи"},"Достаём форму с пиццей из печи, выкладываем на железный стол / гастроёмкость. Важно: выкладывать горячую форму на стол с разделочным покрытием строго запрещено!","Готовую пиццу с помощью лопатки перекладываем из формы в контейнер. Сверху зигзагообразно наносим соус гриль тейсти.",{t:"Ждём, когда пицца остынет — около 5 минут, после этого закрываем контейнер крышкой.",timer:300,tl:"остывание К-пиццы"}],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+{id:"k-pepbbq",cat:"pizza",tab:"k",emoji:"🍕",name:"К-пицца пепперони барбекю",weight:"168 г",src:"Памятка по приготовлению К-пиццы",
+ ing:[["Тесто для пиццы 110 г пф","1 шт"],["Соус томатный","16 г"],["Сыр моцарелла тёртый","30 г"],["Пепперони","20 г"],["Соус «Барбекю»","16 г"]],
+ steps:["Кладём шарик теста на стол, придаём прямоугольно-вытянутую форму. Докером ДВАЖДЫ проводим по тесту, формируя мелкие отверстия. Важно: не формируем борты — толщина теста равномерная по всей длине.","Перекладываем тесто в форму для К-пиццы так, чтобы оно равномерно распределилось по дну формы.","Томатный соус равномерно распределяем по всей поверхности теста, моцареллу равномерно посыпаем на томатный соус по всей поверхности.","Выкладываем сверху пепперони в ряд, по 5 шт с каждой стороны.",{t:"Разогреваем печь до 300–350 °C, с помощью лопаты помещаем форму с пиццей в печь. Выпекаем по таймеру 5 минут.",timer:300,tl:"К-пицца в печи"},"Достаём форму с пиццей из печи, выкладываем на железный стол / гастроёмкость. Важно: выкладывать горячую форму на стол с разделочным покрытием строго запрещено!","Готовую пиццу с помощью лопатки перекладываем из формы в контейнер. Сверху зигзагообразно наносим соус барбекю.",{t:"Ждём, когда пицца остынет — около 5 минут, после этого закрываем контейнер крышкой.",timer:300,tl:"остывание К-пиццы"}],
+ storage:ST_HOT.concat([["Готовая пицца / кусок","note"]])},
+
+/* ───────── ТЕСТО ПФ ───────── */
+{id:"pf-dough",cat:"pizza",tab:"pf",emoji:"🫓",name:"Тесто для пиццы — замес",cut:"Шарики по 600 г",src:"Приготовление теста для пиццы",
+ batch:{sizes:[4,6,8,10,12,14,16],unit:" шт",def:2,
+  rows:[["Мука",[1500,2250,3000,3750,4500,5250,6000]],["Сахар-песок",[50,70,100,120,150,170,200]],["Масло подсолнечное",[40,60,80,100,120,140,160]],["Дрожжи сухие",[4,6,8,10,12,14,16]],["Вода охлаждённая",[900,1350,1800,2250,2700,3150,3600]],["Соль",[20,30,40,50,60,70,80]],["Разрыхлитель",[10,14,20,24,30,36,40]]],
+  extra:{out:[2400,3600,4800,6000,7200,8400,9600],rest:[129,193,258,322,387,451,504]}},
+ steps:["В отдельной ёмкости смешиваем воду +3…+10 °C и подсолнечное масло. Разрешается добавить в воду лёд. Воду заранее настаиваем в холодильнике. Важно: масло и воду храним в холодильнике!",{t:"Сухие ингредиенты засыпаем в тестомес, включаем первую (самую медленную) скорость. Перемешиваем сухие ингредиенты 3 минуты.",timer:180,tl:"сухие ингредиенты"},"Тонкой струёй вливаем холодную воду с маслом в тестомес. Мешаем на первой скорости до полного размешивания — должна получиться «рваная» масса: тесто зернистое, собирается в клубок на стойку. Время: 4–10 шт — 5 минут, 11–16 шт — 7–8 минут. Не прерывайте процесс и не оставляйте тесто без присмотра!",{t:"Готовое тесто СРАЗУ выкладываем в гастроёмкость, замеряем температуру: должна быть +22…+25 °C. Накрываем пищевой плёнкой и оставляем при комнатной температуре не более чем на 5 минут.",timer:300,tl:"отдых теста"},"Обминаем тесто, формируем шарики по 600 г. Нижняя часть шарика обязательно ровная. Убираем тесто в холодильник.","Шарики выкладываем в лоток по 2–4 максимум — они не должны касаться друг друга. Контейнер закрываем крышкой. Чтобы достать тесто, используем скребок."],
+ warn:["danger:Более 16 шариков за один замес готовить ЗАПРЕЩЕНО!","danger:Запрещено смазывать маслом дно гастроёмкости и тесто сверху!","Использовать тесто можно СТРОГО через 6 часов после приготовления.","Через 24 часа проверьте тесто: если сильно поднялось и раздулось — пересоберите в шарик 600 г, оставьте настояться 3 часа и используйте в работу.","Контролируйте температуру холодильника. Не закрывайте лотками вентилятор в холодильнике."],
+ storage:[["❄ +2…+6 °C",""],["⏱ не более 48 ч","time"],["В работу — строго через 6 ч после замеса","note"]]},
+
+/* ───────── БУРГЕРЫ: сборка ───────── */
+{id:"bg-cheese",cat:"burgers",tab:"r",emoji:"🍔",name:"Бургер-гриль с сыром",weight:"200 г",src:"Памятка по приготовлению БУРГЕРЫ",
+ ing:[["Булочки для гамбургеров","1 шт"],["Котлета из говядины ПФ","1 шт"],["Огурцы маринованные","20 г"],["Соус «Гриль тейсти»","32 г (по 16 г на булочку)"],["Сыр плавленый «Чизбургер»","18 г"],["Помидоры (полукольца)","18 г"],["Лук красный (перья)","6 г"]],
+ steps:["На булочки (предварительно обжаренные в пресс-гриле) наносим соус «Гриль тейсти» зигзагообразно — по 16 г на каждую половинку.","На нижнюю булочку выкладываем котлету из говядины.","Сверху на котлету — маринованные огурцы.","Огурцы покрываем ломтиком плавленого сыра.","На плавленый сыр выкладываем помидоры, нарезанные полукольцами.","На помидоры — красный лук, нарезанный перьями.","Накрываем второй (верхней) половинкой булочки.","Упаковываем готовый бургер в конверт из пергамента, затем в коробку для бургера."],
+ warn:["Котлету перед сборкой подогреть: пицца-печь 270–277 °C — 3 мин, или пресс-гриль 200 °C — 3,5 мин. Бургер собираем на заказ из подогретой котлеты."],
+ storage:ST_HOT.concat([["Готовый бургер","note"]])},
+{id:"bg-chicken",cat:"burgers",tab:"r",emoji:"🍔",name:"Чикенбургер с хрустящим беконом",weight:"160 г",src:"Памятка по приготовлению БУРГЕРЫ",
+ ing:[["Булочки для гамбургеров","1 шт"],["Котлета из курицы ПФ","1 шт"],["Соус сливочный","20 г"],["Бекон жареный (слайсы)","8 г"],["Помидоры (полукольца)","16 г"],["Салат айсберг","10 г"]],
+ steps:["На нижнюю булочку (предварительно обжаренную в пресс-гриле) наносим сливочный соус.","На нижнюю булочку выкладываем котлету из курицы.","Сверху на котлету — жареный бекон (слайсы).","На бекон кладём помидоры, нарезанные полукольцами.","На помидоры — салат айсберг, предварительно порвав его руками.","Накрываем второй (верхней) половинкой булочки.","Упаковываем готовый бургер в конверт из пергамента, затем в коробку для бургера."],
+ warn:["Котлету перед сборкой подогреть: пицца-печь 270–277 °C — 3 мин, или пресс-гриль 200 °C — 3,5 мин. Бургер собираем на заказ из подогретой котлеты."],
+ storage:ST_HOT.concat([["Готовый бургер","note"]])},
+
+/* ───────── БУРГЕРЫ: ПФ ───────── */
+{id:"pf-beef-oven",cat:"burgers",tab:"pf",emoji:"🥩",name:"Котлета из говядины — пицца-печь",cut:"Из заморозки",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["На противень для запекания выкладываем замороженные котлеты из говядины в один слой.","Запекаем в пицца-печи при 270–277 °C в течение 17 минут.",{t:"Остужаем готовые котлеты при комнатной температуре 30 минут.",timer:1800,tl:"остывание котлет"},"Перекладываем в гастроёмкость, ставим маркировку сроком на 12 часов.","Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]],timers:{1:1020}},
+{id:"pf-beef-combi",cat:"burgers",tab:"pf",emoji:"🥩",name:"Котлета из говядины — пароконвектомат",cut:"Из заморозки",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Заранее разогреваем пароконвектомат до 160 °C, режим «жар и пар 50 %».","На противень выкладываем замороженные котлеты из говядины в один слой.","Запекаем при 160 °C в течение 15 минут, режим «жар и пар 50 %», на 1 режиме или 10 % мощности (в зависимости от пароконвектомата) — для равномерной прожарки.",{t:"Остужаем при комнатной температуре 30 минут.",timer:1800,tl:"остывание котлет"},"Перекладываем в гастроёмкость, маркировка на 12 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]],timers:{2:900}},
+{id:"pf-chick-oven",cat:"burgers",tab:"pf",emoji:"🍗",name:"Котлета из курицы — пицца-печь",cut:"Из заморозки",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["На противень выкладываем замороженные котлеты из курицы в один слой.","Запекаем в пицца-печи при 270–277 °C в течение 10 минут.",{t:"Остужаем при комнатной температуре 30 минут.",timer:1800,tl:"остывание котлет"},"Перекладываем в гастроёмкость, маркировка на 12 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]],timers:{1:600}},
+{id:"pf-chick-combi",cat:"burgers",tab:"pf",emoji:"🍗",name:"Котлета из курицы — пароконвектомат",cut:"Из заморозки",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Заранее разогреваем пароконвектомат до 160 °C, режим «жар и пар 50 %».","На противень выкладываем замороженные котлеты из курицы в один слой.","Запекаем при 160 °C в течение 10–12 минут, режим «жар и пар 50 %», на 1 режиме или 10 % мощности — для равномерной прожарки.",{t:"Остужаем при комнатной температуре 30 минут.",timer:1800,tl:"остывание котлет"},"Перекладываем в гастроёмкость, маркировка на 12 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]],timers:{2:720}},
+{id:"pf-reheat-oven",cat:"burgers",tab:"pf",emoji:"🔥",name:"Подогрев котлеты — пицца-печь",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["На противень выкладываем ранее приготовленные котлеты в один слой.","Подогреваем в пицца-печи при 270–277 °C в течение 3 минут.","Приготовляем свежий бургер на заказ из подогретой котлеты."],
+ timers:{1:180}},
+{id:"pf-reheat-grill",cat:"burgers",tab:"pf",emoji:"🔥",name:"Подогрев котлеты — пресс-гриль",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["На разогретый до 200 °C гриль выкладываем ранее приготовленные котлеты в один слой.","Подогреваем в течение 3,5 минут.","Приготовляем свежий бургер на заказ из подогретой котлеты."],
+ timers:{1:210}},
+{id:"pf-bun",cat:"burgers",tab:"pf",emoji:"🍞",name:"Булочка для гамбургера — пресс-гриль",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["На разогретый до 200–250 °C пресс-гриль выкладываем замороженную булочку срезами вниз.","Закрываем пресс-гриль.","Обжариваем булочки в течение 15 секунд."],
+ warn:["danger:Хранить готовую обжаренную булочку строго запрещено — жарим непосредственно перед сборкой!"],
+ timers:{2:15}},
+{id:"pf-tomato",cat:"burgers",tab:"pf",emoji:"🍅",name:"Помидоры ПФ",cut:"Полукольца 2–3 мм",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Обрабатываем помидоры солевым раствором в соответствии со стандартом.","У плода удаляем завязь ножом.","Разрезаем помидор пополам.","Половинки нарезаем полуслайсами толщиной 2–3 мм.","Перекладываем в гастроёмкость, маркировка на 12 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"pf-onion",cat:"burgers",tab:"pf",emoji:"🧅",name:"Лук красный ПФ",cut:"Перья 3–5 мм",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Очищаем лук от кожуры, тщательно промываем под проточной водой.","Ножом или тёркой нарезаем лук перьями (вдоль) толщиной 3–5 мм.","Перекладываем в гастроёмкость, маркировка на 12 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"pf-pickle",cat:"burgers",tab:"pf",emoji:"🥒",name:"Огурец маринованный ПФ",cut:"Кольца 0,5 см · длина 1–5 см",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Ножом нарезаем огурец кольцами длиной 1–5 см, толщиной 0,5 см.","Перекладываем в гастроёмкость, маркировка на 12 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"pf-bacon",cat:"burgers",tab:"pf",emoji:"🥓",name:"Бекон жареный ПФ",cut:"Слайсы",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Бекон п/ф выкладываем в металлическую гастроёмкость в один слой.","Обжариваем в пицца-печи при 300–350 °C в течение 4 минут.","Обжаренный бекон выкладываем в контейнер и даём остыть.","Храним при +2…+6 °C — 24 часа."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]],timers:{1:240}},
+{id:"pf-iceberg",cat:"burgers",tab:"pf",emoji:"🥬",name:"Салат Айсберг ПФ (рваный)",cut:"Рваный 5×5 см",src:"Памятка по подготовке ПФ для Бургеров",
+ steps:["Снимаем с кочана верхние, гнилые и тёмные листья, утилизируем их.","Тщательно промываем салат под проточной водой.","Руками рвём листья салата размером 5×5 см.","Перекладываем в гастроёмкость, маркировка на 6 часов. Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 6 ч","time"]]},
+{id:"pf-cream",cat:"burgers",tab:"pf",emoji:"🥫",name:"Сливочный соус ПФ",src:"Памятка по подготовке ПФ для Бургеров",
+ batch:{sizes:[100,500,1000],rows:[["Майонез",[60,300,600]],["Сливки",[42,210,420]],["Соль",[0.5,2.5,5]],["Перец чёрный молотый",[0.3,0.5,1]]]},
+ steps:["Сливки, соль и чёрный молотый перец тщательно перемешиваем венчиком до однородного состояния.","Добавляем майонез, перемешиваем до однородной массы.","Ставим вторичную маркировку на гастроёмкость или кондитерский мешок сроком на 48 часов.","Храним при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+
+/* ───────── ШАУРМА: сборка ───────── */
+{id:"sw-chicken",cat:"shawarma",tab:"r",emoji:"🌯",name:"Шаурма/шаверма с курицей",weight:"220 г",src:"Памятка по приготовлению шаурмы-шавермы",
+ ing:[["Тортилья","1 шт"],["Соус майонезный с BBQ","30 г"],["Капуста белокочанная","40 г"],["Огурцы для шаурмы/шавермы","20 г"],["Морковь по-корейски","20 г"],["Курица жареная для шаурмы (кубик 1×1 см)","50 г"]],
+ steps:["Выкладываем снизу в центр тортильи капусту белокочанную, нарезанную тонкой соломкой.","Сверху на капусту наносим соус майонезный с BBQ.","На соус равномерно выкладываем нарезанные огурцы.","Далее выкладываем морковь по-корейски (морковь не отжимаем).","Равномерно выкладываем нарезанную кубиком курицу.","Сворачиваем шаурму: загибаем тортилью снизу, затем по краям и сворачиваем до конца.",{t:"Выкладываем шаурму в разогретый до 200 °C гриль и жарим 15 секунд с каждой стороны.",timer:15,tl:"гриль — сторона"},"Упаковываем готовую шаурму согласно стандарту."],
+ storage:ST_HOT.concat([["Готовая шаурма","note"]])},
+{id:"sw-mini",cat:"shawarma",tab:"r",emoji:"🌯",name:"Шаурма/шаверма мини",weight:"170 г",src:"Памятка по приготовлению шаурмы-шавермы",
+ ing:[["Тортилья","1 шт"],["Соус майонезный с BBQ","20 г"],["Капуста белокочанная","40 г"],["Огурцы для шаурмы/шавермы","20 г"],["Курица жареная для шаурмы (кубик 1×1 см)","30 г"]],
+ steps:["Выкладываем снизу в центр тортильи капусту белокочанную, нарезанную тонкой соломкой.","Сверху на капусту наносим соус майонезный с BBQ.","На соус равномерно выкладываем нарезанные огурцы.","Равномерно выкладываем нарезанную кубиком курицу.","Сворачиваем шаурму: загибаем тортилью снизу, затем по краям и сворачиваем до конца.",{t:"Выкладываем шаурму в разогретый до 200 °C гриль и жарим 15 секунд с каждой стороны.",timer:15,tl:"гриль — сторона"},"Упаковываем готовую шаурму согласно стандарту."],
+ storage:ST_HOT.concat([["Готовая шаурма","note"]])},
+{id:"sw-spicy",cat:"shawarma",tab:"r",emoji:"🌶",name:"Шаурма/шаверма острая с халапеньо",weight:"216 г",src:"Памятка по приготовлению шаурмы-шавермы",
+ ing:[["Тортилья","1 шт"],["Соус майонезный с BBQ","30 г"],["Капуста белокочанная","40 г"],["Огурцы для шаурмы/шавермы","20 г"],["Перец халапеньо (кубик 0,5×0,5 см)","10 г"],["Курица жареная для шаурмы (кубик 1×1 см)","50 г"]],
+ steps:["Выкладываем снизу в центр тортильи капусту белокочанную, нарезанную тонкой соломкой.","Сверху на капусту наносим соус майонезный с BBQ.","На соус равномерно выкладываем нарезанные огурцы.","Далее выкладываем перец халапеньо, нарезанный кубиком 0,5×0,5 см.","Равномерно выкладываем нарезанную кубиком курицу.","Сворачиваем шаурму: загибаем тортилью снизу, затем по краям и сворачиваем до конца.",{t:"Выкладываем шаурму в разогретый до 200 °C гриль и жарим 15 секунд с каждой стороны.",timer:15,tl:"гриль — сторона"},"Упаковываем готовую шаурму согласно стандарту."],
+ storage:ST_HOT.concat([["Готовая шаурма","note"]])},
+{id:"sw-cheese",cat:"shawarma",tab:"r",emoji:"🧀",name:"Шаурма/шаверма сырная с чеддером",weight:"216 г",src:"Памятка по приготовлению шаурмы-шавермы",
+ ing:[["Тортилья","1 шт"],["Соус сырный","30 г"],["Капуста белокочанная","40 г"],["Огурцы для шаурмы/шавермы","20 г"],["Сыр Чеддер","10 г"],["Курица жареная для шаурмы (кубик 1×1 см)","50 г"]],
+ steps:["Выкладываем снизу в центр тортильи капусту белокочанную, нарезанную тонкой соломкой.","Сверху на капусту наносим соус сырный.","На соус равномерно выкладываем нарезанные огурцы.","Далее выкладываем сыр Чеддер, натёртый на крупной тёрке.","Равномерно выкладываем нарезанную кубиком курицу.","Сворачиваем шаурму: загибаем тортилью снизу, затем по краям и сворачиваем до конца.",{t:"Выкладываем шаурму в разогретый до 200 °C гриль и жарим 15 секунд с каждой стороны.",timer:15,tl:"гриль — сторона"},"Упаковываем готовую шаурму согласно стандарту."],
+ storage:ST_HOT.concat([["Готовая шаурма","note"]])},
+
+/* ───────── ШАУРМА: ПФ ───────── */
+{id:"sh-chicken",cat:"shawarma",tab:"pf",emoji:"🍗",name:"Курица для шаурмы — нарезка",cut:"Кубик 1×1 см",src:"Памятка по подготовке ПФ Шаурма-Шаверма",
+ steps:["Готовое мясо для шаурмы нарезаем ножом кубиком 1×1 см.","Используем готовое нарезанное мясо для приготовления шаурмы.","Оставшееся мясо перекладываем в гастроёмкость, храним в холодильнике при +2…+6 °C в течение 24 часов."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+{id:"sh-jalapeno",cat:"shawarma",tab:"pf",emoji:"🌶",name:"Перец халапеньо — нарезка",cut:"Кубик 0,5×0,5 см",src:"Памятка по подготовке ПФ Шаурма-Шаверма",
+ steps:["Достаём необходимое количество перца халапеньо из банки.","Разрезаем ножом кружок перца пополам.","Нарезаем половинки кубиком 0,5×0,5 см.","Перекладываем в гастроёмкость, храним при +2…+6 °C в течение 12 часов (по памятке подготовки; в таблице сроков годности — 36 ч, придерживайтесь меньшего срока / маркировки)."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"],["Вскрытая банка — 7 сут","note"]]},
+{id:"sh-cabbage",cat:"shawarma",tab:"pf",emoji:"🥬",name:"Капуста для шаурмы — нарезка",cut:"Соломка 5–7 см × 2–3 мм",src:"Памятка по подготовке ПФ Шаурма-Шаверма",
+ steps:["Снимаем и утилизируем с кочана верхние, гнилые и тёмные листья.","Тщательно промываем капусту под проточной водой.","Ножом удаляем все твёрдые части (жилы и основание кочана).","Делим кочан на 3–4 части.","Тёркой с безножевой вставкой шинкуем капусту в тонкую соломку длиной 5–7 см, шириной 2–3 мм.","Нарезанную капусту перекладываем в гастроёмкость, храним при +2…+6 °C в течение 12 часов."],
+ warn:["Не нарезайте сразу целый кочан! Нарезаем только часть, необходимую на смену. Остальные части обматываем пищевой плёнкой — хранение +2…+6 °C, 48 часов.","danger:Запрещено нарезать капусту ножом — только тёрка с безножевой вставкой!"],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"],["Кочан в плёнке — 48 ч","note"]]},
+{id:"sh-cucumber",cat:"shawarma",tab:"pf",emoji:"🥒",name:"Огурец для шаурмы — нарезка",cut:"Соломка 2–3 см × 2 мм",src:"Памятка по подготовке ПФ Шаурма-Шаверма",
+ steps:["Тщательно промываем огурец под проточной водой.","Отрезаем кончики и утилизируем их.","Тёркой с мелкими ножами натираем огурец под углом 90° тонкой соломкой: ширина 2 мм, длина 2–3 см.","Перекладываем в гастроёмкость, храним при +2…+6 °C в течение 12 часов."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"sh-bbq",cat:"shawarma",tab:"pf",emoji:"🥫",name:"Соус Майонезный с BBQ",src:"Памятка по подготовке ПФ Шаурма-Шаверма",
+ batch:{sizes:[100,500,1000],rows:[["Майонез п/ф",[70,350,700]],["Чеснок сушёный (порошок)",[2,8,18]],["Соевый соус",[8,40,80]],["Соус «Барбекю»",[30,150,300]]]},
+ steps:["В гастроёмкость добавляем соевый соус и сушёный чеснок, тщательно перемешиваем венчиком до однородного состояния.","Добавляем майонез, тщательно перемешиваем до однородной массы.","Добавляем соус «Барбекю», тщательно перемешиваем венчиком до однородного состояния.","Храним в холодильнике при +2…+6 °C в течение 48 часов."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+{id:"sh-spicy",cat:"shawarma",tab:"pf",emoji:"🌶",name:"Соус «Спайси» ПФ (шаурма)",src:"Памятка по подготовке ПФ Шаурма-Шаверма",
+ batch:{sizes:[100,500,1000],rows:[["Майонез п/ф",[70,350,700]],["Соус «Кимчи»",[30,150,300]],["Кайенский перец",[0.1,1,2]]]},
+ steps:["В гастроёмкость добавляем майонез, кайенский перец и соус «Кимчи», тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или соусник.","Ставим вторичную маркировку на мешок / соусник сроком на 48 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+
+/* ───────── СЭНДВИЧИ ───────── */
+{id:"sand-tuna",cat:"sandwiches",tab:"r",emoji:"🥪",name:"Клаб сэндвич с тунцом и свежими огурцами",weight:"208 г",note:"2 треугольника ≈ по 104 г",src:"Памятка по приготовлению сэндвичей в КОК",
+ ing:[["Хлеб пшеничный тостовый","2 шт"],["Соус майонезный для шапки п/ф","40 г (по 20 г на ломтик)"],["Лук красный п/ф","8 г"],["Тунец консервированный без тары п/ф","50 г"],["Огурцы п/ф","30 г"]],
+ steps:["Достаём два ломтика хлеба из упаковки.","Наносим соус майонезный для шапки на каждый ломтик (по 20 г), равномерно распределяем ложкой по всей поверхности.","Красный лук, нарезанный перьями, равномерно раскладываем на один ломтик, смазанный соусом.","Тунец (50 г): предварительно вскрываем банку и полностью сливаем жидкость. Равномерно распределяем по всей поверхности ломтика.","Огурец, нарезанный тонкой соломкой, равномерно раскладываем поверх тунца.","Второй ломтик хлеба, смазанный соусом, кладём сверху на огурец — соусом вниз.","Разрезаем сэндвич по диагонали.","Сворачиваем края упаковки внутрь, формируя треугольник.","Готовый сэндвич выкладываем в треугольник. 1 треугольник = 1 порция сэндвича."],
+ warn:["danger:Сэндвичи не подлежат обжарке в гриле! По желанию гостя — разогрев в микроволновке."],
+ storage:[["🛍 Выкладка: кондитерская витрина","note"],["В бумажном треугольнике","note"]]},
+{id:"sand-turkey",cat:"sandwiches",tab:"r",emoji:"🥪",name:"Клаб сэндвич с индейкой и томатами",weight:"220 г",note:"2 треугольника ≈ по 110 г",src:"Памятка по приготовлению сэндвичей в КОК",
+ ing:[["Хлеб пшеничный тостовый","2 шт"],["Соус Альфредо п/ф","20 г"],["Горчица зернистая без тары п/ф","10 г"],["Колбаса из индейки","60 г"],["Огурцы п/ф","20 г"],["Помидоры п/ф","30 г"]],
+ steps:["Достаём два ломтика хлеба из упаковки.","Наносим соус Альфредо на один ломтик, равномерно распределяем ложкой по всей поверхности.","Горчицу зернистую равномерно наносим на второй ломтик хлеба.","Индейку разрезаем ровно посередине.","Слайсы индейки равномерно раскладываем поверх соуса Альфредо.","Огурец для шаурмы (тонкая соломка) и помидоры (полукольца) равномерно раскладываем поверх индейки.","Ломтик с зернистой горчицей кладём сверху на помидоры — горчицей вниз. Разрезаем по диагонали.","Сворачиваем края упаковки внутрь, формируя треугольник.","Готовый сэндвич выкладываем в треугольник. 1 треугольник = 1 порция сэндвича."],
+ warn:["danger:Сэндвичи не подлежат обжарке в гриле! По желанию гостя — разогрев в микроволновке."],
+ storage:[["🛍 Выкладка: кондитерская витрина","note"],["В бумажном треугольнике","note"]]},
+{id:"sand-chick-pep",cat:"sandwiches",tab:"r",emoji:"🥪",name:"Клаб сэндвич с курицей, пепперони и ветчиной",weight:"240 г",note:"2 треугольника ≈ по 120 г",src:"Памятка по приготовлению сэндвичей в КОК",
+ ing:[["Хлеб пшеничный тостовый","2 шт"],["Соус Альфредо п/ф","40 г (по 20 г на ломтик)"],["Курица жареная п/ф","30 г"],["Ветчина п/ф","20 г"],["Пепперони п/ф","20 г"],["Огурцы п/ф","20 г"],["Помидоры п/ф","30 г"]],
+ steps:["Достаём два ломтика хлеба из упаковки.","Наносим соус Альфредо на оба ломтика (по 20 г на каждый), равномерно распределяем ложкой.","Курицу жареную для шаурмы (кубик) равномерно раскладываем на один ломтик поверх соуса Альфредо.","Слайсы пепперони равномерно раскладываем поверх жареной курицы.","Слайсы ветчины равномерно раскладываем поверх пепперони.","Огурцы (тонкая соломка) и помидоры (полукольца) равномерно раскладываем поверх ветчины и пепперони.","Второй ломтик с соусом Альфредо кладём сверху на помидоры — соусом вниз. Разрезаем по диагонали.","Сворачиваем края упаковки внутрь, формируя треугольник.","Готовый сэндвич выкладываем в треугольник. 1 треугольник = 1 порция сэндвича."],
+ warn:["danger:Сэндвичи не подлежат обжарке в гриле! По желанию гостя — разогрев в микроволновке."],
+ storage:[["🛍 Выкладка: кондитерская витрина","note"],["В бумажном треугольнике","note"]]},
+{id:"sand-chick-moz",cat:"sandwiches",tab:"r",emoji:"🥪",name:"Клаб сэндвич с курицей и моцареллой",weight:"230 г",note:"2 треугольника ≈ по 115 г",src:"Памятка по приготовлению сэндвичей в КОК",
+ ing:[["Хлеб пшеничный тостовый","2 шт"],["Соус Альфредо п/ф","20 г"],["Горчица зернистая без тары п/ф","10 г"],["Сыр моцарелла тёртый п/ф","20 г"],["Курица жареная п/ф","50 г"],["Огурцы п/ф","20 г"],["Помидоры п/ф","30 г"]],
+ steps:["Достаём два ломтика хлеба из упаковки.","Наносим соус Альфредо на один ломтик, равномерно распределяем ложкой.","Горчицу зернистую равномерно наносим на второй ломтик хлеба.","Тёртую моцареллу равномерно раскладываем поверх соуса Альфредо.","Курицу жареную для шаурмы (кубик) равномерно раскладываем поверх сыра моцарелла.","Огурец (тонкая соломка) и помидоры (полукольца) равномерно раскладываем поверх жареной курицы.","Ломтик с зернистой горчицей кладём сверху на помидоры — горчицей вниз. Разрезаем по диагонали.","Сворачиваем края упаковки внутрь, формируя треугольник.","Готовый сэндвич выкладываем в треугольник. 1 треугольник = 1 порция сэндвича."],
+ warn:["danger:Сэндвичи не подлежат обжарке в гриле! По желанию гостя — разогрев в микроволновке."],
+ storage:[["🛍 Выкладка: кондитерская витрина","note"],["В бумажном треугольнике","note"]]},
+
+/* ───────── БОУЛ ───────── */
+{id:"bowl-chicken",cat:"bowls",tab:"r",emoji:"🥗",name:"Боул с рисом, курицей и соусом спайси",weight:"230 г",src:"Памятка по приготовлению БОУЛ",
+ ing:[["Рис с соусом спайс","120 г"],["Курица бедро запечённое (слайс)","30 г"],["Огурцы для поке","20 г"],["Морковь по-корейски","20 г"],["Салат Айсберг","10 г"],["Жареный лук фри","10 г"],["Соус «Лава»","4 г"],["Соус поке порционный (20 г)","1 шт"]],
+ steps:["На дно контейнера для боула выкладываем рис с соусом спайси.","Все ингредиенты выкладываются по кругу, против часовой стрелки: выкладываем огурец для поке (кубик 1×1 см).","Далее выкладываем морковь по-корейски.","Затем салат Айсберг, предварительно порвав руками (≈5×5 см).","Выкладываем запечённое куриное бедро, нарезанное слайсами длиной 10–13 см, толщиной 3–5 мм.","В центр боула кладём лук фри.","На куриное бедро наносим соус «Лава», формируя сеточку.","Контейнер плотно закрываем крышкой. На витрину боул выставляется с порционным соусом поке (20 г)."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"],["Готовый боул","note"]]},
+
+/* ───────── РОЛЛЫ ───────── */
+{id:"rl-mini-trout",cat:"rolls",tab:"r",emoji:"🍣",name:"Мини ролл с филе форели",weight:"110 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","100 г"],["Филе форели (брусок)","20 г"]],
+ steps:[R34,"В середине делаем пальцами углубление, кладём филе форели, нарезанное брусочками. Начинка должна быть строго в середине ролла.","Закручиваем ролл, смачивая водой края нори.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 8 частей.",UP],
+ storage:ST_ROLL},
+{id:"rl-mini-cuc",cat:"rolls",tab:"r",emoji:"🥒",name:"Мини ролл с огурцом",weight:"110 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","100 г"],["Огурец без сердцевины","20 г"]],
+ steps:[R34,"В середине делаем пальцами углубление, кладём огурец, нарезанный тонкой соломкой. Начинка должна быть строго в середине ролла.","Закручиваем ролл, смачивая водой края нори.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 8 частей.",UP],
+ storage:ST_ROLL},
+{id:"rl-gunkan",cat:"rolls",tab:"r",emoji:"🍙",name:"Гунканы с сурими",weight:"144 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","70 г"],["Крабовый микс спайси","74 г"]],
+ steps:["Скатываем из риса небольшие шарики овальной формы (длина 5 см) по 14 г.","Каждый шарик оборачиваем полоской из Нори (ширина 3 см).","Заполняем пустое пространство крабовым миксом спайси.","Гунканы должны иметь овальную форму и быть одинакового размера.","Выкладываем гунканы в контейнер, как на фото."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"],["Гунканы","note"]]},
+{id:"rl-phil",cat:"rolls",tab:"r",emoji:"🍣",name:"Ролл «Филадельфия»",weight:"216 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","130 г"],["Огурец без сердцевины","16 г"],["Сливочный сыр","30 г"],["Филе форели (слайс)","50 г"]],
+ steps:[RFLIP,"Выкладываем на середину полоску сливочного сыра и огурец, нарезанный тонкой соломкой.","Сворачиваем ролл круглой формы.","Сверху, с трёх сторон, покрываем ролл слайсами форели.",C8,"Выкладываем ролл срезами, как на фото."],
+ storage:ST_ROLL},
+{id:"rl-phil-light",cat:"rolls",tab:"r",emoji:"🍣",name:"Ролл «Филадельфия лайт»",weight:"186 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Огурец без сердцевины","16 г"],["Сливочный сыр","30 г"],["Филе форели (слайс)","30 г"]],
+ steps:[RFLIP,"Выкладываем на середину полоску сливочного сыра и огурец, нарезанный тонкой соломкой.","Сворачиваем ролл круглой формы.","Сверху, с одной стороны, покрываем ролл слайсами форели.",C8,"Выкладываем ролл срезами, как на фото."],
+ storage:ST_ROLL},
+{id:"rl-mango",cat:"rolls",tab:"r",emoji:"🥭",name:"Ролл с филе форели и соусом манго",weight:"194 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","110 г"],["Огурец без сердцевины","20 г"],["Майонез","10 г"],["Салат Айсберг","16 г"],["Филе форели (слайс)","30 г"],["Соус «Манго»","8 г"],["Соус «Унаги»","8 г"],["Икра «Тобико масаго»","4 г"]],
+ steps:[RFLIP,"На середину выкладываем полоску майонеза, салат Айсберг и огурец, нарезанные тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Сверху, с одной стороны, покрываем ролл слайсами форели.","Повторно обжимаем макисоном, подравниваем края, нарезаем ролл на 8 частей.","Выкладываем ролл срезами, как на фото.","Декорируем ролл сверху соусом «Манго» зигзагообразно.","Декорируем соусом «Унаги» зигзагообразно, как на фото.","Сверху посыпаем декорированный соусами ролл икрой «Тобико масаго»."],
+ storage:ST_ROLL},
+{id:"rl-dragon",cat:"rolls",tab:"r",emoji:"🐉",name:"Ролл «Дракон»",weight:"190 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Огурец без сердцевины","16 г"],["Сливочный сыр","16 г"],["Угорь (слайс)","36 г"],["Соус «Унаги»","10 г"],["Кунжут белый жареный","2 г"]],
+ steps:[RFLIP,"Выкладываем на середину полоску сливочного сыра и огурец, нарезанный тонкой соломкой.",SQ,"Сверху, с трёх сторон, покрываем ролл слайсами угря.",C8,"Выкладываем ролл срезами, как на фото.","Декорируем соусом «Унаги» зигзагообразно, как на фото.","Посыпаем сверху кунжутом белым жареным."],
+ storage:ST_ROLL},
+{id:"rl-dragon-light",cat:"rolls",tab:"r",emoji:"🐉",name:"Ролл «Дракон лайт»",weight:"170 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Огурец без сердцевины","16 г"],["Сливочный сыр","16 г"],["Угорь (слайс)","20 г"],["Соус «Унаги»","8 г"],["Кунжут белый жареный","1 г"]],
+ steps:[RFLIP,"Выкладываем на середину полоску сливочного сыра и огурец, нарезанный тонкой соломкой.",SQ,"Сверху, с трёх сторон, покрываем ролл слайсами угря.",C8,"Выкладываем ролл срезами, как на фото.","Декорируем соусом «Унаги» зигзагообразно, как на фото.","Посыпаем сверху кунжутом белым жареным."],
+ storage:ST_ROLL},
+{id:"rl-okinawa",cat:"rolls",tab:"r",emoji:"🍤",name:"Ролл «Окинава»",weight:"170 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","120 г"],["Огурец без сердцевины","10 г"],["Сливочный сыр","20 г"],["Креветка бланшированная","26 г"],["Соус «Спайси»","4 г"],["Икра «Тобико масаго»","4 г"]],
+ steps:[R34,"На середину выкладываем полоску сливочного сыра и полоску соуса «Спайси».","Кладём креветки бланшированные, огурец, нарезанный тонкой соломкой, посыпаем икрой «Тобико масаго».",SQ,"Подравниваем края, нарезаем ролл на 8 частей.","Выкладываем ролл срезами, как на фото."],
+ storage:ST_ROLL},
+{id:"rl-snow-cal",cat:"rolls",tab:"r",emoji:"❄️",name:"Ролл «Снежная Калифорния»",weight:"190 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Крабовый микс","40 г"],["Огурец без сердцевины","16 г"],["Икра «Тобико масаго»","20 г"]],
+ steps:[RFLIP,"На середину выкладываем полоску крабового микса и огурец, нарезанный тонкой соломкой.",SQ,"Обваливаем ролл в икре «Тобико масаго».",C8,"Выкладываем ролл срезами, как на фото."],
+ storage:ST_ROLL},
+{id:"rl-cal-spicy",cat:"rolls",tab:"r",emoji:"🌶",name:"Ролл «Калифорния спайси»",weight:"190 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Крабовый микс спайси","40 г"],["Огурец без сердцевины","16 г"],["Икра «Тобико масаго»","20 г"]],
+ steps:[RFLIP,"На середину выкладываем полоску крабового микса спайси и огурец, нарезанный тонкой соломкой.",SQ,"Обваливаем ролл в икре «Тобико масаго».",C8,"Выкладываем ролл срезами, как на фото."],
+ storage:ST_ROLL},
+{id:"rl-samurai",cat:"rolls",tab:"r",emoji:"⚔️",name:"Ролл «Самурай»",weight:"190 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","120 г"],["Огурец без сердцевины","20 г"],["Сливочный сыр","20 г"],["Крабовый микс","40 г"],["Икра «Тобико масаго»","4 г"]],
+ steps:[R34,"На середину выкладываем полоску сливочного сыра и огурец, нарезанный тонкой соломкой.",SQ,"Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем ролл в контейнер срезами вверх, как на фото.","Сверху на каждый ролл равномерно наносим крабовый микс, полностью закрывая рис, и декорируем сверху каждый ролл икрой «Тобико масаго»."],
+ storage:ST_ROLL},
+{id:"rl-osaka",cat:"rolls",tab:"r",emoji:"🍣",name:"Ролл «Осака»",weight:"200 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Огурец без сердцевины","20 г"],["Кунжут белый жареный","8 г"],["Сливочный сыр","20 г"],["Крабовый микс с креветкой спайси","40 г"],["Соус «Майонезный васаби»","6 г"],["Соус «Унаги»","6 г"]],
+ steps:["Выкладываем рис на шершавую часть листа Нори равномерно, посыпаем кунжутом, слегка прижимаем макисоном и переворачиваем.","Выкладываем на середину полоску сливочного сыра и огурец, нарезанный тонкой соломкой.",SQ,"Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем ролл в контейнер срезами вверх, как на фото.","Сверху на каждый ролл равномерно наносим крабовый микс с креветкой спайси.","Декорируем соусом «Майонезный васаби» зигзагообразно, как на фото.","Декорируем соусом «Унаги» зигзагообразно, как на фото."],
+ storage:ST_ROLL},
+{id:"rl-lava-shrimp",cat:"rolls",tab:"r",emoji:"🌋",name:"Лава ролл с креветкой",weight:"238 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Сливочный сыр","20 г"],["Огурец без сердцевины","16 г"],["Креветка бланшированная","26 г"],["Соус «Лава»","48 г"]],
+ steps:[RFLIP,"Выкладываем на середину полоску сливочного сыра, креветки и огурец, нарезанный тонкой соломкой.","Сворачиваем ролл круглой формы.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем ролл срезами вверх, как на фото.","Сверху на каждый ролл равномерно наносим соус «Лава» только из кондитерского мешка через насадку."],
+ warn:["danger:Наносить соус «Лава» без насадки ЗАПРЕЩЕНО!"],
+ storage:ST_ROLL},
+{id:"rl-lava-trout",cat:"rolls",tab:"r",emoji:"🌋",name:"Лава ролл с филе форели",weight:"238 г",src:"Памятка по приготовлению РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","120 г"],["Сливочный сыр","20 г"],["Огурец без сердцевины","16 г"],["Филе форели (брусок)","26 г"],["Соус «Лава»","48 г"]],
+ steps:[RFLIP,"Выкладываем на середину полоску сливочного сыра, филе форели (брусок) и огурец, нарезанный тонкой соломкой.","Сворачиваем ролл круглой формы.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем ролл срезами вверх, как на фото.","Сверху на каждый ролл равномерно наносим соус «Лава» только из кондитерского мешка через насадку."],
+ warn:["danger:Наносить соус «Лава» без насадки ЗАПРЕЩЕНО!"],
+ storage:ST_ROLL},
+
+/* ───────── ЗАПЕЧЁННЫЕ РОЛЛЫ ───────── */
+{id:"bk-sake",cat:"rolls",tab:"bake",emoji:"🔥",name:"Ролл «Сяке Маки» (запечённый)",weight:"155 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","90 г"],["Огурец без сердцевины","8 г"],["Сливочный сыр","16 г"],["Лосось брусок","13 г"],["Соус «Майонезный для шапки»","33 г"],["Соус «Унаги»","5 г"],["Кунжут белый жареный","1 г"]],
+ steps:[R34,"Выкладываем на середину сливочный сыр, лосось и огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем в гастроёмкость срезами вверх.","Наносим майонезный соус сверху равномерно на каждый ролл, полностью закрывая рис.",SALAM,HATUP,"Декорируем зигзагообразно соусом «Унаги».","Посыпаем кунжутом сверху."],
+ storage:ST_ROLL},
+{id:"bk-chicken",cat:"rolls",tab:"bake",emoji:"🔥",name:"Ролл «Чикен» (запечённый)",weight:"200 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","120 г"],["Курица жареная для шаурмы","30 г"],["Огурец без сердцевины","20 г"],["Соус «Майонезный для шапки»","40 г"]],
+ steps:[R34,"Выкладываем на середину жареную курицу и огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем ролл в гастроёмкость срезами вверх.","Наносим майонезный соус сверху равномерно на каждый ролл, полностью закрывая рис.",SALAM,HATUP],
+ storage:ST_ROLL},
+{id:"bk-cucumber",cat:"rolls",tab:"bake",emoji:"🔥",name:"Ролл «Запечённый с огурцом»",weight:"238 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","130 г"],["Сливочный сыр","40 г"],["Огурец без сердцевины","30 г"],["Соус «Майонезный для шапки»","40 г"],["Соус «Унаги»","10 г"]],
+ steps:[R34,"Выкладываем на середину сливочный сыр и огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем роллы в гастроёмкость срезами вверх.","Наносим майонезный соус сверху равномерно на каждый ролл, полностью закрывая рис.",SALAM,HATUP,"Декорируем зигзагообразно соусом «Унаги»."],
+ storage:ST_ROLL},
+{id:"bk-california",cat:"rolls",tab:"bake",emoji:"🔥",name:"Ролл «Запечённая Калифорния»",weight:"234 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","110 г"],["Огурец без сердцевины","40 г"],["Икра «Тобико масаго»","20 г"],["Замес «Запечённая Калифорния»","70 г"],["Соус «Унаги»","6 г"],["Кунжут белый жареный","1 г"]],
+ steps:[RFLIP,"Выкладываем на середину огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Обваливаем ролл в икре «Тобико масаго».","Повторно обжимаем ролл макисоном, нарезаем на 6 частей.","Выкладываем ролл в гастроёмкость срезами вверх.","Наносим сверху замес «Запечённая Калифорния» равномерно на каждый ролл, полностью закрывая рис.",SALAM,HATUP,"Декорируем зигзагообразно соусом «Унаги» и посыпаем кунжутом сверху."],
+ storage:ST_ROLL},
+{id:"bk-crab",cat:"rolls",tab:"bake",emoji:"🦀",name:"Ролл «Запечённый снежный краб»",weight:"236 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","110 г"],["Огурец без сердцевины","20 г"],["Сливочный сыр","30 г"],["Кунжут белый жареный","8 г + 1 г"],["Замес «Запечённая Калифорния»","70 г"]],
+ steps:["Выкладываем рис на шершавую часть листа Нори равномерно, посыпаем кунжутом (8 г), слегка прижимаем макисоном и переворачиваем.","Выкладываем на середину сливочный сыр и огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем ролл в гастроёмкость срезами вверх.","Наносим сверху замес «Запечённая Калифорния» равномерно на каждый ролл, полностью закрывая рис.",SALAM,"Выкладываем ролл в контейнер шапкой вверх, как на фото, и посыпаем роллы сверху кунжутом (1 г)."],
+ storage:ST_ROLL},
+{id:"bk-eel",cat:"rolls",tab:"bake",emoji:"🔥",name:"Ролл «Запечённый с угрем»",weight:"214 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","110 г"],["Жареный лук фри","8 г"],["Сливочный сыр","20 г"],["Салат айсберг","10 г"],["Огурец без сердцевины","20 г"],["Замес «Запечённый угорь»","50 г"],["Соус «Унаги»","6 г"],["Кунжут белый жареный","1 г"]],
+ steps:["Выкладываем рис на шершавую часть листа Нори равномерно, посыпаем жареным луком фри, слегка прижимаем макисоном и переворачиваем.","Выкладываем на середину сливочный сыр, салат айсберг и огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем роллы в гастроёмкость срезами вверх.","Наносим сверху замес «Запечённый угорь» равномерно на каждый ролл, полностью закрывая рис.",SALAM,HATUP,"Декорируем зигзагообразно соусом «Унаги» и посыпаем роллы сверху кунжутом."],
+ storage:ST_ROLL},
+{id:"bk-trout",cat:"rolls",tab:"bake",emoji:"🔥",name:"Ролл «Запечённый с филе форели»",weight:"214 г",src:"Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ",
+ ing:[["Водоросли Нори","0,5 шт"],["Рис для суши и роллов","110 г"],["Кунжут белый жареный","8 г + 1 г"],["Сливочный сыр","20 г"],["Салат айсберг","10 г"],["Огурец без сердцевины","20 г"],["Замес «Запечённая форель»","50 г"],["Соус «Унаги»","6 г"]],
+ steps:["Выкладываем рис на шершавую часть листа Нори равномерно, посыпаем кунжутом (8 г), слегка прижимаем макисоном и переворачиваем.","Выкладываем на середину сливочный сыр, салат айсберг и огурец, нарезанный тонкой соломкой.","Придаём роллу квадратную форму с помощью макисона.","Подравниваем края, нарезаем ролл на 6 частей.","Выкладываем роллы в гастроёмкость срезами вверх.","Наносим сверху замес «Запечённая форель» равномерно на каждый ролл, полностью закрывая рис.",SALAM,HATUP,"Декорируем зигзагообразно соусом «Унаги» и посыпаем роллы сверху кунжутом."],
+ storage:ST_ROLL},
+
+/* ───────── РОЛЛЫ: ПФ ───────── */
+{id:"rp-rice",cat:"rolls",tab:"pf",emoji:"🍚",name:"Рис для роллов — приготовление",cut:"Заправленный рис",src:"Памятка по приготовлению риса для роллов",
+ batch:{sizes:[1000,1500,2000,2500,3000],def:0,rows:[["Рис сухой",[1000,1500,2000,2500,3000]],["Вода",[1200,1800,2400,3000,3600]]],
+  note:"Заправка считается от веса ГОТОВОГО риса: сушидза × 0,15 · масло × 0,009"},
+ calc:"rice",
+ steps:["Поставьте на весы чашу рисоварки, обнулите её вес и насыпьте рис. Обнулите вес чаши с рисом и залейте холодной проточной водой из-под крана.","Перемешайте и промойте рис минимум 5–6 раз. При промывке аккуратно шлифуйте зёрна ладонями. В конце промывания постарайтесь слить всю воду.",{t:"После промывки поставьте рис на весы (с вычетом тары и риса), долейте необходимое количество воды (рис : вода = 1 : 1,2). Поставьте чашу в рисоварку, закройте крышку, включите рисоварку и поставьте таймер на 45 минут.",timer:2700,tl:"рисоварка"},"После сигнала таймера СРАЗУ откройте рисоварку и выньте чашу с готовым рисом. Опрокиньте рис в бокс для смешивания.","Срежьте лопаткой пригоревшие части риса сверху и по бокам. Важно: пригоревший рис не нужно списывать через РХ — он уже заложен в процент отхода.","Поставьте ёмкость с рисом на весы, обнулите вес и равномерно полейте рис через лопатку соусом «Сушидза» согласно весу готового риса (150 г на 1 кг готового риса).",{t:"Тщательно перемешайте рис лопаткой в течение 1 минуты, обнулите вес и добавьте подсолнечное масло согласно весу готового риса (9 г на 1 кг риса).",timer:60,tl:"перемешивание риса"},{t:"Снова тщательно перемешайте рис лопаткой в течение 1 минуты. Повторите процедуру 4–5 раз в течение 30 минут до остывания риса.",timer:1800,tl:"остывание риса"},"ОСТЫВШИЙ рис переложите лопаткой в выключенную рисоварку или контейнер с крышкой.","Поставьте маркировку на 12 часов. Рис готов к реализации."],
+ warn:["Рис замешиваем с сушидзой и маслом в специальной гастроёмкости! Готовый рис храним в рисоварке / специальном боксе строго в замешанном виде."],
+ after:[{h:"✅ Оценка качества готового риса",p:["Попробуйте рис; отсутствуют посторонние запахи.","Цвет зерна белый, при нажатии на зерно сохраняется его структура.","Зёрна набухшие, целые, легко разделяются, не имеют вязкого привкуса муки."]}],
+ storage:[["🌡 Закрытая выключенная рисоварка / бокс",""],["⏱ 12 ч","time"],["Заправленный рис","note"]]},
+{id:"rp-wasabi",cat:"rolls",tab:"pf",emoji:"🟢",name:"Васаби ПФ",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Порошок «Васаби»",[40,200,400]],["Вода из фильтра (+16…+18 °C)",[60,300,600]]]},
+ steps:["Ставим на весы гастроёмкость, обнуляем вес тары, добавляем порошок «Васаби».","Добавляем холодную воду +16…+18 °C в гастроёмкость с порошком.","Тщательно перемешиваем венчиком или ложкой до однородного состояния.","Отрезаем кончик кондитерского мешка ножницами. Утилизируем кончик во избежание попадания инородного предмета в пищу!","Вставляем в мешок специальную кондитерскую насадку в форме звёздочки.","Перекладываем готовую смесь «Васаби» в кондитерский мешок.","Ставим на мешок маркировку сроком на 24 часа.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+{id:"rp-wasabi-mayo",cat:"rolls",tab:"pf",emoji:"🥫",name:"Соус «Майонезный васаби» ПФ",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,200,300],rows:[["Майонез п/ф",[84,168,252]],["Готовый васаби п/ф",[10,20,30]],["Сушидза",[10,20,30]]]},
+ steps:["Добавляем в гастроёмкость васаби (п/ф), майонез и сушидзу, тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок.","Ставим вторичную маркировку на мешок сроком на 24 часа.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+{id:"rp-spicy",cat:"rolls",tab:"pf",emoji:"🌶",name:"Соус «Спайси» ПФ (роллы)",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Майонез п/ф",[70,350,700]],["Соус «Кимчи»",[30,150,300]],["Кайенский перец",[0.1,2,4]]]},
+ steps:["Добавляем в гастроёмкость майонез и кайенский перец, тщательно перемешиваем ложкой.","Добавляем соус «Кимчи», снова тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или соусник.","Ставим вторичную маркировку сроком на 48 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+{id:"rp-mango",cat:"rolls",tab:"pf",emoji:"🥭",name:"Соус «Манго» ПФ",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Майонез п/ф",[60,300,600]],["Соус «Манго Чили»",[50,250,500]]]},
+ steps:["Добавляем в гастроёмкость майонез и соус манго чили.","Тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или соусник.","Ставим вторичную маркировку сроком на 48 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+{id:"rp-lava",cat:"rolls",tab:"pf",emoji:"🌋",name:"Соус «Лава» ПФ",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Сливочный сыр",[66,332,666]],["Майонез",[32,166,332]],["Икра Тобико-масаго",[10,50,100]]]},
+ steps:["Икру масаго выкладываем в контейнер и тщательно разминаем ложкой — чтобы нарушить целостность оболочки: икра лучше отдаст сок и цвет, соус получится однородным.","Добавляем сливочный сыр и майонез, тщательно перемешиваем венчиком или ложкой до однородного состояния.","Перекладываем в кондитерский мешок, используем ТОЛЬКО с насадкой (как на фото в памятке).","Ставим вторичную маркировку на мешок сроком на 48 часов.","Храним в холодильнике при +2…+6 °C."],
+ warn:["danger:Срок годности ПФ не может превышать срок годности сырья, которое в него входит!"],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+{id:"rp-cuc-sushi",cat:"rolls",tab:"pf",emoji:"🥒",name:"Огурец для суши без сердцевины ПФ",cut:"Соломка 8–10 см × 0,5 см",src:"Памятка по подготовке ПФ Роллы",
+ steps:["Тщательно промываем огурец под проточной водой.","Отрезаем кончики и утилизируем их.","Разрезаем огурец пополам.","Тёркой с мелкими ножами натираем огурец на тонкую соломку: длина 8–10 см, толщина 0,5×0,5 см — снимая только верхнюю часть огурца. Сердцевину с семенами утилизируем!","Ставим вторичную маркировку на гастроёмкость сроком на 12 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"rp-cuc-onigiri",cat:"rolls",tab:"pf",emoji:"🥒",name:"Огурец для онигири ПФ",cut:"Соломка 2–3 см × 2 мм",src:"Памятка по подготовке ПФ Роллы",
+ steps:["Тщательно промываем огурец под проточной водой.","Отрезаем кончики и утилизируем их.","Тёркой с мелкими ножами натираем огурец ПОД УГЛОМ 90° на тонкую соломку: толщина 2 мм, длина 2–3 см.","Ставим вторичную маркировку на гастроёмкость сроком на 12 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"rp-cuc-slice",cat:"rolls",tab:"pf",emoji:"🥒",name:"Огурец слайс без сердцевины ПФ",cut:"Слайсы 7–8 см",src:"Памятка по подготовке ПФ Роллы",
+ steps:["Тщательно промываем огурец под проточной водой.","Отрезаем кончики и утилизируем их.","Овощечисткой снимаем слои в виде слайсов, укладываем друг на друга. Длина слайсов 7–8 см.","Сердцевину с семенами утилизируем!","Ставим вторичную маркировку на гастроёмкость сроком на 12 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"rp-iceberg",cat:"rolls",tab:"pf",emoji:"🥬",name:"Салат «Айсберг» ПФ (соломка)",cut:"Соломка 5–7 см × 2–3 мм",src:"Памятка по подготовке ПФ Роллы",
+ steps:["Снимаем с кочана верхние, гнилые и тёмные листья, утилизируем их.","Тщательно промываем салат под проточной водой.","Отделяем от кочана необходимое количество листьев для работы.","Листья нарезаем ножом так, чтобы ширина листа была 5–7 см.","Полученные листья нарезаем тонкой соломкой (длина 5–7 см, ширина 2–3 мм).","Нарезанный айсберг кладём в гастроёмкость, маркировка на 6 часов. Храним при +2…+6 °C."],
+ warn:["Не нарезайте сразу целый кочан! Остальную часть упаковать в пищевую плёнку, маркировка 48 ч. Храним в производственной зоне в контейнере под крышкой / плёнкой при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 6 ч","time"],["Кочан в плёнке — 48 ч","note"]]},
+{id:"rp-crab-mayo",cat:"rolls",tab:"pf",emoji:"🦀",name:"Крабовый микс с майонезом ПФ",cut:"Краб 0,5–1 см",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[750],def:0,rows:[["Мясо краба (дефрост) х/о",[500]],["Майонез",[250]]]},
+ steps:["Нарезаем крабовое мясо ножом: длина 0,5–1 см, ширина 0,5–1 см.","Добавляем нарезанное крабовое мясо в гастроёмкость, тщательно перемешиваем руками для разложения на волокна.","Добавляем майонез, тщательно перемешиваем ложкой до однородной массы.","Ставим вторичную маркировку сроком на 24 часа.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+{id:"rp-crab-spicy",cat:"rolls",tab:"pf",emoji:"🦀",name:"Крабовый микс спайси ПФ",cut:"Краб 0,5–1 см",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[750],def:0,rows:[["Мясо краба (дефрост) х/о",[500]],["Соус «Спайси»",[250]]]},
+ steps:["Нарезаем крабовое мясо ножом: длина 0,5–1 см, ширина 0,5–1 см.","Добавляем нарезанное крабовое мясо в гастроёмкость, тщательно перемешиваем руками для разложения на волокна.","Добавляем соус «Спайси», тщательно перемешиваем ложкой до однородной массы.","Ставим вторичную маркировку сроком на 24 часа.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+{id:"rp-crab-shrimp",cat:"rolls",tab:"pf",emoji:"🍤",name:"Крабовый микс с креветкой спайси ПФ",cut:"Креветка 0,5×0,5 см",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[1,3,5,10],unit:" порц.",def:0,rows:[["Креветка бланшированная п/ф",[20,60,104,208]],["Крабовый микс спайси п/ф",[30,90,160,320]]]},
+ steps:["Дефростированную креветку мелко нарезаем кубиком: длина 0,5 см, толщина 0,5 см.","Добавляем нарезанную креветку и крабовый микс спайси в гастроёмкость, тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или гастроёмкость.","Ставим вторичную маркировку сроком на 12 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"rp-shrimp-spicy",cat:"rolls",tab:"pf",emoji:"🍤",name:"Замес с креветкой спайси ПФ",cut:"Креветка 0,5×0,5 см",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Креветка бланшированная п/ф",[69,346,691]],["Соус Спайси п/ф",[35,175,349]]]},
+ steps:["Дефростированную креветку мелко нарезаем кубиком: длина 0,5 см, толщина 0,5 см.","Добавляем нарезанную креветку и соус Спайси в гастроёмкость, тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или гастроёмкость.","Ставим вторичную маркировку сроком на 12 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"rp-bake-sauce",cat:"rolls",tab:"pf",emoji:"🧀",name:"Майонезный соус для запекания ПФ",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Майонез п/ф",[83,415,830]],["Сыр «Моцарелла» дефрост п/ф",[10,50,100]],["Икра «Тобико-масаго» дефрост. оранж.",[6,30,60]],["Сыр «Пармезан» тёртый",[5,25,50]]]},
+ steps:["Добавляем в гастроёмкость тёртую моцареллу, тёртый пармезан и майонез, тщательно перемешиваем ложкой.","Добавляем дефростированную икру «Тобико-масаго», снова тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок.","Ставим вторичную маркировку на мешок сроком на 48 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 48 ч","time"]]},
+{id:"rp-mix-california",cat:"rolls",tab:"pf",emoji:"🦀",name:"Замес «Запечённая Калифорния» ПФ",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Крабовый микс с майонезом п/ф",[75,375,752]],["Майонезный соус для запекания",[30,150,301]]]},
+ steps:["Добавляем крабовый микс с майонезом и майонезный соус для запекания в гастроёмкость, тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или гастроёмкость.","Ставим вторичную маркировку сроком на 24 часа.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+{id:"rp-mix-trout",cat:"rolls",tab:"pf",emoji:"🐟",name:"Замес «Запечённая форель» ПФ",cut:"Форель 0,5×0,5 см",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Форель брусок п/ф",[43,216,430]],["Майонезный соус для запекания",[63,316,633]]]},
+ steps:["Форель мелко нарезаем кубиком: длина 0,5 см, толщина 0,5 см.","Добавляем нарезанную форель и майонезный соус для запекания в гастроёмкость, тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или гастроёмкость.","Ставим вторичную маркировку сроком на 12 часов.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"rp-mix-eel",cat:"rolls",tab:"pf",emoji:"🐟",name:"Замес «Запечённый угорь» ПФ",cut:"Угорь 0,5×0,5 см",src:"Памятка по подготовке ПФ Роллы",
+ batch:{sizes:[100,500,1000],rows:[["Угорь брусок п/ф",[43,215,430]],["Майонезный соус для запекания",[63,315,630]]]},
+ steps:["Угорь мелко нарезаем кубиком: длина 0,5 см, толщина 0,5 см.","Добавляем нарезанный угорь и майонезный соус для запекания в гастроёмкость, тщательно перемешиваем ложкой до однородной массы.","Перекладываем смесь в кондитерский мешок или гастроёмкость.","Ставим вторичную маркировку на мешок сроком на 24 часа.","Храним в холодильнике при +2…+6 °C."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 24 ч","time"]]},
+
+/* ───────── ОНИГИРИ ───────── */
+{id:"on-shrimp-surimi",cat:"sushi",tab:"onigiri",emoji:"🍙",name:"Онигири с креветкой и сурими спайс",weight:"100 г",src:"Памятка по приготовлению онигири",
+ ing:[["Рис для суши и роллов","80 г"],["Водоросли Нори для онигири (лист)","1 шт"],["Крабовый микс спайси с креветкой","16 г"],["Огурцы для онигири","4 г"]],
+ steps:["Выкладываем половину риса (40 г) в форму для онигири.","Равномерно распределяем рис по всему дну формы, в центре делаем углубление.","Выкладываем в центр крабовый микс с креветкой спайси и огурец, нарезанный соломкой. Закрываем начинку оставшимся рисом (40 г) равномерно по всему периметру, прижимаем рис сверху крышкой формы.","Форму с заготовкой перекладываем на край подготовленного листа нори. Нажав на форму, аккуратно выдавливаем заготовку. Накрываем рисовый треугольник листом нори сверху, загибаем края под него и поверх него, заклеиваем термоэтикеткой углы для фиксации.","Наклеиваем с обратной стороны маркировку со сроком 24 часа."],
+ storage:ST_ROLL},
+{id:"on-trout",cat:"sushi",tab:"onigiri",emoji:"🍙",name:"Онигири с филе форели спайс",weight:"100 г",src:"Памятка по приготовлению онигири",
+ ing:[["Рис для суши и роллов","80 г"],["Водоросли Нори для онигири (лист)","1 шт"],["Замес форель спайси","16 г"],["Огурцы для онигири","4 г"]],
+ steps:["Выкладываем половину риса (40 г) в форму для онигири.","Равномерно распределяем рис по всему дну формы, в центре делаем углубление.","Выкладываем в центр замес форель спайси и огурец, нарезанный соломкой. Закрываем начинку оставшимся рисом равномерно по всему периметру, прижимаем рис сверху крышкой формы.","Форму с заготовкой перекладываем на край подготовленного листа нори. Нажав на форму, аккуратно выдавливаем заготовку. Накрываем рисовый треугольник листом нори сверху, загибаем края под него и поверх него, заклеиваем термоэтикеткой углы для фиксации.","Наклеиваем с обратной стороны маркировку со сроком 24 часа."],
+ storage:ST_ROLL},
+{id:"on-shrimp",cat:"sushi",tab:"onigiri",emoji:"🍙",name:"Онигири с креветкой спайс",weight:"110 г",src:"Памятка по приготовлению онигири",
+ ing:[["Рис для суши и роллов","80 г"],["Водоросли Нори для онигири (лист)","1 шт"],["Замес креветка спайси","20 г"],["Огурцы для онигири","10 г"]],
+ steps:["Выкладываем половину риса (40 г) в форму для онигири.","Равномерно распределяем рис по всему дну формы, в центре делаем углубление.","Выкладываем в центр замес креветка спайси и огурец, нарезанный соломкой. Закрываем начинку оставшимся рисом (40 г) равномерно по всему периметру, прижимаем рис сверху крышкой формы.","Форму с заготовкой перекладываем на край подготовленного листа нори. Нажав на форму, аккуратно выдавливаем заготовку. Накрываем рисовый треугольник листом нори сверху, загибаем края под него и поверх него, заклеиваем термоэтикеткой углы для фиксации.","Наклеиваем с обратной стороны маркировку со сроком 24 часа."],
+ storage:ST_ROLL},
+
+/* ───────── СЕТЫ ───────── */
+{id:"set-1",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «№ 1»",weight:"596 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия Лайт»","1 порция","rl-phil-light"],["Ролл «Снежная Калифорния»","1 порция","rl-snow-cal"],["Мини-ролл с огурцом","1 порция","rl-mini-cuc"],["Мини-ролл с филе форели","1 порция","rl-mini-trout"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-2",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «№ 2»",weight:"922 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Запечённый с угрем»","2 порции (порезать на 6 частей)","bk-eel"],["Ролл «Запечённый снежный краб»","1 порция (порезать на 6 частей)","bk-crab"],["Ролл «Запечённая Калифорния»","1 порция (порезать на 6 частей)","bk-california"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-duo",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «На двоих»",weight:"516 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия»","1 порция","rl-phil"],["Ролл «Дракон»","1 порция","rl-dragon"],["Мини-ролл с филе форели","1 порция (порезать на 6 частей)","rl-mini-trout"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-sumo",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Сумо»",weight:"396 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия Лайт»","0,5 порции","rl-phil-light"],["Ролл «Снежная Калифорния»","1 порция","rl-snow-cal"],["Мини-ролл с филе форели","0,5 порции","rl-mini-trout"],["Мини-ролл с огурцом","0,5 порции","rl-mini-cuc"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-premium",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Премиум»",weight:"782 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия Лайт»","1 порция","rl-phil-light"],["Ролл «Снежная Калифорния»","1 порция","rl-snow-cal"],["Ролл «Филадельфия»","1 порция","rl-phil"],["Ролл «Дракон»","1 порция","rl-dragon"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-fukui",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Фукуи»",weight:"374 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия Лайт»","0,5 порции","rl-phil-light"],["Ролл «Дракон Лайт»","1 порция","rl-dragon-light"],["Мини-ролл с огурцом","1 порция","rl-mini-cuc"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-hiogo",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Хиого»",weight:"490 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Калифорния Спайси»","1 порция","rl-cal-spicy"],["Ролл «Снежная Калифорния»","1 порция","rl-snow-cal"],["Мини-ролл с огурцом","1 порция (порезать на 6 частей)","rl-mini-cuc"]],
+ info:["К каждому сету добавляем имбирь (20 г) и васаби (10 г). Нажми на ролл в составе, чтобы открыть его рецепт."],
+ storage:ST_ROLL},
+{id:"set-mini-mix",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Мини ролл с огурцом + мини ролл с филе форели»",weight:"110 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Мини-ролл с огурцом","0,5 порции","rl-mini-cuc"],["Мини-ролл с филе форели","0,5 порции","rl-mini-trout"]],
+ storage:ST_ROLL},
+{id:"set-light",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Лайт»",weight:"184 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия Лайт»","0,5 порции","rl-phil-light"],["Ролл «Дракон Лайт»","0,5 порции","rl-dragon-light"]],
+ storage:ST_ROLL},
+{id:"set-phil-light-cal",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Филадельфия Лайт + Снежная Калифорния»",weight:"188 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия Лайт»","0,5 порции","rl-phil-light"],["Ролл «Снежная Калифорния»","0,5 порции","rl-snow-cal"]],
+ storage:ST_ROLL},
+{id:"set-phil-cal",cat:"sushi",tab:"sets",emoji:"🍱",name:"Сет «Филадельфия + Снежная Калифорния»",weight:"202 г",src:"Памятка по приготовлению СЕТЫ",
+ ing:[["Ролл «Филадельфия»","0,5 порции","rl-phil"],["Ролл «Снежная Калифорния»","0,5 порции","rl-snow-cal"]],
+ storage:ST_ROLL},
+
+/* ───────── ЯПО БУРРИТО ───────── */
+{id:"bur-shrimp",cat:"sushi",tab:"burrito",emoji:"🌯",name:"Япо буррито с креветкой спайси",weight:"208 г",src:"Памятка по приготовлению япо буррито",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","130 г"],["Замес креветка спайси","50 г"],["Икра «Тобико масаго»","6 г"],["Салат айсберг","20 г"]],
+ steps:["Выкладываем рис на шершавую часть листа Нори равномерно (на 2/3 листа), слегка прижимаем макисоном.","Выкладываем на середину полоску замеса креветка спайси, икру «Тобико масаго» и салат айсберг, нарезанный тонкой соломкой.","С помощью макисона аккуратно закручиваем ролл и придаём ему круглую форму (края не отрезаем).","Разрезаем ролл посередине, держа нож под углом 45°.","Выкладываем ролл в упаковку срезами к передней части бокса."],
+ storage:ST_ROLL},
+{id:"bur-surimi",cat:"sushi",tab:"burrito",emoji:"🌯",name:"Япо буррито сурими",weight:"200 г",src:"Памятка по приготовлению япо буррито",
+ ing:[["Водоросли Нори","1 шт"],["Рис для суши и роллов","130 г"],["Крабовый микс","40 г"],["Икра «Тобико масаго»","6 г"],["Огурец без сердцевины","26 г"]],
+ steps:["Выкладываем рис на шершавую часть листа Нори равномерно (на 2/3 листа), слегка прижимаем макисоном.","Выкладываем на середину полоску крабового микса, икру «Тобико масаго» и огурец, нарезанный тонкой соломкой.","С помощью макисона аккуратно закручиваем ролл и придаём ему круглую форму (края не отрезаем).","Разрезаем ролл посередине, держа нож под углом 45°.","Выкладываем ролл в упаковку срезами к передней части бокса."],
+ storage:ST_ROLL}
+];
+
+/* ───────── СЭНДВИЧИ: правила / полка ───────── */
+const SAND_INFO = [
+{id:"info-rules",cat:"sandwiches",tab:"info",emoji:"📋",name:"Главные правила сэндвичей",src:"Мануал сэндвичи в КОК",
+ blocks:[
+  {h:"Гриль запрещён",warn:["danger:Сэндвичи не подлежат обжарке в гриле — могут подсохнуть или потерять форму!"],
+   quote:"«К сожалению, свежие сэндвичи мы не жарим в гриле — так они могут подсохнуть или потерять форму. Но вы можете подогреть его в микроволновой печи, она как раз в зоне посадки [укажите направление]. Будет тёплый, но так же сочный»."},
+  {h:"Упаковка — после приготовления всех сэндвичей",
+   p:["Порядок: приготовил все сэндвичи → нарезал → заменил перчатки → чистыми перчатками упаковал все сэндвичи в бумажные треугольники → отдал в кафе. Так уголки упаковки не загрязняются."]},
+  {h:"Выкладка и подача",
+   p:["Выкладываем на полку кондитерской витрины в бумажном треугольнике, аналогично другим сэндвичам.","При покупке в кафе отдаём в бумажном треугольнике. 1 треугольник = 1 порция."]}
+ ]},
+{id:"info-shift",cat:"sandwiches",tab:"info",emoji:"🕗",name:"Организация смены и очередность",src:"Мануал сэндвичи в КОК",
+ blocks:[
+  {h:"С вечера предыдущего дня",
+   p:["Соусы Альфредо и Майонезный для шапки готовим заранее (с вечера).","Ингредиенты с полок магазина берём с вечера, ориентируясь на планируемые продажи."]},
+  {h:"3 сотрудника (сушист, пиццер, шаурмист)",
+   p:["Сэндвичи готовит и накрывает шаурмист. Очередность: сначала сэндвичи → затем шаурма и бургеры (при наличии)."]},
+  {h:"2 сотрудника (сушист, пиццер-шаурмист)",
+   p:["Сэндвичи готовит пиццер-шаурмист. Очередность: витрина пиццы → сэндвичи (не позднее 10:00) → шаурма и бургеры (при наличии)."]}
+ ]},
+{id:"info-shelf",cat:"sandwiches",tab:"info",emoji:"🛒",name:"Ингредиенты с полки магазина (SAP)",src:"Мануал сэндвичи в КОК",
+ blocks:[
+  {h:"Что берём с полки",
+   list:[["2061861","Хлеб тостовый Harry's American Sandwich пшеничный, 470 г"],["2061863","Хлеб тостовый Harry's American Sandwich с отрубями, 515 г"],["4399593","Ветчина Индилайт филе грудки индейки варёная, 120 г"],["4414545","Колбаса из мяса индейки Индилайт Гранделла с белым перцем варёная, 120 г"],["4268545","Горчица Французская Маркет, 270 г"],["4337618","Горчица Натурово Зернистая, 180 г"],["4276146","Филе Thai Blue тунца желтоперого в собственном соку, 160 г"],["72320","Тунец Fortuna кусочки натуральные, 185 г"],["4413901","Тунец скипджек Лиды Любят филе-кусок, 185 г"],["72318","Тунец Fortuna полосатый рубленый, 185 г"],["4216261","Тунец желтоперый Магуро филе-кусочки натуральный, 170 г"]]},
+  {h:"Сроки годности вскрытых ингредиентов с полки",
+   table:[["Горчица Французская Маркет / Натурово Зернистая (вскрытая)","+2…+6 °C","7 суток"],["Ветчина / колбаса из индейки Индилайт (вскрытая)","+2…+6 °C","5 суток"],["Тунец консервированный (вскрытый)","+2…+6 °C","24 часа"],["Хлеб тостовый (вскрытый)","+2…+25 °C","72 часа"]],
+   warn:["Стеклянные банки с горчицей перед вносом в производственную зону плотно обмотать пищевой плёнкой в несколько слоёв — риск осколков в продукте!","Все ингредиенты, взятые с полки, обязательно затянуть в РХ (инструкция на Инфоцентре)."]}
+ ]}
+];
+
+/* ───────── СРОКИ ГОДНОСТИ ───────── */
+const SHELF = [
+{id:"g-meat",title:"Мясо, рыба, заморозка",emoji:"🐟",meat:true,note:"Все позиции: ❄ +2…+6 °C. «Нарезка» — срок после нарезки/вскрытия, «Дефрост» — срок дефростации.",
+ rows:[["Курица для шаурмы (готовая запечённая)","24 ч","24 ч"],["Снежный краб","24 ч","24 ч"],["Угорь жареный","24 ч","24 ч"],["Тобико / Масаго (икра)","72 ч","24 ч"],["Лосось п/ф","12 ч","12 ч"],["Креветка","12 ч","12 ч"],["Шпинат","12 ч","12 ч"],["Бекон, ветчина, пепперони","—","24 ч"]],
+ warn:["danger:Повторная заморозка запрещена!","Срок годности вскрытой упаковки в морозильной камере — не более 90 суток."]},
+{id:"g-veg",title:"Овощи, фрукты и зелень",emoji:"🥬",note:"Все позиции: ❄ +2…+6 °C",
+ rows:[["Овощи и фрукты целые мытые / очищенные в пачке производителя","f","48 ч"],["Капуста б/к шинкованная / кочан","f","12 ч / 48 ч"],["Томаты розовые / черри","f","12 ч"],["Огурец свежий","f","12 ч"],["Лук репчатый / красный","f","12 ч"],["Шампиньоны","f","12 ч"],["Перец зелёный сладкий зачищенный п/ф","f","12 ч"],["Айсберг рваный / кочан","f","6 ч / 48 ч"]]},
+{id:"g-sauce",title:"Соусы, рис и прочие заготовки",emoji:"🥫",note:"Условия: ❄ +2…+6 °C, если не указано иное",
+ rows:[["Имбирь для роллов","f","см. упаковку"],["Перец халапеньо нарезанный п/ф","f","36 ч"],["Перец халапеньо (вскрытая банка)","f","7 суток"],["Соус Том ям","f","48 ч"],["Васаби п/ф","f","24 ч"],["Соус Майонезный Васаби","f","24 ч"],["Соус Ореховый (вскрытый)","f","90 суток"],["Соус Ореховый (перетаренный)","f","48 ч"],["Соус Сырный; соус Гриль-Тейсти (вскрытый / перетар. в кондитерский мешок)","f","72 ч"],["Соус Спайс","f","48 ч"],["Соус Манго","f","48 ч"],["Соус Майонезный с барбекю","f","48 ч"],["Соус Майонезный для шапки","f","48 ч"],["Соус Лава","f","48 ч"],["Соусы: манго-чили, кимчи, унаги, барбекю, майонез (тара производителя / перетаренные)","f","30 сут / 48 ч"],["Сушидза бутилированная (вскрытая)","f","дата вскрытия"],["Кунжут, лук фри (в работе)","r","14 суток"],["Васаби порошок (вскрытый)","r","30 суток"],["Рис для суши заправленный (на подогреве)","r","12 ч"],["Кляр темпурный п/ф","f","12 ч"],["Сухари Панко (в работе)","r","48 ч"],["Котлета для бургера (жареная / нарезанная жареная)","f","12 ч"],["Куриное филе запечённое готовое (нарезка)","f","24 ч"],["Соевый соус (вскрытый)","f","дата вскрытия"],["Бекон жареный","f","24 ч"],["Морковь по-корейски (перетар. / тара производителя)","f","12 ч / см. упаковку*"],["Огурец маринованный (в работе / банка с рассолом)","f","12 ч / см. упаковку*"],["Оливки в рассоле (маринованные резаные)","f","48 ч"],["Тортилья пшеничная","f","72 ч (включая дефрост)"],["Булка для бургера","z","дата вскрытия"],["Хлеб «Харрис» для сэндвичей","r","72 ч"],["Бакалея: специи, нори, лук фри, кунжут, мука (в упаковке производителя), масло фритюрное и подсолнечное","r","дата вскрытия · по этикетке"]]},
+{id:"g-zames",title:"Замесы на роллы",emoji:"🍣",note:"Все позиции: ❄ +2…+6 °C",
+ rows:[["Замесы: креветка спайси · запечённый лосось · креветка-крабовый микс · онигири лосось-спайси · онигири курица-спайси · замес креветка спайси п/ф","f","12 ч"],["Замесы: угорь с соусом спайси · запечённый угорь · запечённая калифорния · крабовый микс","f","24 ч"]]},
+{id:"g-pizza",title:"Пицца: ПФ и продукты",emoji:"🍕",note:"Все позиции: ❄ +2…+6 °C",
+ rows:[["Тесто для пиццы","f","48 ч"],["Тесто для пиццы замороженное (для СМ в тестовом формате)","f","48 ч (вкл. дефростацию ≥ 15 ч)"],["Соус томатный","f","48 ч"],["Соус сливочный","f","48 ч"],["Соус Альфредо (вскрытый)","f","72 ч"],["Соус Альфредо (перетаренный)","f","24 ч"],["Сливки 22 % (вскрытые)","f","72 ч"],["Сливки 22 % (перетаренные)","f","12 ч"],["Чеддер (тёртый)","f","72 ч"],["Пармезан (тёртый)","f","72 ч"],["Горгонзола (тёртая)","f","72 ч"],["Моцарелла (тёртая)","f","72 ч"],["Сыр плавленый (пластинка)","f","72 ч"],["Моцарелла тёртая (в закрытой пачке)","f","14 сут (включая дефрост)"],["Творожный сыр (мешок / перетар. / в ведре)","f","72 ч"],["Куриное филе запечённое готовое (нарезка)","f","24 ч"],["Пепперони","f","48 ч"],["Бекон","f","48 ч"],["Ветчина","f","24 ч"]]},
+{id:"g-ready",title:"Готовая продукция",emoji:"✅",
+ rows:[["Роллы / онигири","f","24 ч"],["Пицца целая / кусок","r","12 ч"],["Шаурма","r","12 ч"],["Бургер","r","12 ч"],["Боул","f","24 ч"],["Гунканы","f","24 ч"]]}
+];
+const SHELF_NOTES = [
+ "❄ +2…+6 °C — холодильник · 🧊 −18…−23 °C — морозильная камера · 🌡 +15…+25 °C — комнатная температура · +75 °C — мармит · «на подогреве» — рисоварка / термос.",
+ "* Если срок на этикетке производителя не указан: морковь по-корейски — 10 суток, огурец маринованный из банки — 5 суток.",
+ "Если на первичной маркировке указан срок МЕНЬШЕ, чем в таблице, — он является приоритетным.",
+ "После вскрытия продуктов без информации о сроках: поставить маркировку с датой вскрытия на первичную упаковку, хранить по срокам производителя; продукт обмотать пищевой плёнкой и хранить в чистом закрытом контейнере."
+];
+
+/* ───────── ДЕФРОСТАЦИЯ ───────── */
+const DEFROST = [
+{id:"df-general",emoji:"📦",name:"Все продукты (кроме тобико, лосося и угря)",src:"Стандарты дефростации продуктов",
+ steps:["Кладём продукт в упаковке / без упаковки в контейнер. Каждый продукт — в отдельную гастроёмкость!","Ставим маркировку на каждый продукт (даже если достали несколько упаковок одновременно) согласно срокам дефростации.","Дефростируем в холодильной камере при +2…+6 °C согласно таблице сроков годности."],
+ warn:["danger:Запрещено размораживать продукт вне холодильной камеры!","Повторная заморозка запрещена."]},
+{id:"df-fish",emoji:"🐟",name:"Лосось и угорь",src:"Стандарты дефростации продуктов",
+ steps:["Достаём пласт лосося / угря из морозильника, ставим маркировку на 12 ч.",{t:"Частичная дефростация: при комнатной температуре в упаковке / плёнке — не более 30 минут, либо в холодильной камере в упаковке / плёнке — не более 12 часов.",timer:1800,tl:"лосось/угорь (комн. t°)"},"После частичной дефростации приступаем к разделке рыбы, соблюдая стандарт нарезки лосося / угря.","Готовые слайсы прокладываем салфетками Z-сложения, ставим маркировку на 12 ч, убираем в холодильник до полной дефростации.","Храним при +2…+6 °C согласно сроку годности (лосось п/ф — 12 ч)."],
+ storage:[["❄ +2…+6 °C",""],["⏱ 12 ч","time"]]},
+{id:"df-tobiko",emoji:"🧡",name:"Икра Тобико / Масаго",src:"Стандарты дефростации продуктов",
+ steps:["Достаём банку с икрой «Тобико-Масаго» из морозильной камеры.","Открываем крышку и кладём 2 салфетки Z-сложения сверху на замороженную икру.","Закрываем крышку, плотно обёртываем банку пищевой плёнкой, ставим маркировку со сроком дефростации.","Переворачиваем банку крышкой вниз и кладём в холодильник в контейнере (+2…+6 °C) на дефростацию (24 ч).","После дефростации достаём икру, ставим маркировку и выкладываем слоями в гастроёмкость, чередуя с салфетками Z-сложения.","Прежде чем взять икру в работу: достаём салфетки, осматриваем икру на наличие инородных предметов и червей. Икра готова к работе (срок после дефростации — 72 ч)."],
+ warn:["danger:Использовать в работе икру с салфетками внутри строго запрещено!"],
+ storage:[["❄ +2…+6 °C",""],["⏱ дефрост 24 ч → хранение 72 ч","time"]]}
+];
+
+const SOURCES = ["Стандарты дефростации продуктов","Сроки годности КОК","Памятка по приготовлению сэндвичей в КОК","Мануал сэндвичи в КОК","Памятка по подготовке ПФ для Бургеров","Памятка по приготовлению БОУЛ","Памятка по приготовлению БУРГЕРЫ","Памятка по подготовке ПФ Шаурма-Шаверма","Памятка по приготовлению шаурмы-шавермы","Памятка по приготовлению пиццы","Памятка по приготовлению К-пиццы","Приготовление теста для пиццы","Памятка по приготовлению РОЛЛЫ","Памятка по приготовлению ЗАПЕЧЕННЫЕ РОЛЛЫ","Памятка по подготовке ПФ Роллы","Памятка по приготовлению риса для роллов","Памятка по приготовлению онигири","Памятка по приготовлению СЕТЫ","Памятка по приготовлению япо буррито"];
+
+/* ═══════════════ ДАННЫЕ: ЗАВОДСКИЕ + ОБНОВЛЕНИЯ ═══════════════ */
+const FACTORY = {version:"2.0", date:"2026-12-07", cats:CATS, recipes:RECIPES, sandInfo:SAND_INFO, shelf:SHELF, shelfNotes:SHELF_NOTES, defrost:DEFROST, sources:SOURCES};
+
+const store = {
+  _m:{},
+  get(k,d){ try{ const v = localStorage.getItem("pp_"+k); return v==null?(this._m[k]!=null?this._m[k]:d):JSON.parse(v);}catch(e){ return this._m[k]!=null?this._m[k]:d; } },
+  set(k,v){ try{ localStorage.setItem("pp_"+k, JSON.stringify(v)); }catch(e){ this._m[k]=v; } },
+  del(k){ try{ localStorage.removeItem("pp_"+k); }catch(e){} delete this._m[k]; }
+};
+
+function validateData(d){
+  if(!d || typeof d!=="object") return "файл не является объектом данных";
+  if(!d.cats || typeof d.cats!=="object") return "нет раздела cats (категории)";
+  for(const k in d.cats){ const c=d.cats[k]; if(!c||!c.title||!Array.isArray(c.tabs)) return "категория «"+k+"» повреждена"; }
+  if(!Array.isArray(d.recipes)) return "нет массива recipes (рецепты)";
+  for(const r of d.recipes){ if(!r||!r.id||!r.cat||!r.name) return "рецепт без id/cat/name"; }
+  if(!Array.isArray(d.shelf)) return "нет массива shelf (сроки годности)";
+  if(!Array.isArray(d.defrost)) return "нет массива defrost (дефростация)";
+  return null;
+}
+function normalizeData(d){
+  d = Object.assign({}, d);
+  if(!Array.isArray(d.sandInfo)) d.sandInfo = FACTORY.sandInfo;
+  if(!Array.isArray(d.shelfNotes)) d.shelfNotes = FACTORY.shelfNotes;
+  if(!Array.isArray(d.sources)) d.sources = FACTORY.sources;
+  if(!d.version) d.version = "—";
+  if(!d.date) d.date = new Date().toISOString().slice(0,10);
+  return d;
+}
+let D = FACTORY;
+(function(){
+  const saved = store.get("data", null);
+  if(saved && !validateData(saved)) D = normalizeData(saved);
+})();
+
+let checks = store.get("checks",{});
+let fontIdx = store.get("font",0);
+const FONTS = [1,1.15,1.3];
+const timers = {};
+const batchSel = {};
+let navStack = [], scrollMem = {}, prevHash = null, docUrl = null;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = s => Math.floor(s/60) + ":" + String(s%60).padStart(2,"0");
+const stepObj = s => typeof s === "string" ? {t:s} : s;
+function allCards(){ return D.recipes.concat(D.sandInfo, D.defrost.map(d => Object.assign({cat:"defrost"}, d))); }
+function byId(id){ return allCards().find(r => r.id === id); }
+
+/* ═══════════════ БАЗА СЫРЬЯ: КРОСС-ССЫЛКИ ═══════════════ */
+function normIng(s){
+  return String(s).toLowerCase().replace(/ё/g,"е")
+    .replace(/\([^)]*\)/g," ").replace(/[«»"'`]/g,"").replace(/[-–—]/g," ")
+    .replace(/[^a-zа-я0-9/ ]+/g," ").replace(/\s+/g," ").trim();
+}
+const ING_LINKS = {
+  "рис для суши и роллов":"#/r/rp-rice", "рис сухой":"#/r/rp-rice", "сушидза":"#/r/rp-rice",
+  "тесто для пиццы 600 г п/ф":"#/r/pf-dough", "тесто для пиццы 110 г пф":"#/r/pf-dough",
+  "соус майонезный с bbq":"#/r/sh-bbq", "соус лава":"#/r/rp-lava", "соус манго":"#/r/rp-mango",
+  "соус майонезный васаби":"#/r/rp-wasabi-mayo", "порошок васаби":"#/r/rp-wasabi", "готовый васаби п/ф":"#/r/rp-wasabi",
+  "майонезный соус для запекания":"#/r/rp-bake-sauce", "соус майонезный для шапки":"#/r/rp-bake-sauce", "соус майонезный для шапки п/ф":"#/r/rp-bake-sauce",
+  "крабовый микс":"#/r/rp-crab-mayo", "крабовый микс с майонезом п/ф":"#/r/rp-crab-mayo",
+  "крабовый микс спайси":"#/r/rp-crab-spicy", "крабовый микс спайси п/ф":"#/r/rp-crab-spicy",
+  "крабовый микс с креветкой спайси":"#/r/rp-crab-shrimp", "крабовый микс спайси с креветкой":"#/r/rp-crab-shrimp",
+  "замес креветка спайси":"#/r/rp-shrimp-spicy", "замес запеченная калифорния":"#/r/rp-mix-california",
+  "замес запеченный угорь":"#/r/rp-mix-eel", "замес запеченная форель":"#/r/rp-mix-trout", "замес форель спайси":"#/r/rp-mix-trout",
+  "огурцы для онигири":"#/r/rp-cuc-onigiri", "курица жареная для шаурмы":"#/r/sh-chicken",
+  "капуста белокочанная":"#/r/sh-cabbage", "огурцы для шаурмы/шавермы":"#/r/sh-cucumber", "перец халапеньо":"#/r/sh-jalapeno",
+  "огурцы маринованные":"#/r/pf-pickle", "бекон":"#/r/pf-bacon", "бекон жареный":"#/r/pf-bacon", "булочки для гамбургеров":"#/r/pf-bun",
+  "котлета из говядины пф":"#/cat/burgers/pf", "котлета из курицы пф":"#/cat/burgers/pf", "котлета говяжья жареная":"#/cat/burgers/pf"
+};
+const ING_CTX = {
+  "соус спайси":{shawarma:"#/r/sh-spicy", _:"#/r/rp-spicy"},
+  "соус спайси п/ф":{shawarma:"#/r/sh-spicy", _:"#/r/rp-spicy"},
+  "салат айсберг":{burgers:"#/r/pf-iceberg", rolls:"#/r/rp-iceberg", sushi:"#/r/rp-iceberg"},
+  "помидоры":{burgers:"#/r/pf-tomato"}, "помидоры п/ф":{burgers:"#/r/pf-tomato"},
+  "лук красный":{burgers:"#/r/pf-onion"}, "лук красный п/ф":{burgers:"#/r/pf-onion"},
+  "огурец без сердцевины":{rolls:"#/r/rp-cuc-sushi", sushi:"#/r/rp-cuc-sushi", bowls:"#/r/rp-cuc-sushi"},
+  "соус сливочный":{burgers:"#/r/pf-cream"}
+};
+const ING_SHELF = {
+  "сливочный сыр":"творожный сыр", "филе форели":"лосось", "форель брусок п/ф":"лосось", "лосось брусок":"лосось",
+  "мясо краба х/о":"снежный краб", "сыр моцарелла дефрост п/ф":"моцарелла"
+};
+function ingTarget(name, cat){
+  const k = normIng(name);
+  if(ING_LINKS[k]) return ING_LINKS[k];
+  const c = ING_CTX[k];
+  return c ? (c[cat] || c._ || null) : null;
+}
+function ingHref(name, cat){ return ingTarget(name, cat) || "#/base/" + encodeURIComponent(name); }
+const ING_STOP = new Set(["для","без","из","под","п/ф","пф","дефрост","готовый","готовая"]);
+function shelfMatch(name){
+  const k = normIng(name);
+  const words = (ING_SHELF[k]||k).split(" ").filter(w => w.length>2 && !ING_STOP.has(w));
+  if(!words.length) return [];
+  const out = [];
+  D.shelf.forEach(g => g.rows.forEach(row => {
+    const rw = normIng(row[0]).split(" ").filter(w=>w.length>2);
+    if(!rw.length) return;
+    let hit = 0;
+    words.forEach(w => { if(rw.some(x => x===w || (w.length>3 && x.length>3 && (x.startsWith(w.slice(0,4)) || w.startsWith(x.slice(0,4)))))) hit++; });
+    const score = hit / Math.min(words.length, rw.length);
+    if(hit>0 && score>=0.6) out.push({g, row, score});
+  }));
+  return out.sort((a,b)=>b.score-a.score).slice(0,4);
+}
+function defrostMatch(name){
+  const k = normIng(name);
+  if(/тобико|масаго|икра/.test(k)) return "df-tobiko";
+  if(/лосось|форел|угор/.test(k)) return "df-fish";
+  if(/дефрост/.test(k) || shelfMatch(name).some(m=>m.g.meat)) return "df-general";
+  return null;
+}
+function baseItems(){
+  const m = new Map();
+  D.recipes.forEach(r => {
+    const add = (n,q) => { if(!n) return; const k = normIng(n);
+      if(!m.has(k)) m.set(k,{name:n, key:k, use:[]});
+      m.get(k).use.push({id:r.id, qty:q}); };
+    (r.ing||[]).forEach(i => { if(!i[2]) add(i[0], i[1]); });
+    if(r.batch) r.batch.rows.forEach(row => add(row[0], null));
+  });
+  return [...m.values()].sort((a,b)=>a.name.localeCompare(b.name,"ru"));
+}
+function baseTargetName(t){
+  if(t.startsWith("#/r/")){ const r = byId(t.slice(4)); return r ? {nm:r.name, em:r.emoji||"🧾"} : null; }
+  if(t.startsWith("#/cat/")){ const p = t.slice(6).split("/"); const c = D.cats[p[0]]; return {nm:(c?c.title:"Раздел")+" — все ПФ", em:c?c.emoji:"🧾"}; }
+  return null;
+}
+function baseListHtml(q){
+  q = (q||"").trim().toLowerCase();
+  const items = baseItems().filter(b => !q || b.name.toLowerCase().includes(q));
+  if(!items.length) return '<div class="empty">Ничего не найдено 🤔<br>Попробуй другое название</div>';
+  const row = b => {
+    const t = ingTarget(b.name, (byId(b.use[0].id)||{}).cat);
+    const sm = shelfMatch(b.name).length>0, dm = !!defrostMatch(b.name);
+    return '<button class="item" data-act="nav" data-href="#/base/'+encodeURIComponent(b.name)+'"><span class="em">'+(t?"🧾":"📦")+'</span><span class="it"><b>'+esc(b.name)+'</b><small>использований: '+b.use.length+(t?" · есть карточка":"")+(sm?" · ⏱ сроки":"")+(dm?" · ❄ дефрост":"")+'</small></span><span class="chev">›</span></button>';
+  };
+  const withCard = items.filter(b=>ingTarget(b.name,(byId(b.use[0].id)||{}).cat));
+  const rest = items.filter(b=>!ingTarget(b.name,(byId(b.use[0].id)||{}).cat));
+  let h = "";
+  if(withCard.length) h += '<div class="h1" style="font-size:1.05rem;margin:.6rem 0 .4rem">🧾 Полуфабрикаты и заготовки</div>' + withCard.map(row).join("");
+  if(rest.length) h += '<div class="h1" style="font-size:1.05rem;margin:.9rem 0 .4rem">📦 Сырьё с полки и продукты</div>' + rest.map(row).join("");
+  return h;
+}
+function renderBaseList(q){
+  document.title = "База сырья — SELECT кафе";
+  $("#hTitle").textContent = "🧺 База сырья";
+  let h = '<div class="crumb">Всё сырьё из памяток: нажми — откроется карточка приготовления, сроки, дефрост и где используется</div>';
+  h += '<input class="searchInput" id="baseFilter" type="search" placeholder="Фильтр: рис, соус, сыр…" value="'+esc(q||"")+'" autocomplete="off" style="margin-bottom:.7rem">';
+  h += '<div id="baseRows">'+baseListHtml(q)+'</div>';
+  h += '<div class="src">База собирается автоматически из всех карточек · ссылки работают на любом устройстве</div>';
+  $("#app").innerHTML = h;
+}
+function renderBaseEntry(name){
+  const k = normIng(name);
+  const it = baseItems().find(x=>x.key===k) || {name:name, key:k, use:[]};
+  document.title = it.name+" — База сырья — SELECT кафе";
+  $("#hTitle").textContent = "🧺 База сырья";
+  let h = '<div class="crumb">База сырья · позиция</div><div class="h1">🧺 '+esc(it.name)+'</div>';
+  const targets = [...new Set(it.use.map(u=>{ const r = byId(u.id); return r ? ingTarget(it.name, r.cat) : null; }).filter(Boolean))];
+  if(targets.length){
+    h += '<div class="card"><h2>🧾 Карточка приготовления</h2>' + targets.map(t=>{
+      const tn = baseTargetName(t); if(!tn) return "";
+      return '<button class="bigbtn pri" data-act="nav" data-href="'+esc(t)+'">'+tn.em+' '+esc(tn.nm)+' ›</button>';
+    }).join("") + '</div>';
+  }
+  if(it.use.length){
+    h += '<div class="card"><h2>📍 Где используется<span class="right">'+it.use.length+'</span></h2>' + it.use.map(u=>{
+      const r = byId(u.id); if(!r) return "";
+      const c = D.cats[r.cat];
+      return '<button class="ing link" data-act="nav" data-href="#/r/'+esc(r.id)+'"><span>'+esc(r.name)+(c?' <small style="color:var(--mut)">· '+esc(c.title)+'</small>':'')+'</span><span class="q">'+esc(u.qty||"замес")+'</span></button>';
+    }).join("") + '</div>';
+  }
+  const sm = shelfMatch(it.name);
+  if(sm.length){
+    h += '<div class="card"><h2>⏱ Сроки хранения</h2>' + sm.map(m=>{
+      const val = m.g.meat ? ("нарезка: "+esc(m.row[1])+" · дефрост: "+esc(m.row[2])) : (condChip(m.row[1])+" "+esc(m.row[2]));
+      return '<div class="warn info" style="margin:.4rem 0"><b>'+esc(m.row[0])+'</b><br><small>'+esc(m.g.title)+' · '+val+'</small></div>';
+    }).join("") + '<button class="bigbtn" data-act="nav" data-href="#/shelf/'+encodeURIComponent(sm[0].row[0])+'">⏱ Открыть в базе сроков ›</button></div>';
+  }
+  const dm = defrostMatch(it.name);
+  if(dm){ const d = byId(dm); h += '<button class="bigbtn" data-act="nav" data-href="#/r/'+dm+'">❄️ Дефростация: '+esc(d?d.name:"стандарт")+' ›</button>'; }
+  const srcs = [...new Set(it.use.map(u=>{ const r = byId(u.id); return r && r.src ? r.src : null; }).filter(Boolean))];
+  h += '<div class="card"><h2>📄 Источник</h2>' + (srcs.length ? srcs.map(s=>'<p style="margin:.4rem 0;font-size:.92rem">'+esc(s)+'</p>').join("") : '<p style="margin:.4rem 0;font-size:.92rem;color:var(--mut)">Позиция из памяток КОК</p>') + '<div id="baseDoc"></div><div class="hint">Оригинальные PDF можно загрузить в разделе «Обновление»</div></div>';
+  h += '<button class="bigbtn" data-act="copyLink">🔗 Скопировать ссылку на позицию</button>';
+  h += '<div class="src">Ссылка откроется на любом устройстве с этой памяткой</div>';
+  $("#app").innerHTML = h;
+  if(srcs.length && window.indexedDB){
+    docsAll().then(docs=>{
+      const box = $("#baseDoc"); if(!box) return;
+      const hit = docs.find(d=>{
+        const dn = normIng(d.name).split(" ");
+        return srcs.some(s=>{
+          const sw = normIng(s).split(" ").filter(w=>w.length>3);
+          const hits = sw.filter(w=>dn.some(x=>x.length>3 && (x.startsWith(w.slice(0,5)) || w.startsWith(x.slice(0,5))))).length;
+          return hits >= Math.min(2, sw.length);
+        });
+      });
+      if(hit) box.innerHTML = '<button class="bigbtn pri" data-act="nav" data-href="#/doc/'+encodeURIComponent(hit.name)+'">📄 Открыть PDF: '+esc(hit.name)+'</button>';
+    }).catch(()=>{});
+  }
+}
+
+/* ═══════════════ ПОИСКОВЫЙ ИНДЕКС ═══════════════ */
+let INDEX = [];
+function buildIndex(){
+  INDEX = [];
+  D.recipes.forEach(r => {
+    let txt = r.name + " " + (r.cut||"");
+    if(r.ing) txt += " " + r.ing.map(i=>i[0]).join(" ");
+    if(r.batch) txt += " " + r.batch.rows.map(i=>i[0]).join(" ");
+    if(r.steps) txt += " " + r.steps.map(s=>stepObj(s).t).join(" ");
+    const c = D.cats[r.cat];
+    const tabName = c ? (c.tabs.find(t=>t[0]===r.tab)||["",""])[1] : "";
+    INDEX.push({t:r.name, em:r.emoji||"📄", sub:(c?c.title:"") + (tabName?" · "+tabName:""), href:"#/r/"+r.id, txt:txt.toLowerCase()});
+  });
+  D.sandInfo.forEach(r => INDEX.push({t:r.name, em:r.emoji, sub:"Сэндвичи КОК · правила", href:"#/r/"+r.id, txt:(r.name+" "+JSON.stringify(r.blocks)).toLowerCase()}));
+  D.defrost.forEach(r => INDEX.push({t:r.name, em:r.emoji, sub:"Дефростация", href:"#/r/"+r.id, txt:(r.name+" "+r.steps.map(s=>stepObj(s).t).join(" ")).toLowerCase()}));
+  D.shelf.forEach(g => g.rows.forEach(row => INDEX.push({t:row[0], em:g.emoji, sub:"Сроки годности · "+g.title, href:"#/shelf/"+encodeURIComponent(row[0].split(/[ (·]/)[0]), txt:row[0].toLowerCase()})));
+  baseItems().forEach(b => INDEX.push({t:b.name, em:"🧺", sub:"База сырья · использований: "+b.use.length, href:"#/base/"+encodeURIComponent(b.name), txt:b.name.toLowerCase()}));
+}
+buildIndex();
+
+/* ═══════════════ РЕНДЕР ═══════════════ */
+function parseHash(){
+  const h = (location.hash || "#/").slice(2);
+  const p = h.split("/").filter(Boolean).map(decodeURIComponent);
+  if(!p.length) return {page:"home"};
+  if(p[0]==="cat") return {page:"cat", id:p[1], tab:p[2]||(D.cats[p[1]]?D.cats[p[1]].tabs[0][0]:"r")};
+  if(p[0]==="r") return {page:"r", id:p[1]};
+  if(p[0]==="shelf") return {page:"shelf", q:p[1]||""};
+  if(p[0]==="defrost") return {page:"defrost"};
+  if(p[0]==="update") return {page:"update"};
+  if(p[0]==="doc") return {page:"doc", id:p[1]};
+  if(p[0]==="base") return {page:"base", id:p[1]||""};
+  return {page:"home"};
+}
+function warnHtml(w){
+  const danger = w.startsWith("danger:");
+  const txt = danger ? w.slice(7) : w;
+  return '<div class="warn'+(danger?" danger":"")+'"><b>'+(danger?"⛔ ":"⚠️ ")+'</b>'+esc(txt)+'</div>';
+}
+function infoHtml(w){ return '<div class="warn info"><b>ℹ️ </b>'+esc(w)+'</div>'; }
+function storageHtml(st){
+  if(!st || !st.length) return "";
+  return '<div class="card"><h2>🧊 Хранение</h2><div class="schips">' +
+    st.map(x => '<span class="schip '+(x[1]||"")+'">'+esc(x[0])+'</span>').join("") + '</div></div>';
+}
+function condChip(c){
+  if(c==="r") return '<span class="cond r">🌡 +15…+25</span>';
+  if(c==="z") return '<span class="cond z">🧊 −18…−23</span>';
+  return '<span class="cond f">❄ +2…+6</span>';
+}
+function batchDef(b){ return b.def!=null ? b.def : Math.min(2, b.sizes.length-1); }
+function yieldText(b,i){
+  const unit = b.unit || " г";
+  if(b.extra) return "Выход: <b>"+b.extra.out[i]+" г</b> · Остаток: <b>"+b.extra.rest[i]+" г</b>";
+  return "Выход: <b>"+b.sizes[i]+unit+"</b>";
+}
+function ingHtml(r){
+  if(r.batch){
+    const b = r.batch, sel = batchSel[r.id]!=null ? batchSel[r.id] : batchDef(b);
+    const unit = b.unit || " г";
+    return '<div class="card"><h2>🧾 Ингредиенты · расчёт замеса<span class="right"><button data-act="nav" data-href="#/base" style="color:var(--blue);font-weight:700">🧺 База ›</button></span></h2>' +
+      '<div class="seg" role="tablist">' + b.sizes.map((s,i)=>'<button data-act="batch" data-id="'+r.id+'" data-i="'+i+'" class="'+(i===sel?"on":"")+'">'+s+unit+'</button>').join("") + '</div>' +
+      b.rows.map((row,ri)=>'<button class="ing link" data-act="nav" data-href="'+esc(ingHref(row[0], r.cat))+'"><span>'+esc(row[0])+'</span><span class="q" data-qrow="'+ri+'">'+row[1][sel]+' г</span></button>').join("") +
+      '<div class="yield" data-yield>'+yieldText(b,sel)+'</div>' +
+      (b.note?'<div class="yield">ℹ️ '+esc(b.note)+'</div>':'') + '</div>';
+  }
+  if(!r.ing) return "";
+  const isSet = r.tab === "sets";
+  return '<div class="card"><h2>'+(isSet?'🍱 Состав сета':'🧾 Ингредиенты')+'<span class="right"><button data-act="nav" data-href="#/base" style="color:var(--blue);font-weight:700">🧺 База ›</button></span></h2>' +
+    r.ing.map(i => '<button class="ing link" data-act="nav" data-href="'+esc(i[2] ? "#/r/"+i[2] : ingHref(i[0], r.cat))+'"><span>'+esc(i[0])+'</span><span class="q">'+esc(i[1])+'</span></button>').join("") + '</div>';
+}
+function calcHtml(r){
+  if(r.calc !== "rice") return "";
+  return '<div class="card"><h2>🧮 Калькулятор заправки риса</h2>' +
+    '<div class="hint" style="margin:0 0 .5rem">Взвесь готовый рис и введи вес — получишь граммовки сушидзы и масла</div>' +
+    '<input class="searchInput" id="riceCalc" type="number" inputmode="numeric" min="0" placeholder="Вес готового риса, г">' +
+    '<div class="calcres" id="riceCalcRes">Сушидза: — г · Масло: — г</div></div>';
+}
+function timerChip(key, sec, label){
+  const t = timers[key];
+  let cls = "tchip", txt = "⏱ " + fmt(sec);
+  if(t && !t.done){ cls += " run"; txt = "⏳ " + fmt(Math.max(0, Math.ceil((t.end-Date.now())/1000))) + " · сброс"; }
+  if(t && t.done){ cls += " fin"; txt = "🔔 Готово! Выключить ✕"; }
+  return '<button class="'+cls+'" data-act="timer" data-tkey="'+esc(key)+'" data-sec="'+sec+'" data-label="'+esc(label||"таймер")+'">'+txt+'</button>';
+}
+function stepsHtml(r){
+  if(!r.steps) return "";
+  const done = (checks[r.id]||[]).filter(Boolean).length;
+  const total = r.steps.length;
+  let h = '<div class="card"><h2>👨‍🍳 Приготовление <span class="right" id="pCount">'+done+'/'+total+'</span>' +
+    '<button class="resetBtn" data-act="resetSteps" data-id="'+r.id+'" id="pReset" style="'+(done?"":"display:none")+'">Сбросить</button></h2>' +
+    '<div class="pbarWrap"><div class="pbar" id="pBar" style="width:'+(total?Math.round(done/total*100):0)+'%"></div></div>';
+  r.steps.forEach((s,i) => {
+    const o = stepObj(s);
+    const sec = o.timer || (r.timers && r.timers[i]);
+    const isDone = !!(checks[r.id]||[])[i];
+    h += '<div class="step'+(isDone?" done":"")+'" data-act="step" data-id="'+r.id+'" data-i="'+i+'">' +
+      '<span class="num">'+(isDone?"✓":(i+1))+'</span><span class="stx">'+esc(o.t);
+    if(sec) h += '<br>' + timerChip(r.id+":"+i, sec, o.tl || r.name);
+    h += '</span></div>';
+  });
+  h += '<div class="hint">Нажимай на шаг, чтобы отметить выполнение ✓</div></div>';
+  return h;
+}
+function blocksHtml(blocks){
+  return blocks.map(b => {
+    let h = '<div class="card"><h2>'+esc(b.h)+'</h2>';
+    if(b.p) h += b.p.map(x=>'<p style="margin:.4rem 0">'+esc(x)+'</p>').join("");
+    if(b.quote) h += '<div class="quote">'+esc(b.quote)+'</div>';
+    if(b.list) h += b.list.map(x=>'<div class="ing"><span>'+esc(x[1])+'</span><span class="q" style="color:var(--mut);font-weight:600">'+esc(x[0])+'</span></div>').join("");
+    if(b.table) h += '<table class="shelf"><tr><th>Наименование</th><th>Условия</th><th>Срок</th></tr>' +
+      b.table.map(x=>'<tr><td>'+esc(x[0])+'</td><td class="tt">'+esc(x[1])+'</td><td class="tt">'+esc(x[2])+'</td></tr>').join("") + '</table>';
+    if(b.warn) h += b.warn.map(warnHtml).join("");
+    return h + '</div>';
+  }).join("");
+}
+
+function renderHome(){
+  document.title = "SELECT · Памятки повара";
+  $("#hTitle").innerHTML = `<span class="brand"><svg class="clover" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M12 12C12 6.8 8.9 3.6 6.3 4.7 3.9 5.7 4.3 9.6 12 12Z"/><path d="M12 12C17.2 12 20.4 8.9 19.3 6.3 18.3 3.9 14.4 4.3 12 12Z"/><path d="M12 12C12 17.2 15.1 20.4 17.7 19.3 20.1 18.3 19.7 14.4 12 12Z"/><path d="M12 12C6.8 12 3.6 15.1 4.7 17.7 5.7 20.1 9.6 19.7 12 12Z"/></g></svg><b>SELECT</b><small>кафе<br>Перекрёсток</small></span>`;
+  const LBL = {r:"рец.",k:"К-пиццы",pf:"ПФ",bake:"запеч.",onigiri:"онигири",sets:"сетов",burrito:"буррито"};
+  let h = '<div class="crumb">Выбери раздел — внутри нажми на продукт</div><div class="grid">';
+  for(const id in D.cats){
+    const c = D.cats[id];
+    const sub = [];
+    c.tabs.forEach(t => {
+      if(t[0]==="info"){ sub.push("правила"); return; }
+      const n = D.recipes.filter(r=>r.cat===id && r.tab===t[0]).length;
+      if(n) sub.push(n+" "+(LBL[t[0]]||t[1]));
+    });
+    h += '<button class="tile" style="--acc:'+c.color+'" data-act="nav" data-href="#/cat/'+id+'"><span class="em">'+c.emoji+'</span><b>'+esc(c.title)+'</b><small>'+sub.join(" · ")+'</small></button>';
+  }
+  h += '<button class="tile util" data-act="nav" data-href="#/base"><span class="em">🧺</span><b>База сырья</b><small>ссылки на всё сырьё</small></button>';
+  h += '<button class="tile util" data-act="nav" data-href="#/shelf"><span class="em">⏱</span><b>Сроки годности</b><small>все продукты и ПФ</small></button>';
+  h += '<button class="tile util" data-act="nav" data-href="#/defrost"><span class="em">❄️</span><b>Дефростация</b><small>стандарт разморозки</small></button>';
+  h += '<button class="tile upd" data-act="nav" data-href="#/update"><span class="em">🔄</span><b>Обновление</b><small>загрузить новые памятки</small></button>';
+  h += '</div>';
+  h += '<details><summary>📄 Источники ('+D.sources.length+' документов)</summary><ul>' + D.sources.map(s=>'<li>'+esc(s)+'</li>').join("") + '</ul></details>';
+  h += '<div class="foot">Данные: '+esc(D.date)+' · версия '+esc(D.version)+(D===FACTORY?' (заводские)':' (обновлённые)')+'<br>Работает без интернета · один файл на любом телефоне или планшете</div>';
+  $("#app").innerHTML = h;
+}
+
+function renderCat(id, tab){
+  const c = D.cats[id];
+  if(!c){ location.hash = "#/"; return; }
+  if(!c.tabs.some(t=>t[0]===tab)) tab = c.tabs[0][0];
+  document.title = c.title + " — SELECT кафе";
+  $("#hTitle").textContent = c.emoji + " " + c.title;
+  let h = "";
+  if(c.tabs.length > 1){
+    h += '<div class="tabs">' + c.tabs.map(t=>'<button class="tab'+(t[0]===tab?" on":"")+'" data-act="nav" data-href="#/cat/'+id+'/'+t[0]+'">'+esc(t[1])+'</button>').join("") + '</div>';
+  }
+  if(tab === "info"){
+    D.sandInfo.forEach(r => {
+      h += '<button class="item" data-act="nav" data-href="#/r/'+r.id+'"><span class="em">'+r.emoji+'</span><span class="it"><b>'+esc(r.name)+'</b><small>правила работы</small></span><span class="chev">›</span></button>';
+    });
+  } else {
+    D.recipes.filter(r=>r.cat===id && r.tab===tab).forEach(r => {
+      const meta = r.cut ? r.cut : (r.steps ? r.steps.length + " шагов" : (r.ing ? r.ing.length + " позиций в составе" : ""));
+      h += '<button class="item" data-act="nav" data-href="#/r/'+r.id+'"><span class="em">'+(r.emoji||"📄")+'</span><span class="it"><b>'+esc(r.name)+'</b><small>'+esc(meta)+'</small></span>' +
+        (r.weight?'<span class="pill">'+esc(r.weight)+'</span>':'') + '<span class="chev">›</span></button>';
+    });
+  }
+  $("#app").innerHTML = h;
+}
+
+function renderRecipe(id){
+  const r = byId(id);
+  if(!r){ location.hash = "#/"; return; }
+  const catName = r.cat==="defrost" ? "Дефростация" : (D.cats[r.cat]?D.cats[r.cat].title:"");
+  document.title = r.name;
+  $("#hTitle").textContent = (r.emoji||"📄") + " " + r.name;
+  let h = '<div class="crumb">'+esc(catName)+'</div>';
+  h += '<div class="h1">'+esc(r.name) + (r.weight?' <span class="weight">Выход '+esc(r.weight)+'</span>':'') + (r.cut?' <span class="cut">✂ '+esc(r.cut)+'</span>':'') + '</div>';
+  if(r.note) h += '<div class="sub">'+esc(r.note)+'</div>';
+  if(r.warn && r.cat!=="defrost" && r.steps) h += r.warn.map(warnHtml).join("");
+  if(r.info) h += r.info.map(infoHtml).join("");
+  h += ingHtml(r);
+  h += calcHtml(r);
+  if(r.blocks) h += blocksHtml(r.blocks);
+  h += stepsHtml(r);
+  if(r.warn && (r.cat==="defrost" || !r.steps)) h += r.warn.map(warnHtml).join("");
+  h += storageHtml(r.storage);
+  if(r.after) h += blocksHtml(r.after);
+  if(r.src) h += '<div class="src">Источник: '+esc(r.src)+'</div>';
+  $("#app").innerHTML = h;
+  if(r.cat==="defrost" && r.warn){
+    const first = $("#app").querySelector(".card");
+    if(first) first.insertAdjacentHTML("beforebegin", r.warn.map(warnHtml).join(""));
+  }
+}
+
+function shelfRowsHtml(q){
+  q = (q||"").trim().toLowerCase();
+  let h = "", found = 0;
+  D.shelf.forEach(g => {
+    const rows = g.rows.filter(row => !q || row[0].toLowerCase().includes(q));
+    if(!rows.length) return;
+    found += rows.length;
+    h += '<div class="card"><h2>'+g.emoji+' '+esc(g.title)+'</h2>';
+    if(g.note) h += '<div class="hint" style="margin:0 0 .5rem">'+esc(g.note)+'</div>';
+    if(g.meat){
+      h += '<table class="shelf"><tr><th>Наименование</th><th>Нарезка</th><th>Дефрост</th></tr>' +
+        rows.map(x=>'<tr><td>'+esc(x[0])+'</td><td class="tt">'+esc(x[1])+'</td><td class="tt">'+esc(x[2])+'</td></tr>').join("") + '</table>';
+    } else {
+      h += '<table class="shelf"><tr><th>Наименование</th><th>Условия</th><th>Срок</th></tr>' +
+        rows.map(x=>'<tr><td>'+esc(x[0])+'</td><td>'+condChip(x[1])+'</td><td class="tt">'+esc(x[2])+'</td></tr>').join("") + '</table>';
+    }
+    if(g.warn && !q) h += g.warn.map(warnHtml).join("");
+    h += '</div>';
+  });
+  if(!found) h = '<div class="empty">Ничего не найдено 🤔<br>Попробуй другое название</div>';
+  return h;
+}
+function renderShelf(q){
+  document.title = "Сроки годности — SELECT кафе";
+  $("#hTitle").textContent = "⏱ Сроки годности";
+  let h = '<div class="crumb">Сроки годности КОК · при истечении срока товар / ПФ списывается</div>';
+  h += '<input class="searchInput" id="shelfFilter" type="search" placeholder="Фильтр: моцарелла, соус, котлета…" value="'+esc(q||"")+'" autocomplete="off" style="margin-bottom:.7rem">';
+  h += '<div class="legend"><span class="cond f">❄ +2…+6 — холодильник</span><span class="cond r">🌡 +15…+25 — комн.</span><span class="cond z">🧊 −18…−23 — морозилка</span></div>';
+  h += '<div id="shelfRows">' + shelfRowsHtml(q) + '</div>';
+  h += '<div class="card"><h2>📌 Правила</h2>' + D.shelfNotes.map(n=>'<p style="margin:.45rem 0;font-size:.9rem">'+esc(n)+'</p>').join("") + '</div>';
+  h += '<div class="src">Источник: Сроки годности КОК</div>';
+  $("#app").innerHTML = h;
+}
+
+function renderDefrost(){
+  document.title = "Дефростация — SELECT кафе";
+  $("#hTitle").textContent = "❄️ Дефростация";
+  let h = '<div class="crumb">Дефростация — размораживание (оттаивание) продуктов</div>';
+  D.defrost.forEach(d => {
+    h += '<button class="item" data-act="nav" data-href="#/r/'+d.id+'"><span class="em">'+d.emoji+'</span><span class="it"><b>'+esc(d.name)+'</b><small>'+d.steps.length+' шагов</small></span><span class="chev">›</span></button>';
+  });
+  h += warnHtml("danger:Запрещено размораживать продукты вне холодильной камеры (кроме этапа частичной дефростации лосося/угря ≤ 30 мин)!");
+  h += warnHtml("Повторная заморозка запрещена!");
+  h += '<div class="src">Источник: Стандарты дефростации продуктов</div>';
+  $("#app").innerHTML = h;
+}
+
+/* ───────── СТРАНИЦА ОБНОВЛЕНИЯ ───────── */
+function renderUpdate(){
+  document.title = "Обновление — SELECT кафе";
+  $("#hTitle").textContent = "🔄 Обновление памяток";
+  const nR = D.recipes.length, nS = D.shelf.reduce((a,g)=>a+g.rows.length,0);
+  let h = '<div class="crumb">Данные хранятся на этом устройстве</div>';
+  h += '<div class="card"><h2>📦 Данные памяток</h2>' +
+    '<div class="schips" style="margin-bottom:.6rem"><span class="schip">Версия '+esc(D.version)+'</span><span class="schip time">'+esc(D.date)+'</span><span class="schip note">'+(D===FACTORY?"заводские":"обновлённые")+'</span></div>' +
+    '<div class="hint" style="margin:0 0 .6rem">'+nR+' карточек · '+nS+' позиций в сроках годности</div>' +
+    '<button class="bigbtn pri" data-act="pickJson">⬆️ Загрузить обновление (JSON)</button>' +
+    '<button class="bigbtn" data-act="exportJson">⬇️ Скачать текущие данные (JSON)</button>' +
+    '<button class="bigbtn dgr" data-act="resetData" id="resetDataBtn">↩️ Сбросить к заводским данным</button>' +
+    '<div id="jsonFall"></div></div>';
+  h += '<div class="card"><h2>📄 PDF-памятки (оригиналы)</h2>' +
+    '<div class="hint" style="margin:0 0 .5rem">Загрузи обновлённые PDF с Инфоцентра — они сохранятся на устройстве и будут открываться прямо из приложения. Файл с тем же именем заменит старый.</div>' +
+    '<button class="bigbtn pri" data-act="pickPdf">⬆️ Загрузить PDF-памятки</button>' +
+    '<div id="docList"><div class="empty">Загрузка списка…</div></div></div>';
+  h += '<div class="card"><h2>ℹ️ Как работает обновление</h2>' +
+    '<p style="margin:.4rem 0;font-size:.92rem"><b>Карточки, шаги и сроки</b> обновляются файлом JSON: получи актуальный файл данных (его готовит ответственный по новым памяткам), нажми «Загрузить обновление» — приложение сразу перестроится. Обновление действует на этом устройстве; раздай файл всем поварам.</p>' +
+    '<p style="margin:.4rem 0;font-size:.92rem"><b>PDF-оригиналы</b> можно загрузить отдельно — повар сможет открыть исходную памятку с фото прямо из списка выше. PDF не меняет карточки автоматически.</p>' +
+    '<p style="margin:.4rem 0;font-size:.92rem">Кнопка «Скачать текущие данные» выгружает JSON — его можно править и загружать обратно. «Сброс» возвращает данные, зашитые в этот файл.</p></div>';
+  $("#app").innerHTML = h;
+  refreshDocList();
+}
+function idb(){
+  return new Promise((res,rej)=>{
+    if(!window.indexedDB) return rej(new Error("IndexedDB недоступен"));
+    const rq = indexedDB.open("pp-docs",1);
+    rq.onupgradeneeded = () => { rq.result.createObjectStore("docs",{keyPath:"name"}); };
+    rq.onsuccess = () => res(rq.result);
+    rq.onerror = () => rej(rq.error||new Error("Ошибка IndexedDB"));
+  });
+}
+async function docsAll(){
+  const db = await idb();
+  return new Promise((res,rej)=>{ const rq = db.transaction("docs").objectStore("docs").getAll(); rq.onsuccess=()=>res(rq.result||[]); rq.onerror=()=>rej(rq.error); });
+}
+async function docPut(rec){
+  const db = await idb();
+  return new Promise((res,rej)=>{ const tx = db.transaction("docs","readwrite"); tx.objectStore("docs").put(rec); tx.oncomplete=()=>res(); tx.onerror=()=>rej(tx.error); });
+}
+async function docGet(name){
+  const db = await idb();
+  return new Promise((res,rej)=>{ const rq = db.transaction("docs").objectStore("docs").get(name); rq.onsuccess=()=>res(rq.result); rq.onerror=()=>rej(rq.error); });
+}
+async function docDel(name){
+  const db = await idb();
+  return new Promise((res,rej)=>{ const tx = db.transaction("docs","readwrite"); tx.objectStore("docs").delete(name); tx.oncomplete=()=>res(); tx.onerror=()=>rej(tx.error); });
+}
+const fsize = n => n>1048576 ? (n/1048576).toFixed(1)+" МБ" : Math.max(1,Math.round(n/1024))+" КБ";
+async function refreshDocList(){
+  const box = $("#docList");
+  if(!box) return;
+  try{
+    const docs = await docsAll();
+    if(!docs.length){ box.innerHTML = '<div class="empty">Пока нет загруженных PDF</div>'; return; }
+    docs.sort((a,b)=>a.name.localeCompare(b.name,"ru"));
+    box.innerHTML = docs.map(d =>
+      '<div class="docrow"><span style="font-size:1.3rem">📄</span><span class="dn"><b>'+esc(d.name)+'</b><small>'+fsize(d.size)+' · '+esc(d.date)+'</small></span>' +
+      '<button class="docbtn" data-act="nav" data-href="#/doc/'+encodeURIComponent(d.name)+'">Открыть</button>' +
+      '<button class="docbtn del" data-act="docDel" data-name="'+esc(d.name)+'">✕</button></div>').join("");
+  }catch(e){
+    box.innerHTML = '<div class="empty">Хранилище документов недоступно в этом браузере.<br>Открой файл памятки в обычном браузере (Chrome / Safari).</div>';
+  }
+}
+async function renderDoc(name){
+  document.title = name;
+  $("#hTitle").textContent = "📄 " + name;
+  $("#app").innerHTML = '<div class="crumb">PDF-памятка</div><div class="card"><h2>'+esc(name)+'</h2><div id="docBody"><div class="empty">Открываем документ…</div></div></div>';
+  try{
+    const rec = await docGet(name);
+    if(!rec) throw new Error("Документ не найден");
+    if(docUrl){ try{URL.revokeObjectURL(docUrl);}catch(e){} }
+    docUrl = URL.createObjectURL(rec.blob);
+    $("#docBody").innerHTML =
+      '<iframe class="docview" src="'+docUrl+'" title="'+esc(name)+'"></iframe>' +
+      '<div style="display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap">' +
+      '<a class="docbtn" style="text-decoration:none" href="'+docUrl+'" target="_blank" rel="noopener">↗ Открыть в новой вкладке</a>' +
+      '<a class="docbtn" style="text-decoration:none" href="'+docUrl+'" download="'+esc(name)+'">⬇ Скачать</a></div>' +
+      '<div class="hint">Если просмотр не открылся — используй кнопку «Открыть в новой вкладке».</div>';
+  }catch(e){
+    const b = $("#docBody");
+    if(b) b.innerHTML = '<div class="empty">Не удалось открыть документ: '+esc(e.message||e)+'</div>';
+  }
+}
+function exportJson(){
+  const json = JSON.stringify(D, null, 1);
+  try{
+    const blob = new Blob([json], {type:"application/json"});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = "pamyatka-data-"+(D.date||"export")+".json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>{ try{URL.revokeObjectURL(url);}catch(e){} }, 5000);
+    toast("⬇️ Файл данных скачан");
+  }catch(e){
+    const box = $("#jsonFall");
+    if(box) box.innerHTML = '<div class="hint">Скачивание недоступно — скопируй JSON вручную:</div><textarea class="jsonfall" readonly>'+esc(json)+'</textarea>';
+  }
+}
+async function importJsonFile(file){
+  try{
+    const text = await file.text();
+    const parsed = JSON.parse(text);
+    const err = validateData(parsed);
+    if(err){ toast("⛔ Файл не подходит: "+err); return; }
+    D = normalizeData(parsed);
+    store.set("data", D);
+    buildIndex();
+    checks = {}; store.set("checks", checks);
+    toast("✅ Обновление установлено: версия "+D.version+" от "+D.date);
+    location.hash = "#/";
+    if(parseHash().page==="home") render(0);
+  }catch(e){
+    toast("⛔ Не удалось прочитать файл: "+(e.message||e));
+  }
+}
+async function importPdfFiles(files){
+  let ok = 0, fail = 0;
+  for(const f of files){
+    try{
+      await docPut({name:f.name, size:f.size, date:new Date().toISOString().slice(0,10), blob:f});
+      ok++;
+    }catch(e){ fail++; }
+  }
+  if(ok) toast("📄 Загружено PDF: "+ok+(fail?" · ошибок: "+fail:""));
+  else toast("⛔ Не удалось сохранить PDF (хранилище недоступно)");
+  refreshDocList();
+}
+
+/* ═══════════════ НАВИГАЦИЯ ═══════════════ */
+function render(scrollTo){
+  const rt = parseHash();
+  closePanels();
+  if(docUrl && rt.page!=="doc"){ try{URL.revokeObjectURL(docUrl);}catch(e){} docUrl=null; }
+  if(rt.page==="home") renderHome();
+  else if(rt.page==="cat") renderCat(rt.id, rt.tab);
+  else if(rt.page==="r") renderRecipe(rt.id);
+  else if(rt.page==="shelf") renderShelf(rt.q);
+  else if(rt.page==="defrost") renderDefrost();
+  else if(rt.page==="update") renderUpdate();
+  else if(rt.page==="doc") renderDoc(rt.id);
+  else if(rt.page==="base") rt.id ? renderBaseEntry(rt.id) : renderBaseList();
+  $("#backBtn").classList.toggle("off", rt.page==="home");
+  try{ window.scrollTo(0, scrollTo||0); }catch(e){}
+}
+function onHash(){
+  const h = location.hash || "#/";
+  let scroll = 0;
+  if(navStack.length>1 && navStack[navStack.length-2]===h){
+    navStack.pop();
+    scroll = scrollMem[h]||0;
+  } else {
+    if(prevHash!=null) scrollMem[prevHash] = window.scrollY||0;
+    if(navStack[navStack.length-1]!==h) navStack.push(h);
+  }
+  prevHash = h;
+  render(scroll);
+}
+window.addEventListener("hashchange", onHash);
+
+/* ═══════════════ ТАЙМЕРЫ ═══════════════ */
+const UA = navigator.userAgent || "";
+const IS_ANDROID = /Android/i.test(UA);
+const IS_IOS = /iPhone|iPad|iPod/i.test(UA) || (/Macintosh/.test(UA) && (navigator.maxTouchPoints||0) > 1);
+let nativeOn = store.get("native", true);
+let wakeLock = null;
+async function acquireWake(){
+  try{
+    if(navigator.wakeLock && !wakeLock && Object.keys(timers).length){
+      wakeLock = await navigator.wakeLock.request("screen");
+      wakeLock.addEventListener("release", ()=>{ wakeLock = null; });
+    }
+  }catch(e){ wakeLock = null; }
+}
+function releaseWakeIfIdle(){
+  try{ if(wakeLock && !Object.keys(timers).length){ wakeLock.release(); wakeLock = null; } }catch(e){ wakeLock = null; }
+}
+document.addEventListener("visibilitychange", ()=>{
+  if(document.visibilityState==="visible" && Object.keys(timers).length) acquireWake();
+});
+/* системный таймер Android: приложение «Часы», ACTION_SET_TIMER */
+function setNativeTimer(sec, label){
+  try{
+    const msg = encodeURIComponent(label).replace(/;/g,"%3B");
+    const fallback = encodeURIComponent(location.href);
+    const a = document.createElement("a");
+    a.href = "intent:#Intent;action=android.intent.action.SET_TIMER;i.android.intent.extra.alarm.LENGTH="+Math.round(sec)+";S.android.intent.extra.alarm.MESSAGE="+msg+";B.android.intent.extra.alarm.SKIP_UI=true;S.browser_fallback_url="+fallback+";end";
+    document.body.appendChild(a); a.click(); a.remove();
+  }catch(e){}
+}
+let audioCtx = null;
+function beep(){
+  try{
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC) return;
+    audioCtx = audioCtx || new AC();
+    if(audioCtx.state==="suspended") audioCtx.resume();
+    const t0 = audioCtx.currentTime;
+    for(let i=0;i<3;i++){
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = "square"; o.frequency.value = 880;
+      g.gain.setValueAtTime(0.0001, t0+i*0.28);
+      g.gain.exponentialRampToValueAtTime(0.25, t0+i*0.28+0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0+i*0.28+0.22);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(t0+i*0.28); o.stop(t0+i*0.28+0.24);
+    }
+  }catch(e){}
+}
+/* повторяющийся сигнал: звучит, пока не нажмут на сработавший таймер */
+let alarmInt = null;
+function updateAlarm(){
+  const ringing = Object.values(timers).some(t => t.done);
+  if(ringing && !alarmInt){
+    alarmInt = setInterval(()=>{
+      beep();
+      try{ if(navigator.vibrate) navigator.vibrate([300,120,300]); }catch(e){}
+    }, 1400);
+  }
+  if(!ringing && alarmInt){ clearInterval(alarmInt); alarmInt = null; }
+}
+let toastTimer = null;
+function toast(msg){
+  const el = $("#toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>el.classList.remove("show"), 4000);
+}
+function startTimer(key, sec, name, label){
+  try{ const AC = window.AudioContext || window.webkitAudioContext; if(AC && !audioCtx){ audioCtx = new AC(); } }catch(e){}
+  timers[key] = {end: Date.now()+sec*1000, sec, done:false, name, label};
+  let msg = "⏱ Таймер запущен: " + label + " — " + fmt(sec);
+  if(nativeOn && IS_ANDROID){
+    setNativeTimer(sec, name + " · " + label);
+    msg = "⏱ Таймер запущен здесь и отправлен в «Часы» телефона";
+  } else if(nativeOn && IS_IOS && !store.get("iosHint", false)){
+    store.set("iosHint", true);
+    msg = "📵 iPhone не разрешает ставить будильники из браузера — таймер звонит здесь, экран не гаснет";
+  }
+  acquireWake();
+  toast(msg);
+  tick();
+}
+function tick(){
+  const now = Date.now();
+  for(const k in timers){
+    const t = timers[k];
+    if(!t.done && now >= t.end){
+      t.done = true;
+      beep();
+      try{ if(navigator.vibrate) navigator.vibrate([300,120,300,120,300]); }catch(e){}
+      toast("🔔 Время вышло: " + t.name + " · " + t.label + " — нажми на таймер, чтобы выключить");
+    }
+  }
+  updateAlarm();
+  document.querySelectorAll("[data-tkey]").forEach(el => {
+    if(!el.classList.contains("tchip")) return;
+    const t = timers[el.dataset.tkey];
+    const sec = +el.dataset.sec;
+    if(!t){ el.className = "tchip"; el.textContent = "⏱ " + fmt(sec); return; }
+    if(t.done){ el.className = "tchip fin"; el.textContent = "🔔 Готово! Выключить ✕"; }
+    else { el.className = "tchip run"; el.textContent = "⏳ " + fmt(Math.max(0, Math.ceil((t.end-now)/1000))) + " · сброс"; }
+  });
+  const act = Object.values(timers).filter(t=>!t.done).length;
+  const fin = Object.values(timers).filter(t=>t.done).length;
+  const badge = $("#tBadge");
+  if(act+fin>0){ badge.style.display = "flex"; badge.textContent = act+fin; }
+  else badge.style.display = "none";
+  releaseWakeIfIdle();
+  if($("#timerPanel").classList.contains("open")) renderTimerList();
+}
+setInterval(tick, 300);
+function renderTimerList(){
+  const keys = Object.keys(timers);
+  const natHint = IS_ANDROID
+    ? "Таймер дублируется в системное приложение «Часы» — прозвонит, даже если свернуть браузер."
+    : IS_IOS
+      ? "iPhone не разрешает сайтам ставить будильники. Таймер звонит здесь; экран не гаснет, пока есть активные таймеры."
+      : "Дублирование в «Часы» работает на Android. Пока есть таймеры, экран не гаснет (если браузер поддерживает).";
+  let h = '<button class="bigbtn'+(nativeOn?" pri":"")+'" data-act="toggleNative" style="margin:.2rem 0 .4rem">'+(nativeOn?"📲 Будильник в телефоне: ВКЛ":"📵 Будильник в телефоне: ВЫКЛ")+'</button>' +
+    '<div class="hint" style="margin:0 0 .5rem">'+natHint+'</div>';
+  if(!keys.length){ $("#timerList").innerHTML = h + '<div class="empty">Нет активных таймеров.<br>Запускай их кнопками ⏱ в шагах приготовления.</div>'; return; }
+  const ringing = keys.filter(k => timers[k].done).length;
+  if(ringing) h += '<button class="bigbtn dgr" data-act="stopAllRinging" style="margin:.2rem 0 .5rem">🔕 Выключить сигнал ('+ringing+')</button>' +
+    '<div class="hint" style="margin:0 0 .4rem">Сигнал повторяется, пока не нажмёшь на сработавший таймер. Экран старается не гаснуть — но не блокируй его вручную.</div>';
+  h += keys.map(k => {
+    const t = timers[k];
+    const left = t.done ? "Готово!" : fmt(Math.max(0, Math.ceil((t.end-Date.now())/1000)));
+    return '<div class="trow"><span style="font-size:1.3rem">'+(t.done?"🔔":"⏳")+'</span><span class="tt"><b>'+esc(t.name)+'</b><br><small style="color:var(--mut)">'+esc(t.label)+'</small></span><span class="tleft'+(t.done?" done":"")+'">'+left+'</span><button class="tcancel" data-act="timerCancel" data-tkey="'+esc(k)+'">'+(t.done?"Выключить":"✕")+'</button></div>';
+  }).join("");
+  $("#timerList").innerHTML = h;
+}
+
+/* ═══════════════ ПАНЕЛИ ═══════════════ */
+function closePanels(){
+  $("#searchPanel").classList.remove("open");
+  $("#timerPanel").classList.remove("open");
+}
+function toggleSearch(){
+  const p = $("#searchPanel"), was = p.classList.contains("open");
+  closePanels();
+  if(!was){ p.classList.add("open"); $("#searchInput").value=""; $("#searchResults").innerHTML='<div class="empty">Введи название продукта или ингредиента</div>'; setTimeout(()=>{try{$("#searchInput").focus()}catch(e){}},50); }
+}
+function toggleTimers(){
+  const p = $("#timerPanel"), was = p.classList.contains("open");
+  closePanels();
+  if(!was){ p.classList.add("open"); renderTimerList(); }
+}
+function doSearch(q){
+  q = q.trim().toLowerCase();
+  const box = $("#searchResults");
+  if(q.length < 2){ box.innerHTML = '<div class="empty">Введи минимум 2 буквы</div>'; return; }
+  const res = INDEX.filter(x => x.txt.includes(q)).slice(0, 30);
+  if(!res.length){ box.innerHTML = '<div class="empty">Ничего не найдено 🤔</div>'; return; }
+  box.innerHTML = res.map(x => '<button class="sres" data-act="nav" data-href="'+esc(x.href)+'"><span class="em">'+x.em+'</span><span><b>'+esc(x.t)+'</b><small>'+esc(x.sub)+'</small></span></button>').join("");
+}
+
+/* ═══════════════ ОБРАБОТКА ДЕЙСТВИЙ ═══════════════ */
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-act]");
+  if(!el) return;
+  const act = el.dataset.act;
+  if(act==="nav"){
+    closePanels();
+    if(location.hash === el.dataset.href) render(0);
+    else location.hash = el.dataset.href;
+  }
+  else if(act==="back"){
+    if(navStack.length>1) history.back();
+    else location.hash = "#/";
+  }
+  else if(act==="font"){
+    fontIdx = (fontIdx+1) % FONTS.length;
+    store.set("font", fontIdx);
+    document.documentElement.style.fontSize = (16*FONTS[fontIdx]) + "px";
+    toast("Размер текста: " + Math.round(FONTS[fontIdx]*100) + " %");
+  }
+  else if(act==="searchPanel") toggleSearch();
+  else if(act==="timersPanel") toggleTimers();
+  else if(act==="step"){
+    if(e.target.closest("[data-act='timer']")) return;
+    const id = el.dataset.id, i = +el.dataset.i;
+    const r = byId(id);
+    checks[id] = checks[id] || [];
+    checks[id][i] = !checks[id][i];
+    store.set("checks", checks);
+    const done = checks[id].filter(Boolean).length, total = r.steps.length;
+    el.classList.toggle("done", checks[id][i]);
+    el.querySelector(".num").textContent = checks[id][i] ? "✓" : (i+1);
+    const pc = $("#pCount"), pb = $("#pBar"), pr = $("#pReset");
+    if(pc) pc.textContent = done+"/"+total;
+    if(pb) pb.style.width = Math.round(done/total*100)+"%";
+    if(pr) pr.style.display = done ? "" : "none";
+    if(done===total) toast("✅ Готово: " + r.name);
+  }
+  else if(act==="resetSteps"){
+    const id = el.dataset.id;
+    checks[id] = [];
+    store.set("checks", checks);
+    document.querySelectorAll(".step[data-id='"+id+"']").forEach(s => {
+      s.classList.remove("done");
+      s.querySelector(".num").textContent = (+s.dataset.i)+1;
+    });
+    const r = byId(id);
+    const pc = $("#pCount"), pb = $("#pBar");
+    if(pc) pc.textContent = "0/"+r.steps.length;
+    if(pb) pb.style.width = "0%";
+    el.style.display = "none";
+  }
+  else if(act==="timer"){
+    e.stopPropagation();
+    const key = el.dataset.tkey, sec = +el.dataset.sec;
+    const t = timers[key];
+    if(t){ const wasDone = t.done; delete timers[key]; tick(); if(wasDone) toast("🔕 Сигнал выключен"); }
+    else {
+      const rt = parseHash();
+      const r = rt.page==="r" ? byId(rt.id) : null;
+      startTimer(key, sec, r ? r.name : "Таймер", el.dataset.label);
+    }
+  }
+  else if(act==="timerCancel"){
+    const wasDone = timers[el.dataset.tkey] && timers[el.dataset.tkey].done;
+    delete timers[el.dataset.tkey];
+    tick(); renderTimerList();
+    if(wasDone) toast("🔕 Сигнал выключен");
+  }
+  else if(act==="copyLink"){
+    const url = location.href;
+    const done = ()=>toast("🔗 Ссылка скопирована — откроется на любом устройстве с памяткой");
+    const fall = ()=>{ try{ const t=document.createElement("textarea"); t.value=url; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); done(); }catch(e){ toast("Ссылка: "+url); } };
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done).catch(fall); else fall();
+  }
+  else if(act==="toggleNative"){
+    nativeOn = !nativeOn;
+    store.set("native", nativeOn);
+    renderTimerList();
+    toast(nativeOn ? "📲 Дублирование в «Часы» включено" : "📵 Дублирование в «Часы» выключено");
+  }
+  else if(act==="stopAllRinging"){
+    for(const k in timers){ if(timers[k].done) delete timers[k]; }
+    tick(); renderTimerList();
+    toast("🔕 Все сигналы выключены");
+  }
+  else if(act==="batch"){
+    const id = el.dataset.id, i = +el.dataset.i;
+    batchSel[id] = i;
+    const r = byId(id), b = r.batch;
+    el.parentElement.querySelectorAll("button").forEach(bt => bt.classList.toggle("on", +bt.dataset.i===i));
+    b.rows.forEach((row,ri) => {
+      const cell = document.querySelector("[data-qrow='"+ri+"']");
+      if(cell) cell.textContent = row[1][i] + " г";
+    });
+    const y = document.querySelector("[data-yield]");
+    if(y) y.innerHTML = yieldText(b,i);
+  }
+  else if(act==="pickJson"){ const f=$("#jsonFile"); f.value=""; f.click(); }
+  else if(act==="pickPdf"){ const f=$("#pdfFile"); f.value=""; f.click(); }
+  else if(act==="exportJson") exportJson();
+  else if(act==="resetData"){
+    if(el.dataset.armed){
+      delete el.dataset.armed;
+      el.classList.remove("armed");
+      el.textContent = "↩️ Сбросить к заводским данным";
+      store.del("data");
+      D = FACTORY;
+      buildIndex();
+      checks = {}; store.set("checks", checks);
+      toast("↩️ Возвращены заводские данные");
+      renderUpdate();
+    } else {
+      el.dataset.armed = "1";
+      el.classList.add("armed");
+      el.textContent = "⚠️ Точно сбросить? Нажми ещё раз";
+      setTimeout(()=>{ if(el.isConnected && el.dataset.armed){ delete el.dataset.armed; el.classList.remove("armed"); el.textContent="↩️ Сбросить к заводским данным"; } }, 3500);
+    }
+  }
+  else if(act==="docDel"){
+    const name = el.dataset.name;
+    if(el.dataset.armed){
+      docDel(name).then(()=>{ toast("Удалено: "+name); refreshDocList(); }).catch(()=>toast("⛔ Не удалось удалить"));
+    } else {
+      el.dataset.armed = "1";
+      el.textContent = "Точно?";
+      setTimeout(()=>{ if(el.isConnected && el.dataset.armed){ delete el.dataset.armed; el.textContent="✕"; } }, 3000);
+    }
+  }
+});
+document.addEventListener("input", e => {
+  if(e.target.id==="searchInput") doSearch(e.target.value);
+  if(e.target.id==="baseFilter"){
+    const box = $("#baseRows");
+    if(box) box.innerHTML = baseListHtml(e.target.value);
+  }
+  if(e.target.id==="shelfFilter"){
+    const box = $("#shelfRows");
+    if(box) box.innerHTML = shelfRowsHtml(e.target.value);
+  }
+  if(e.target.id==="riceCalc"){
+    const v = parseFloat(e.target.value);
+    const out = $("#riceCalcRes");
+    if(out) out.textContent = (v>0)
+      ? "Сушидза: " + Math.round(v*0.15) + " г · Масло: " + Math.round(v*0.009) + " г"
+      : "Сушидза: — г · Масло: — г";
+  }
+});
+document.addEventListener("change", e => {
+  if(e.target.id==="jsonFile" && e.target.files && e.target.files[0]) importJsonFile(e.target.files[0]);
+  if(e.target.id==="pdfFile" && e.target.files && e.target.files.length) importPdfFiles([...e.target.files]);
+});
+
+/* ═══════════════ СТАРТ ═══════════════ */
+document.documentElement.style.fontSize = (16*FONTS[fontIdx]) + "px";
+if(!location.hash) location.hash = "#/";
+navStack = [location.hash || "#/"];
+prevHash = location.hash || "#/";
+render(0);
+tick();
+</script>
+</body>
+</html>

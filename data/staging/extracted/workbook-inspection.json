@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "id": "src:be4ee2710821b2c7",
+    "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+    "path": "SELECT_missing_sources/sources/Кластеризация_итог_ С ассортиментом по УА.xlsx",
+    "sha256": "be4ee2710821b2c7e27abc0c032fd7239e38f7fffd6c6f0341ffff5468942712",
+    "sizeBytes": 26556
+  },
+  "worksheets": [
+    {
+      "name": "E кластеры Много лосося",
+      "sheetId": "11",
+      "visibility": "visible",
+      "ooxmlPart": "xl/worksheets/sheet1.xml",
+      "declaredRange": "A1:H71",
+      "actualPopulatedRange": "A1:H71",
+      "populatedRowCount": 69,
+      "populatedCellCount": 552,
+      "styleOnlyRows": [
+        43,
+        44
+      ],
+      "hiddenRows": [],
+      "hiddenColumns": [],
+      "mergedRanges": [],
+      "formulaCells": [],
+      "uncachedFormulaCells": [],
+      "headerRow": 1,
+      "headers": [
+        {
+          "cell": "A1",
+          "valueRaw": "PLU",
+          "xmlValue": "481",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "B1",
+          "valueRaw": "Наименование",
+          "xmlValue": "490",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "C1",
+          "valueRaw": "Ассортиментный кластер",
+          "xmlValue": "491",
+          "storageType": "s",
+          "styleIndex": 4,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "D1",
+          "valueRaw": "Низкий",
+          "xmlValue": "2",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "E1",
+          "valueRaw": "Базовый",
+          "xmlValue": "0",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "F1",
+          "valueRaw": "Высокий",
+          "xmlValue": "14",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "G1",
+          "valueRaw": "Тип",
+          "xmlValue": "492",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "H1",
+          "valueRaw": "УИ4",
+          "xmlValue": "493",
+          "storageType": "s",
+          "styleIndex": 2,
+          "numberFormatId": 0
+        }
+      ],
+      "dataRowCount": 68,
+      "missingDataCells": [],
+      "cellStorageCountsByColumn": {
+        "A:n": 68,
+        "B:s": 68,
+        "C:s": 68,
+        "D:n": 68,
+        "E:n": 68,
+        "F:n": 68,
+        "G:s": 68,
+        "H:s": 68
+      }
+    },
+    {
+      "name": "Лист3",
+      "sheetId": "3",
+      "visibility": "hidden",
+      "ooxmlPart": "xl/worksheets/sheet2.xml",
+      "declaredRange": "A1:C399",
+      "actualPopulatedRange": "A1:C399",
+      "populatedRowCount": 399,
+      "populatedCellCount": 1197,
+      "styleOnlyRows": [],
+      "hiddenRows": [],
+      "hiddenColumns": [],
+      "mergedRanges": [],
+      "formulaCells": [],
+      "uncachedFormulaCells": [],
+      "headerRow": 1,
+      "headers": [
+        {
+          "cell": "A1",
+          "valueRaw": "Код СМ",
+          "xmlValue": "352",
+          "storageType": "s",
+          "styleIndex": 0,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "B1",
+          "valueRaw": "СМ название",
+          "xmlValue": "353",
+          "storageType": "s",
+          "styleIndex": 0,
+          "numberFormatId": 0
+        },
+        {
+          "cell": "C1",
+          "valueRaw": "Кол-во витрин",
+          "xmlValue": "354",
+          "storageType": "s",
+          "styleIndex": 0,
+          "numberFormatId": 0
+        }
+      ],
+      "dataRowCount": 398,
+      "missingDataCells": [],
+      "cellStorageCountsByColumn": {
+        "A:n": 200,
+        "A:s": 198,
+        "B:s": 398,
+        "C:n": 398
+      }
+    }
+  ],
+  "products": {
+    "rows": 68,
+    "uniquePlu": 68,
+    "repeatedPlu": {},
+    "classifications": {
+      "базовый": 17,
+      "высокий": 8,
+      "низкий": 40,
+      "по АП": 3
+    },
+    "categories": {
+      "Онигири": 2,
+      "Пицца": 21,
+      "Прочее": 4,
+      "Роллы": 18,
+      "Сеты": 10,
+      "Соусы": 2,
+      "Фритюр": 3,
+      "Шаурма": 8
+    },
+    "rowsWithoutGramSuffix": [
+      {
+        "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+        "sheet": "E кластеры Много лосося",
+        "row": 54,
+        "range": "A54:H54"
+      },
+      {
+        "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+        "sheet": "E кластеры Много лосося",
+        "row": 55,
+        "range": "A55:H55"
+      },
+      {
+        "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+        "sheet": "E кластеры Много лосося",
+        "row": 56,
+        "range": "A56:H56"
+      },
+      {
+        "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+        "sheet": "E кластеры Много лосося",
+        "row": 57,
+        "range": "A57:H57"
+      },
+      {
+        "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+        "sheet": "E кластеры Много лосося",
+        "row": 60,
+        "range": "A60:H60"
+      }
+    ]
+  },
+  "stores": {
+    "rows": 398,
+    "uniqueStoreCodes": 316,
+    "repeatedStoreCodes": {
+      "2002": 2,
+      "2071": 2,
+      "2132": 2,
+      "2138": 2,
+      "2141": 2,
+      "2142": 2,
+      "2144": 2,
+      "2148": 2,
+      "2154": 2,
+      "2165": 2,
+      "2189": 2,
+      "2190": 2,
+      "2198": 2,
+      "2234": 2,
+      "2255": 2,
+      "2265": 2,
+      "2269": 2,
+      "2276": 2,
+      "2281": 2,
+      "2284": 2,
+      "2336": 2,
+      "2390": 2,
+      "2395": 2,
+      "2415": 2,
+      "2421": 2,
+      "2425": 2,
+      "2443": 2,
+      "2450": 2,
+      "2473": 2,
+      "2664": 2,
+      "2683": 2,
+      "2728": 2,
+      "2787": 2,
+      "2810": 2,
+      "2831": 2,
+      "2870": 2,
+      "2988": 2,
+      "2995": 2,
+      "B092": 2,
+      "B117": 2,
+      "B121": 2,
+      "B132": 2,
+      "B142": 2,
+      "B147": 2,
+      "B153": 2,
+      "B171": 2,
+      "B182": 2,
+      "B198": 2,
+      "B201": 2,
+      "B221": 2,
+      "B222": 2,
+      "B224": 2,
+      "B233": 2,
+      "B235": 2,
+      "B238": 2,
+      "B263": 2,
+      "B264": 2,
+      "B266": 2,
+      "B272": 2,
+      "B294": 2,
+      "B320": 2,
+      "B324": 2,
+      "B327": 2,
+      "B329": 2,
+      "B330": 2,
+      "B336": 2,
+      "B337": 2,
+      "B343": 2,
+      "B345": 2,
+      "B346": 2,
+      "B351": 2,
+      "B368": 2,
+      "B370": 2,
+      "B378": 2,
+      "B392": 2,
+      "B412": 2,
+      "B41G": 2,
+      "B451": 2,
+      "B484": 2,
+      "B485": 2,
+      "B500": 2,
+      "B506": 2
+    },
+    "repeatedRowGroups": 51,
+    "repeatRowsAfterFirst": 51,
+    "sameCodeDifferentName": [],
+    "sameCodeDifferentCabinetCount": [
+      {
+        "storeCode": "2071",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 255,
+              "range": "A255:C255"
+            },
+            "cell": "C255"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 301,
+              "range": "A301:C301"
+            },
+            "cell": "C301"
+          }
+        ]
+      },
+      {
+        "storeCode": "2142",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 227,
+              "range": "A227:C227"
+            },
+            "cell": "C227"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 372,
+              "range": "A372:C372"
+            },
+            "cell": "C372"
+          }
+        ]
+      },
+      {
+        "storeCode": "2148",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 90,
+              "range": "A90:C90"
+            },
+            "cell": "C90"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 330,
+              "range": "A330:C330"
+            },
+            "cell": "C330"
+          }
+        ]
+      },
+      {
+        "storeCode": "2265",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 260,
+              "range": "A260:C260"
+            },
+            "cell": "C260"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 331,
+              "range": "A331:C331"
+            },
+            "cell": "C331"
+          }
+        ]
+      },
+      {
+        "storeCode": "2276",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 273,
+              "range": "A273:C273"
+            },
+            "cell": "C273"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 367,
+              "range": "A367:C367"
+            },
+            "cell": "C367"
+          }
+        ]
+      },
+      {
+        "storeCode": "2336",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 256,
+              "range": "A256:C256"
+            },
+            "cell": "C256"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 303,
+              "range": "A303:C303"
+            },
+            "cell": "C303"
+          }
+        ]
+      },
+      {
+        "storeCode": "2421",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 294,
+              "range": "A294:C294"
+            },
+            "cell": "C294"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 395,
+              "range": "A395:C395"
+            },
+            "cell": "C395"
+          }
+        ]
+      },
+      {
+        "storeCode": "2425",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 228,
+              "range": "A228:C228"
+            },
+            "cell": "C228"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 373,
+              "range": "A373:C373"
+            },
+            "cell": "C373"
+          }
+        ]
+      },
+      {
+        "storeCode": "2787",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 156,
+              "range": "A156:C156"
+            },
+            "cell": "C156"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 390,
+              "range": "A390:C390"
+            },
+            "cell": "C390"
+          }
+        ]
+      },
+      {
+        "storeCode": "B142",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 191,
+              "range": "A191:C191"
+            },
+            "cell": "C191"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 398,
+              "range": "A398:C398"
+            },
+            "cell": "C398"
+          }
+        ]
+      },
+      {
+        "storeCode": "B171",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 92,
+              "range": "A92:C92"
+            },
+            "cell": "C92"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 335,
+              "range": "A335:C335"
+            },
+            "cell": "C335"
+          }
+        ]
+      },
+      {
+        "storeCode": "B182",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 152,
+              "range": "A152:C152"
+            },
+            "cell": "C152"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 388,
+              "range": "A388:C388"
+            },
+            "cell": "C388"
+          }
+        ]
+      },
+      {
+        "storeCode": "B233",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 141,
+              "range": "A141:C141"
+            },
+            "cell": "C141"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 375,
+              "range": "A375:C375"
+            },
+            "cell": "C375"
+          }
+        ]
+      },
+      {
+        "storeCode": "B235",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 23,
+              "range": "A23:C23"
+            },
+            "cell": "C23"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 383,
+              "range": "A383:C383"
+            },
+            "cell": "C383"
+          }
+        ]
+      },
+      {
+        "storeCode": "B238",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 150,
+              "range": "A150:C150"
+            },
+            "cell": "C150"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 384,
+              "range": "A384:C384"
+            },
+            "cell": "C384"
+          }
+        ]
+      },
+      {
+        "storeCode": "B263",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 93,
+              "range": "A93:C93"
+            },
+            "cell": "C93"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 338,
+              "range": "A338:C338"
+            },
+            "cell": "C338"
+          }
+        ]
+      },
+      {
+        "storeCode": "B264",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 24,
+              "range": "A24:C24"
+            },
+            "cell": "C24"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 386,
+              "range": "A386:C386"
+            },
+            "cell": "C386"
+          }
+        ]
+      },
+      {
+        "storeCode": "B266",
+        "observations": [
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 241,
+              "range": "A241:C241"
+            },
+            "cell": "C241"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 392,
+              "range": "A392:C392"
+            },
+            "cell": "C392"
+          }
+        ]
+      },
+      {
+        "storeCode": "B320",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 175,
+              "range": "A175:C175"
+            },
+            "cell": "C175"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 340,
+              "range": "A340:C340"
+            },
+            "cell": "C340"
+          }
+        ]
+      },
+      {
+        "storeCode": "B324",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 67,
+              "range": "A67:C67"
+            },
+            "cell": "C67"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 304,
+              "range": "A304:C304"
+            },
+            "cell": "C304"
+          }
+        ]
+      },
+      {
+        "storeCode": "B327",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 170,
+              "range": "A170:C170"
+            },
+            "cell": "C170"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 298,
+              "range": "A298:C298"
+            },
+            "cell": "C298"
+          }
+        ]
+      },
+      {
+        "storeCode": "B329",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 142,
+              "range": "A142:C142"
+            },
+            "cell": "C142"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 376,
+              "range": "A376:C376"
+            },
+            "cell": "C376"
+          }
+        ]
+      },
+      {
+        "storeCode": "B336",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 213,
+              "range": "A213:C213"
+            },
+            "cell": "C213"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 341,
+              "range": "A341:C341"
+            },
+            "cell": "C341"
+          }
+        ]
+      },
+      {
+        "storeCode": "B337",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 214,
+              "range": "A214:C214"
+            },
+            "cell": "C214"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 342,
+              "range": "A342:C342"
+            },
+            "cell": "C342"
+          }
+        ]
+      },
+      {
+        "storeCode": "B343",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 265,
+              "range": "A265:C265"
+            },
+            "cell": "C265"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 343,
+              "range": "A343:C343"
+            },
+            "cell": "C343"
+          }
+        ]
+      },
+      {
+        "storeCode": "B346",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 215,
+              "range": "A215:C215"
+            },
+            "cell": "C215"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 345,
+              "range": "A345:C345"
+            },
+            "cell": "C345"
+          }
+        ]
+      },
+      {
+        "storeCode": "B351",
+        "observations": [
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 221,
+              "range": "A221:C221"
+            },
+            "cell": "C221"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 354,
+              "range": "A354:C354"
+            },
+            "cell": "C354"
+          }
+        ]
+      },
+      {
+        "storeCode": "B370",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 86,
+              "range": "A86:C86"
+            },
+            "cell": "C86"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 327,
+              "range": "A327:C327"
+            },
+            "cell": "C327"
+          }
+        ]
+      },
+      {
+        "storeCode": "B41G",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 283,
+              "range": "A283:C283"
+            },
+            "cell": "C283"
+          },
+          {
+            "value": 3,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 377,
+              "range": "A377:C377"
+            },
+            "cell": "C377"
+          }
+        ]
+      },
+      {
+        "storeCode": "B500",
+        "observations": [
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 106,
+              "range": "A106:C106"
+            },
+            "cell": "C106"
+          },
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 349,
+              "range": "A349:C349"
+            },
+            "cell": "C349"
+          }
+        ]
+      },
+      {
+        "storeCode": "B506",
+        "observations": [
+          {
+            "value": 2,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 243,
+              "range": "A243:C243"
+            },
+            "cell": "C243"
+          },
+          {
+            "value": 1,
+            "locator": {
+              "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+              "sheet": "Лист3",
+              "row": 393,
+              "range": "A393:C393"
+            },
+            "cell": "C393"
+          }
+        ]
+      }
+    ],
+    "cabinetCountFrequencyByRow": {
+      "1": 248,
+      "2": 126,
+      "3": 21,
+      "4": 2,
+      "5": 1
+    }
+  }
+}

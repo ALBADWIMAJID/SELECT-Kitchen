@@ -1,7 +1,7 @@
 import type { Evidence } from '../../domain/schemas/dataset.ts'
 
 export interface SearchMetadata {
-  kind: 'product' | 'recipe' | 'ingredient'
+  kind: 'product' | 'recipe' | 'ingredient' | 'document'
   id: string
   title: string
   plu?: string

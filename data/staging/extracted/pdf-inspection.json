@@ -1,0 +1,642 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "documents": [
+    {
+      "sourceId": "src:8553b36d8fc5f349",
+      "filename": "78039348 Пицца Мексиканская 998г.pdf",
+      "path": "SELECT_missing_sources/sources/78039348 Пицца Мексиканская 998г.pdf",
+      "sha256": "8553b36d8fc5f349faee0adf32e33f580044a0d4e554e3a4cfc39ceb2d283998",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Состав, выход, технология, температура, срок и подпись",
+          "pageRotationMetadataDegrees": 270,
+          "reviewExtraCounterclockwiseDegrees": 90,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:bf2a7db7f15131a9",
+      "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+      "path": "SELECT_missing_sources/sources/78039349 Пицца Мексиканская кусок 123г.pdf",
+      "sha256": "bf2a7db7f15131a9a13e2d8a59378e8721d315caa890fb4f1a549c83cab943dc",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Состав, выход, технология, температура, срок и подпись",
+          "pageRotationMetadataDegrees": 270,
+          "reviewExtraCounterclockwiseDegrees": 90,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:be75958d5a3038b0",
+      "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+      "path": "SELECT_missing_sources/sources/78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+      "sha256": "be75958d5a3038b00534d891171e4049131fb62e40f5e59fe9c5aecb30644f2d",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Состав, выход, технология, температура, срок и подпись",
+          "pageRotationMetadataDegrees": 270,
+          "reviewExtraCounterclockwiseDegrees": 90,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:45fe5bc018888442",
+      "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+      "path": "SELECT_missing_sources/sources/78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+      "sha256": "45fe5bc018888442c19da74c2e4910338dabf2c48b3494f1e519bb309acc8d67",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Состав, выход, технология, температура, срок и подпись",
+          "pageRotationMetadataDegrees": 270,
+          "reviewExtraCounterclockwiseDegrees": 90,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:f8717bcc8aaea42f",
+      "filename": "Инструкция создание заявок на принтер.pdf",
+      "path": "SELECT_missing_sources/sources/Инструкция создание заявок на принтер.pdf",
+      "sha256": "f8717bcc8aaea42f912099123ab69a728ad168855298597a800f7c87a05f382b",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Термопринтер — выбор темы заявки, вида и типа оборудования, ссылка поддержки",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 45,
+          "imageObjectCount": 13,
+          "locator": {
+            "sourceId": "src:f8717bcc8aaea42f",
+            "filename": "Инструкция создание заявок на принтер.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:b4fabde04f8249c0",
+      "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+      "path": "SELECT_missing_sources/sources/Как_создать_чек_по_заказу_инструкция_.pdf",
+      "sha256": "b4fabde04f8249c0b8921bf457a72b49d82f17dd2d7069e375f134395d84c4d0",
+      "pageCount": 7,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Назначение инструкции и предварительные условия",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 643,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 2,
+          "titleOrTopic": "Приёмка заказа и момент создания чека",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 923,
+          "imageObjectCount": 7,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 2,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 3,
+          "titleOrTopic": "Выбор автоматического или ручного способа",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 669,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 3,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 4,
+          "titleOrTopic": "Автоматический способ в официальном интерфейсе",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 769,
+          "imageObjectCount": 4,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 4,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 5,
+          "titleOrTopic": "Ручной способ — создание чека в официальном интерфейсе",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 984,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 5,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 6,
+          "titleOrTopic": "Ручной способ — отправка ссылки на проверку",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 587,
+          "imageObjectCount": 4,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 6,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 7,
+          "titleOrTopic": "Статусы, проблемы и предупреждение о дублировании чека",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_REDACTED_EXAMPLE_VALUES",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 957,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 7,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:0c7837313f937286",
+      "filename": "Мануал сэндвичи в КОК.pdf",
+      "path": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+      "sha256": "0c7837313f937286029903c960e2e7da62e970ec20062004cbcf62559fa17627",
+      "pageCount": 5,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Четыре продажных PLU, цены, заменяемые позиции, выкладка и примерная дата ввода",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 1386,
+          "imageObjectCount": 5,
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 2,
+          "titleOrTopic": "Адресная программа из 21 магазина и очередность работы",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 1788,
+          "imageObjectCount": 0,
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 3,
+          "titleOrTopic": "Полочные ингредиенты, их SAP и правила после вскрытия",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 473,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 4,
+          "titleOrTopic": "Памятки с рецептурными выходами и сборкой — тунец и индейка",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 180,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 4,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 5,
+          "titleOrTopic": "Памятки с рецептурными выходами и сборкой — курица с пепперони и курица с моцареллой",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 180,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 5,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:160f923674dc2629",
+      "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+      "path": "SELECT_missing_sources/sources/Памятка по приготовлению шаурмы-шавермы.pdf",
+      "sha256": "160f923674dc2629fbd4feecfd9e3d34f78b55851aae832d3d95f3061663e2d5",
+      "pageCount": 2,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Шаурма/шаверма с курицей 220 г и мини 170 г. Состав и сборка",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 1810,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:160f923674dc2629",
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 2,
+          "titleOrTopic": "Шаурма/шаверма острая 216 г и сырная 216 г. Состав, сборка и 15 секунд с каждой стороны",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 1928,
+          "imageObjectCount": 2,
+          "locator": {
+            "sourceId": "src:160f923674dc2629",
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 2,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:5a2d1bd837f552d7",
+      "filename": "Памятка_ассортимент_с_фото (1).pdf",
+      "path": "SELECT_missing_sources/sources/Памятка_ассортимент_с_фото (1).pdf",
+      "sha256": "5a2d1bd837f552d7c8f120eff664ff1ad2ebc66d7c27e272a13d93f18f2a5df2",
+      "pageCount": 3,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Низкий кластер",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 1400,
+          "imageObjectCount": 0,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 2,
+          "titleOrTopic": "Базовый кластер",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 1807,
+          "imageObjectCount": 0,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 3,
+          "titleOrTopic": "Высокий кластер",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 2048,
+          "imageObjectCount": 0,
+          "locator": {
+            "sourceId": "src:5a2d1bd837f552d7",
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:4531ed8eeaef8669",
+      "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+      "path": "SELECT_missing_sources/sources/Перец зеленый сладкий зачищенный пф.pdf",
+      "sha256": "4531ed8eeaef86697059af22408fc9106acda1c0b37e3bcb065208f8e018c33f",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Состав, выход, технология, температура, срок и подпись",
+          "pageRotationMetadataDegrees": 270,
+          "reviewExtraCounterclockwiseDegrees": 90,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:a709c4b32e1d50e0",
+      "filename": "Перец халапеньо резаный пф.pdf",
+      "path": "SELECT_missing_sources/sources/Перец халапеньо резаный пф.pdf",
+      "sha256": "a709c4b32e1d50e000d74a7ac35b3c3c6a955828ce5a13343e9cf3988772d650",
+      "pageCount": 1,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Состав, выход, технология, температура, срок и подпись",
+          "pageRotationMetadataDegrees": 270,
+          "reviewExtraCounterclockwiseDegrees": 90,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:a709c4b32e1d50e0",
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "src:f02b54256de552d6",
+      "filename": "Пик лист КОК.pdf",
+      "path": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+      "sha256": "f02b54256de552d66dc1d18ab54103c83824bd7af8bed7cf02213514e4af33e2",
+      "pageCount": 7,
+      "pages": [
+        {
+          "page": 1,
+          "titleOrTopic": "Пицца 40 см и первые позиции по кускам",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_ASSET_LAYOUT_REVIEW",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 510,
+          "imageObjectCount": 26,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 1,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 2,
+          "titleOrTopic": "Остальные куски пиццы и К-пицца",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_ASSET_LAYOUT_REVIEW",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 353,
+          "imageObjectCount": 16,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 2,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 3,
+          "titleOrTopic": "Бургеры, шаурма и шаверма",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_ASSET_LAYOUT_REVIEW",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 431,
+          "imageObjectCount": 18,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 3,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 4,
+          "titleOrTopic": "Роллы",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_ASSET_LAYOUT_REVIEW",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 797,
+          "imageObjectCount": 40,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 4,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 5,
+          "titleOrTopic": "Сеты и прочая продукция",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_ASSET_LAYOUT_REVIEW",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 669,
+          "imageObjectCount": 30,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 5,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 6,
+          "titleOrTopic": "Печать этикеток для продукции",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "VISUAL_TRANSCRIPTION",
+          "nativeTextPresent": false,
+          "nativeNonemptyCharacters": 0,
+          "imageObjectCount": 1,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "Physical page"
+          }
+        },
+        {
+          "page": 7,
+          "titleOrTopic": "Создание заявок на термопринтер",
+          "pageRotationMetadataDegrees": 0,
+          "reviewExtraCounterclockwiseDegrees": 0,
+          "inspectionStatus": "INSPECTED",
+          "extractionMode": "NATIVE_TEXT_AND_VISUAL",
+          "nativeTextPresent": true,
+          "nativeNonemptyCharacters": 45,
+          "imageObjectCount": 13,
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 7,
+            "section": "Physical page"
+          }
+        }
+      ]
+    }
+  ],
+  "pageCount": 31
+}

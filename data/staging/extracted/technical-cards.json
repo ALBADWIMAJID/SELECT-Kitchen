@@ -1,0 +1,5378 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "records": [
+    {
+      "id": "technical-card:mexican-whole",
+      "nameRaw": "Пицца Мексиканская 998г",
+      "identityType": "WHOLE_PRODUCT",
+      "plu": null,
+      "filenamePluCandidate": "78039348",
+      "source": {
+        "sourceId": "src:8553b36d8fc5f349",
+        "filename": "78039348 Пицца Мексиканская 998г.pdf",
+        "path": "SELECT_missing_sources/sources/78039348 Пицца Мексиканская 998г.pdf",
+        "sha256": "8553b36d8fc5f349faee0adf32e33f580044a0d4e554e3a4cfc39ceb2d283998"
+      },
+      "locator": {
+        "sourceId": "src:8553b36d8fc5f349",
+        "filename": "78039348 Пицца Мексиканская 998г.pdf",
+        "page": 1,
+        "section": "Технологическая карта"
+      },
+      "evidenceStatus": "VISUALLY_TRANSCRIBED",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "issuer": {
+        "raw": "АО \"ТД \"Перекресток\"",
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Область применения"
+        }
+      },
+      "scope": {
+        "company": "АО «ТД Перекресток»",
+        "storeList": null,
+        "effectivePeriod": null
+      },
+      "sourceSigning": {
+        "rawDate": "28 ноября 2025г",
+        "date": "2025-11-28",
+        "signatureAndStampVisible": true,
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Утверждаю"
+        }
+      },
+      "normativeDocument": {
+        "raw": "ТУ 9119-032-34589240-09 изм 13",
+        "citedTuRevision": "13",
+        "cardRevision": null,
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Нормативный документ"
+        }
+      },
+      "storage": {
+        "rawValue": "+15° +25°C",
+        "temperatureMinC": 15,
+        "temperatureMaxC": 25,
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Условия хранения"
+        }
+      },
+      "shelfLife": {
+        "rawValue": "не более 12 часов",
+        "maximumHours": 12,
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Срок годности"
+        }
+      },
+      "manufacturingYield": {
+        "kind": "FINISHED_MASS_TOTAL",
+        "rawValue": "0,998",
+        "rawUnit": "кг",
+        "unitLabel": "kg",
+        "normalizedGrams": 998,
+        "status": "OBSERVED",
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Состав — итог в колонке массы готового изделия"
+        }
+      },
+      "perPortionYield": null,
+      "salesWeight": null,
+      "cooking": {
+        "temperatureRaw": "300 °C - 350 °C",
+        "temperatureMinC": 300,
+        "temperatureMaxC": 350,
+        "durationRaw": "4,5-5 минут",
+        "durationRangeSeconds": [
+          270,
+          300
+        ],
+        "durationBasis": "OVEN_PROCESS_RANGE",
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Технология приготовления",
+          "step": "13–14"
+        }
+      },
+      "cutting": [
+        {
+          "nameRaw": "Лук красный",
+          "rawValue": "перья 0,3-0,5 см",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 9
+          }
+        },
+        {
+          "nameRaw": "Томаты",
+          "rawValue": "кубиком 1*1 см",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 10
+          }
+        },
+        {
+          "nameRaw": "Перец зеленый",
+          "rawValue": "соломкой длиной 3 см и толщиной 0,3-0,4 см",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 11
+          }
+        },
+        {
+          "nameRaw": "Перец халапеньо",
+          "rawValue": "кубиком 0,5*0,5 см",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 12
+          }
+        }
+      ],
+      "ingredients": [
+        {
+          "row": 1,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Тесто для пиццы п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 1,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,600",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 600,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,600",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 600,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "6,66%",
+            "unit": "%",
+            "normalizedValue": 6.66,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,560",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 560,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 2,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Мука пшеничн. в/с для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 2,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,015",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 15,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,015",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 15,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 3,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Масло подсолнечное раф. для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 3,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 4,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Соус томатный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 4,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,160",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 160,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,160",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 160,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "11,25%",
+            "unit": "%",
+            "normalizedValue": 11.25,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,142",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 142,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 5,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Сыр моцарелла тертый п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 5,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,140",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 140,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,140",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 140,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "14,28%",
+            "unit": "%",
+            "normalizedValue": 14.28,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,120",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 120,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 6,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Ветчина п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 6,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,070",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 70,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,070",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 70,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "14,28%",
+            "unit": "%",
+            "normalizedValue": 14.28,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,060",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 60,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 7,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Лук красный зачищенный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 7,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "33,33%",
+            "unit": "%",
+            "normalizedValue": 33.33,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 8,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Помидоры зачищенные п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 8,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "40,00%",
+            "unit": "%",
+            "normalizedValue": 40.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,018",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 18,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 9,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Перец зеленый сладкий зачищенный п/ф 1 кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 9,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "40,00%",
+            "unit": "%",
+            "normalizedValue": 40.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,018",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 18,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 10,
+          "kind": "INGREDIENT",
+          "nameRaw": "Перец халапеньо нарезанный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 10,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 11,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Соус барбекю п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 11,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "33,33%",
+            "unit": "%",
+            "normalizedValue": 33.33,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 12,
+          "kind": "PACKAGING",
+          "nameRaw": "МЛ РМ Короб. д/пиццы 40см. для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 12,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,200",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 200,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,200",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 200,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:8553b36d8fc5f349",
+              "filename": "78039348 Пицца Мексиканская 998г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Масса готового изделия"
+            }
+          }
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "textRaw": "Положить шарик теста на стол и придать ему форму плоского круга",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "order": 2,
+          "textRaw": "Ладонями растянуть тесто от центра к краям до размеров скрина",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 2
+          }
+        },
+        {
+          "order": 3,
+          "textRaw": "Толщина теста должна быть равномерной по всей окружности, БЕЗ БОРТОВ",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "order": 4,
+          "textRaw": "Переложить тесто на скрин",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 4
+          }
+        },
+        {
+          "order": 5,
+          "textRaw": "Смазать по кругу края теста (1,5 см) подсолнечным маслом с помощью силиконовой кисточки",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 5
+          }
+        },
+        {
+          "order": 6,
+          "textRaw": "Равномерно распределить томатный соус по пицце специальным половником, отступая 1,5 см от края",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 6
+          }
+        },
+        {
+          "order": 7,
+          "textRaw": "Тертый сыр «Моцарелла» равномерно посыпать на томатный соус по кругу от края к центру",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 7
+          }
+        },
+        {
+          "order": 8,
+          "textRaw": "Слайсы ветчины равномерно распределить по поверхности тертого сыра",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 8
+          }
+        },
+        {
+          "order": 9,
+          "textRaw": "Красный лук, нарезанный перьями толщиной 0,3-0,5 см, разложить равномерно по поверхности сыра и ветчины",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 9
+          }
+        },
+        {
+          "order": 10,
+          "textRaw": "Томаты, нарезанные кубиком 1*1 см равномерно разложить по поверхности",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 10
+          }
+        },
+        {
+          "order": 11,
+          "textRaw": "Перец зеленый, нарезанный соломкой длиной 3 см и толщиной 0,3-0,4 см, равномерно распределяя по кругу от края к центру",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 11
+          }
+        },
+        {
+          "order": 12,
+          "textRaw": "Перец Халапень, нарезанный кубиком 0,5*0,5 см, равномерно разложить на пиццу по кругу от края к центру",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 12
+          }
+        },
+        {
+          "order": 13,
+          "textRaw": "Разогреть печь до температуры 300 °C - 350 °C и с помощью лопаты поместить пиццу в печь",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 13
+          }
+        },
+        {
+          "order": 14,
+          "textRaw": "Выпекать 4,5-5 минут, контролируя процесс приготовления (поворачивайте пиццу в печи для равномерного выпекания)",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 14
+          }
+        },
+        {
+          "order": 15,
+          "textRaw": "После выпекания, при помощи ножа для пиццы, нарезать на 8 одинаковых кусков",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 15
+          }
+        },
+        {
+          "order": 16,
+          "textRaw": "Соус барбекю нанести зигзагообразными движениями по всей поверхности пиццы",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 16
+          }
+        }
+      ],
+      "packaging": {
+        "compositionRows": [
+          12
+        ],
+        "instructionStep": null
+      },
+      "photograph": {
+        "observedSubject": "WHOLE_PRODUCT",
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "ФОТО"
+        }
+      },
+      "nutritionPer100g": {
+        "rawValues": {
+          "carbohydrateG": "32,6",
+          "fatG": "4,6",
+          "proteinG": "8,5",
+          "kcal": "206,0",
+          "kJ": "862,0"
+        },
+        "locator": {
+          "sourceId": "src:8553b36d8fc5f349",
+          "filename": "78039348 Пицца Мексиканская 998г.pdf",
+          "page": 1,
+          "section": "Пищевая и энергетическая ценность"
+        }
+      },
+      "notes": [
+        "The title and finished-mass total identify the whole variant. The PLU and two per-portion yield cells are blank."
+      ]
+    },
+    {
+      "id": "technical-card:mexican-slice",
+      "nameRaw": "МЛ Пицца Мексиканская кусок 123г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "plu": null,
+      "filenamePluCandidate": "78039349",
+      "source": {
+        "sourceId": "src:bf2a7db7f15131a9",
+        "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+        "path": "SELECT_missing_sources/sources/78039349 Пицца Мексиканская кусок 123г.pdf",
+        "sha256": "bf2a7db7f15131a9a13e2d8a59378e8721d315caa890fb4f1a549c83cab943dc"
+      },
+      "locator": {
+        "sourceId": "src:bf2a7db7f15131a9",
+        "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+        "page": 1,
+        "section": "Технологическая карта"
+      },
+      "evidenceStatus": "VISUALLY_TRANSCRIBED",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "issuer": {
+        "raw": "АО \"ТД \"Перекресток\"",
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Область применения"
+        }
+      },
+      "scope": {
+        "company": "АО «ТД Перекресток»",
+        "storeList": null,
+        "effectivePeriod": null
+      },
+      "sourceSigning": {
+        "rawDate": "28 ноября 2025г",
+        "date": "2025-11-28",
+        "signatureAndStampVisible": true,
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Утверждаю"
+        }
+      },
+      "normativeDocument": {
+        "raw": "ТУ 9119-032-34589240-09 изм 13",
+        "citedTuRevision": "13",
+        "cardRevision": null,
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Нормативный документ"
+        }
+      },
+      "storage": {
+        "rawValue": "+15° +25°C",
+        "temperatureMinC": 15,
+        "temperatureMaxC": 25,
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Условия хранения"
+        }
+      },
+      "shelfLife": {
+        "rawValue": "не более 12 часов",
+        "maximumHours": 12,
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Срок годности"
+        }
+      },
+      "manufacturingYield": {
+        "kind": "FINISHED_MASS_TOTAL",
+        "rawValue": "0,123",
+        "rawUnit": "кг",
+        "unitLabel": "kg",
+        "normalizedGrams": 123,
+        "status": "OBSERVED",
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Состав — итог в колонке массы готового изделия"
+        }
+      },
+      "perPortionYield": null,
+      "salesWeight": null,
+      "cooking": {
+        "temperatureRaw": "300 °C - 350 °C",
+        "temperatureMinC": 300,
+        "temperatureMaxC": 350,
+        "durationRaw": "4,5-5 минут",
+        "durationRangeSeconds": [
+          270,
+          300
+        ],
+        "durationBasis": "OVEN_PROCESS_RANGE",
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Технология приготовления",
+          "step": "13–14"
+        }
+      },
+      "cutting": [
+        {
+          "nameRaw": "Лук красный",
+          "rawValue": "перья 0,3-0,5 см",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 9
+          }
+        },
+        {
+          "nameRaw": "Томаты",
+          "rawValue": "кубиком 1*1 см",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 10
+          }
+        },
+        {
+          "nameRaw": "Перец зеленый",
+          "rawValue": "соломкой длиной 3 см и толщиной 0,3-0,4 см",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 11
+          }
+        },
+        {
+          "nameRaw": "Перец халапеньо",
+          "rawValue": "кубиком 0,5*0,5 см",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 12
+          }
+        }
+      ],
+      "ingredients": [
+        {
+          "row": 1,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Тесто для пиццы п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 1,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,075",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 75,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,075",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 75,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "6,66%",
+            "unit": "%",
+            "normalizedValue": 6.66,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,070",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 70,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 2,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Мука пшеничн. в/с для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 2,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 3,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Масло подсолнечное раф. для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 3,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,001",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,001",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 4,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Соус томатный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 4,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "11,25%",
+            "unit": "%",
+            "normalizedValue": 11.25,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,018",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 18,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 5,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Сыр моцарелла тертый п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 5,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,017",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 17,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,017",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 17,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "14,28%",
+            "unit": "%",
+            "normalizedValue": 14.28,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,015",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 15,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 6,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Ветчина п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 6,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,009",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 9,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,009",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 9,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "14,28%",
+            "unit": "%",
+            "normalizedValue": 14.28,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,007",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 7,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 7,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Лук красный зачищенный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 7,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "33,33%",
+            "unit": "%",
+            "normalizedValue": 33.33,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 8,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Помидоры зачищенные п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 8,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "40,00%",
+            "unit": "%",
+            "normalizedValue": 40.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 9,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Перец зеленый сладкий зачищенный п/ф 1 кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 9,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "40,00%",
+            "unit": "%",
+            "normalizedValue": 40.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 9,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 10,
+          "kind": "INGREDIENT",
+          "nameRaw": "Перец халапеньо нарезанный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 10,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,004",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 4,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 10,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 11,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Соус барбекю п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 11,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,005",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 5,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,005",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 5,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "33,33%",
+            "unit": "%",
+            "normalizedValue": 33.33,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,005",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 5,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 11,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 12,
+          "kind": "PACKAGING",
+          "nameRaw": "МЛ РМ Упак. Угол. д/пиццы картон для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 12,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,009",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 9,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,009",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 9,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:bf2a7db7f15131a9",
+              "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 12,
+              "column": "Масса готового изделия"
+            }
+          }
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "textRaw": "Положить шарик теста на стол и придать ему форму плоского круга",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "order": 2,
+          "textRaw": "Ладонями растянуть тесто от центра к краям до размеров скрина",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 2
+          }
+        },
+        {
+          "order": 3,
+          "textRaw": "Толщина теста должна быть равномерной по всей окружности, БЕЗ БОРТОВ",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "order": 4,
+          "textRaw": "Переложить тесто на скрин",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 4
+          }
+        },
+        {
+          "order": 5,
+          "textRaw": "Смазать по кругу края теста (1,5 см) подсолнечным маслом с помощью силиконовой кисточки",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 5
+          }
+        },
+        {
+          "order": 6,
+          "textRaw": "Равномерно распределить томатный соус по пицце специальным половником, отступая 1,5 см от края",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 6
+          }
+        },
+        {
+          "order": 7,
+          "textRaw": "Тертый сыр «Моцарелла» равномерно посыпать на томатный соус по кругу от края к центру",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 7
+          }
+        },
+        {
+          "order": 8,
+          "textRaw": "Слайсы ветчины равномерно распределить по поверхности тертого сыра",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 8
+          }
+        },
+        {
+          "order": 9,
+          "textRaw": "Красный лук, нарезанный перьями толщиной 0,3-0,5 см, разложить равномерно по поверхности сыра и ветчины",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 9
+          }
+        },
+        {
+          "order": 10,
+          "textRaw": "Томаты, нарезанные кубиком 1*1 см равномерно разложить по поверхности",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 10
+          }
+        },
+        {
+          "order": 11,
+          "textRaw": "Перец зеленый, нарезанный соломкой длиной 3 см и толщиной 0,3-0,4 см, равномерно распределяя по кругу от края к центру",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 11
+          }
+        },
+        {
+          "order": 12,
+          "textRaw": "Перец Халапень, нарезанный кубиком 0,5*0,5 см, равномерно разложить на пиццу по кругу от края к центру",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 12
+          }
+        },
+        {
+          "order": 13,
+          "textRaw": "Разогреть печь до температуры 300 °C - 350 °C и с помощью лопаты поместить пиццу в печь",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 13
+          }
+        },
+        {
+          "order": 14,
+          "textRaw": "Выпекать 4,5-5 минут, контролируя процесс приготовления (поворачивайте пиццу в печи для равномерного выпекания)",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 14
+          }
+        },
+        {
+          "order": 15,
+          "textRaw": "После выпекания, при помощи ножа для пиццы, нарезать на 8 одинаковых кусков",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 15
+          }
+        },
+        {
+          "order": 16,
+          "textRaw": "Соус барбекю нанести зигзагообразными движениями по всей поверхности пиццы",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 16
+          }
+        }
+      ],
+      "packaging": {
+        "compositionRows": [
+          12
+        ],
+        "instructionStep": null
+      },
+      "photograph": {
+        "observedSubject": "WHOLE_PRODUCT_SHOWN_FOR_SLICE_CARD",
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "ФОТО"
+        }
+      },
+      "nutritionPer100g": {
+        "rawValues": {
+          "carbohydrateG": "32,6",
+          "fatG": "4,6",
+          "proteinG": "8,5",
+          "kcal": "206,0",
+          "kJ": "862,0"
+        },
+        "locator": {
+          "sourceId": "src:bf2a7db7f15131a9",
+          "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+          "page": 1,
+          "section": "Пищевая и энергетическая ценность"
+        }
+      },
+      "notes": [
+        "The procedure and photograph describe the whole preparation. The title and separate finished-mass total identify the slice. The PLU and per-portion yield cells are blank."
+      ]
+    },
+    {
+      "id": "technical-card:shawarma-cheese",
+      "nameRaw": "МЛ Шаурма сырная с чеддером 216г",
+      "identityType": "SHAWARMA",
+      "plu": "78039478",
+      "filenamePluCandidate": null,
+      "source": {
+        "sourceId": "src:be75958d5a3038b0",
+        "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+        "path": "SELECT_missing_sources/sources/78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+        "sha256": "be75958d5a3038b00534d891171e4049131fb62e40f5e59fe9c5aecb30644f2d"
+      },
+      "locator": {
+        "sourceId": "src:be75958d5a3038b0",
+        "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+        "page": 1,
+        "section": "Технологическая карта"
+      },
+      "evidenceStatus": "VISUALLY_TRANSCRIBED",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "issuer": {
+        "raw": "АО \"ТД \"Перекресток\"",
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Область применения"
+        }
+      },
+      "scope": {
+        "company": "АО «ТД Перекресток»",
+        "storeList": null,
+        "effectivePeriod": null
+      },
+      "sourceSigning": {
+        "rawDate": "27 февраля 2026г",
+        "date": "2026-02-27",
+        "signatureAndStampVisible": true,
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Утверждаю"
+        }
+      },
+      "normativeDocument": {
+        "raw": "ТУ 9119-047-34589240-11",
+        "citedTuRevision": null,
+        "cardRevision": null,
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Нормативный документ"
+        }
+      },
+      "storage": {
+        "rawValue": "не выше +25°C",
+        "temperatureMinC": null,
+        "temperatureMaxC": 25,
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Условия хранения"
+        }
+      },
+      "shelfLife": {
+        "rawValue": "не более 12 часов",
+        "maximumHours": 12,
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Срок годности"
+        }
+      },
+      "manufacturingYield": {
+        "kind": "PRODUCTION_YIELD",
+        "rawValue": "0,216",
+        "rawUnit": "кг",
+        "unitLabel": "kg",
+        "normalizedGrams": 216,
+        "status": "OBSERVED",
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "ВЫХОД ГОТОВОГО БЛЮДА"
+        }
+      },
+      "perPortionYield": null,
+      "salesWeight": null,
+      "cooking": {
+        "temperatureRaw": "200°C",
+        "temperatureMinC": 200,
+        "temperatureMaxC": 200,
+        "durationRaw": "30-45 секунд с двух сторон",
+        "durationRangeSeconds": [
+          30,
+          45
+        ],
+        "durationBasis": "TWO_SIDES_WORDING_TOTAL_OR_PER_SIDE_UNVERIFIED",
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Технология приготовления",
+          "step": 7
+        }
+      },
+      "cutting": [
+        {
+          "nameRaw": "Капуста",
+          "rawValue": "соломкой длиной 5-7 см и шириной 0,2-0,3 см",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "nameRaw": "Огурцы",
+          "rawValue": "длиной 2-3 см и шириной 0,2 см",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "nameRaw": "Курица",
+          "rawValue": "кубиком 1*1 см",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 5
+          }
+        }
+      ],
+      "ingredients": [
+        {
+          "row": 1,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Лепешка пшеничная (тортилья) зам. для производства",
+          "ingredientPlu": "3705637",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 1,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,066",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 66,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,066",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 66,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,066",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 66,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 2,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Капуста белокочанная зачищенная п/ф 1кг",
+          "ingredientPlu": "70049",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 2,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 3,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Соус сырный п/ф 1кг",
+          "ingredientPlu": "70047",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 3,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 4,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Огурцы для шаурмы п/ф 1кг",
+          "ingredientPlu": "70046",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 4,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 5,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Сыр чеддер п/ф 1кг",
+          "ingredientPlu": "70041",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 5,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,010",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 10,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,010",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 10,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,010",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 10,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 6,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Курица жареная для шаурмы п/ф 1кг",
+          "ingredientPlu": "70048",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 6,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,050",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 50,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,050",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 50,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,050",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 50,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 7,
+          "kind": "PACKAGING",
+          "nameRaw": "МЛ РМ Пакет бум. с V образн. дном 70х40х170 бел. для производства",
+          "ingredientPlu": "3705968",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 7,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 8,
+          "kind": "PACKAGING",
+          "nameRaw": "МЛ РМ Упак. п/ролл бум. 225х70х30мм для производства",
+          "ingredientPlu": "3705929",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 8,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,014",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 14,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,014",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 14,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:be75958d5a3038b0",
+              "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса готового изделия"
+            }
+          }
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "textRaw": "Дефростированную лепешку выложить перед собой, сверху выложить капусту, шинкованную тонкой соломкой длиной 5-7 см и шириной 0,2-0,3 см",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "order": 2,
+          "textRaw": "Соус сырный нанести сверху на шинкованную капусту",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 2
+          }
+        },
+        {
+          "order": 3,
+          "textRaw": "Огурцы, шинкованные длиной 2-3 см и шириной 0,2 см, выложить сверху на шинкованную капусту и соус",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "order": 4,
+          "textRaw": "Тертый сыр чеддер выложить сверху на шинкованные огурцы",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 4
+          }
+        },
+        {
+          "order": 5,
+          "textRaw": "Жареную курицу, нарезанную кубиком 1*1 см, выложить сверху на шинкованные овощи",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 5
+          }
+        },
+        {
+          "order": 6,
+          "textRaw": "Лаваш по краям заворачивают в середину (загибают края), и заворачивают до конца",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 6
+          }
+        },
+        {
+          "order": 7,
+          "textRaw": "Свернутую шаверму выкладывают в предварительно разогретый гриль (200°C) с вложенным в него пергаментом и разогревают в течение 30-45 секунд с двух сторон",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 7
+          }
+        },
+        {
+          "order": 8,
+          "textRaw": "Разогретую шаурму вложить в бумажный пакет, затем шаурму в пакете вложить в упаковку. На упаковку наклеить этикетку",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 8
+          }
+        }
+      ],
+      "packaging": {
+        "compositionRows": [
+          7,
+          8
+        ],
+        "instructionStep": 8
+      },
+      "photograph": {
+        "observedSubject": "CUT_WRAP",
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "ФОТО"
+        }
+      },
+      "nutritionPer100g": {
+        "rawValues": {
+          "carbohydrateG": "17,9",
+          "fatG": "5,8",
+          "proteinG": "9,4",
+          "kcal": "162,0",
+          "kJ": "678,0"
+        },
+        "locator": {
+          "sourceId": "src:be75958d5a3038b0",
+          "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+          "page": 1,
+          "section": "Пищевая и энергетическая ценность"
+        }
+      },
+      "notes": [
+        "The composition row says капуста белокочанная. The organoleptic paragraph says капуста краснокочанная."
+      ]
+    },
+    {
+      "id": "technical-card:shawarma-spicy",
+      "nameRaw": "МЛ Шаурма острая с халапеньо 216г",
+      "identityType": "SHAWARMA",
+      "plu": "78039479",
+      "filenamePluCandidate": null,
+      "source": {
+        "sourceId": "src:45fe5bc018888442",
+        "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+        "path": "SELECT_missing_sources/sources/78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+        "sha256": "45fe5bc018888442c19da74c2e4910338dabf2c48b3494f1e519bb309acc8d67"
+      },
+      "locator": {
+        "sourceId": "src:45fe5bc018888442",
+        "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+        "page": 1,
+        "section": "Технологическая карта"
+      },
+      "evidenceStatus": "VISUALLY_TRANSCRIBED",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "issuer": {
+        "raw": "АО \"ТД \"Перекресток\"",
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Область применения"
+        }
+      },
+      "scope": {
+        "company": "АО «ТД Перекресток»",
+        "storeList": null,
+        "effectivePeriod": null
+      },
+      "sourceSigning": {
+        "rawDate": "27 февраля 2026г",
+        "date": "2026-02-27",
+        "signatureAndStampVisible": true,
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Утверждаю"
+        }
+      },
+      "normativeDocument": {
+        "raw": "ТУ 9119-047-34589240-11",
+        "citedTuRevision": null,
+        "cardRevision": null,
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Нормативный документ"
+        }
+      },
+      "storage": {
+        "rawValue": "не выше +25°C",
+        "temperatureMinC": null,
+        "temperatureMaxC": 25,
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Условия хранения"
+        }
+      },
+      "shelfLife": {
+        "rawValue": "не более 12 часов",
+        "maximumHours": 12,
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Срок годности"
+        }
+      },
+      "manufacturingYield": {
+        "kind": "PRODUCTION_YIELD",
+        "rawValue": "0,216",
+        "rawUnit": "кг",
+        "unitLabel": "kg",
+        "normalizedGrams": 216,
+        "status": "OBSERVED",
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "ВЫХОД ГОТОВОГО БЛЮДА"
+        }
+      },
+      "perPortionYield": null,
+      "salesWeight": null,
+      "cooking": {
+        "temperatureRaw": "200°C",
+        "temperatureMinC": 200,
+        "temperatureMaxC": 200,
+        "durationRaw": "30-45 секунд с двух сторон",
+        "durationRangeSeconds": [
+          30,
+          45
+        ],
+        "durationBasis": "TWO_SIDES_WORDING_TOTAL_OR_PER_SIDE_UNVERIFIED",
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Технология приготовления",
+          "step": 7
+        }
+      },
+      "cutting": [
+        {
+          "nameRaw": "Капуста",
+          "rawValue": "соломкой длиной 5-7 см и шириной 0,2-0,3 см",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "nameRaw": "Огурцы",
+          "rawValue": "длиной 2-3 см и шириной 0,2 см",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "nameRaw": "Перец халапеньо",
+          "rawValue": "кубиком 0,5*0,5 см",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 4
+          }
+        },
+        {
+          "nameRaw": "Курица",
+          "rawValue": "кубиком 1*1 см",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 5
+          }
+        }
+      ],
+      "ingredients": [
+        {
+          "row": 1,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Лепешка пшеничная (тортилья) зам. для производства",
+          "ingredientPlu": "3705637",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 1,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,066",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 66,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,066",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 66,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,066",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 66,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 2,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Капуста белокочанная зачищенная п/ф 1кг",
+          "ingredientPlu": "70049",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 2,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,040",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 40,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 2,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 3,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Соус майонезный с барбекю п/ф 1кг",
+          "ingredientPlu": "70072",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 3,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,030",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 30,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 3,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 4,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Огурцы для шаурмы п/ф 1кг",
+          "ingredientPlu": "70046",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 4,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,020",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 20,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 4,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 5,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Перец халапеньо резанный п/ф 1кг",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 5,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,010",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 10,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,010",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 10,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,010",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 10,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 5,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 6,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Курица жареная для шаурмы п/ф 1кг",
+          "ingredientPlu": "70048",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 6,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,050",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 50,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,050",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 50,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "0,050",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 50,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 6,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 7,
+          "kind": "PACKAGING",
+          "nameRaw": "МЛ РМ Пакет бум. с V образн. дном 70х40х170 бел. для производства",
+          "ingredientPlu": "3705968",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 7,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,002",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 7,
+              "column": "Масса готового изделия"
+            }
+          }
+        },
+        {
+          "row": 8,
+          "kind": "PACKAGING",
+          "nameRaw": "МЛ РМ Упак. п/ролл бум. 225х70х30мм для производства",
+          "ingredientPlu": "3705929",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 8,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "0,014",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 14,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "0,014",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 14,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "100,00%",
+            "unit": "%",
+            "normalizedValue": 100.0,
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": null,
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": null,
+            "status": "BLANK_SOURCE_CELL",
+            "locator": {
+              "sourceId": "src:45fe5bc018888442",
+              "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 8,
+              "column": "Масса готового изделия"
+            }
+          }
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "textRaw": "Дефростированную лепешку выложить перед собой, сверху выложить капусту, шинкованную тонкой соломкой длиной 5-7 см и шириной 0,2-0,3 см",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "order": 2,
+          "textRaw": "Соус майонезный барбекю нанести сверху на шинкованную капусту",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 2
+          }
+        },
+        {
+          "order": 3,
+          "textRaw": "Огурцы, шинкованные длиной 2-3 см и шириной 0,2 см, выложить сверху на шинкованную капусту и соус",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "order": 4,
+          "textRaw": "Перец Халапеньо, нарезанный кубиком 0,5*0,5 см, выложить сверху на шинкованные огурцы",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 4
+          }
+        },
+        {
+          "order": 5,
+          "textRaw": "Жареную курицу, нарезанную кубиком 1*1 см, выложить сверху на шинкованные овощи",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 5
+          }
+        },
+        {
+          "order": 6,
+          "textRaw": "Лаваш по краям заворачивают в середину (загибают края), и заворачивают до конца",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 6
+          }
+        },
+        {
+          "order": 7,
+          "textRaw": "Свернутую шаверму выкладывают в предварительно разогретый гриль (200°C) с вложенным в него пергаментом и разогревают в течение 30-45 секунд с двух сторон",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 7
+          }
+        },
+        {
+          "order": 8,
+          "textRaw": "Разогретую шаурму вложить в бумажный пакет, затем шаурму в пакете вложить в упаковку. На упаковку наклеить этикетку",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 8
+          }
+        }
+      ],
+      "packaging": {
+        "compositionRows": [
+          7,
+          8
+        ],
+        "instructionStep": 8
+      },
+      "photograph": {
+        "observedSubject": "CUT_WRAP",
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "ФОТО"
+        }
+      },
+      "nutritionPer100g": {
+        "rawValues": {
+          "carbohydrateG": "18,2",
+          "fatG": "10,2",
+          "proteinG": "9,2",
+          "kcal": "201,0",
+          "kJ": "840,0"
+        },
+        "locator": {
+          "sourceId": "src:45fe5bc018888442",
+          "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+          "page": 1,
+          "section": "Пищевая и энергетическая ценность"
+        }
+      },
+      "notes": [
+        "The composition row says капуста белокочанная. The organoleptic paragraph says капуста краснокочанная."
+      ]
+    },
+    {
+      "id": "technical-material:green-pepper",
+      "nameRaw": "Перец зеленый сладкий зачищенный п/ф",
+      "identityType": "PREPARED_INGREDIENT",
+      "plu": null,
+      "filenamePluCandidate": null,
+      "source": {
+        "sourceId": "src:4531ed8eeaef8669",
+        "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+        "path": "SELECT_missing_sources/sources/Перец зеленый сладкий зачищенный пф.pdf",
+        "sha256": "4531ed8eeaef86697059af22408fc9106acda1c0b37e3bcb065208f8e018c33f"
+      },
+      "locator": {
+        "sourceId": "src:4531ed8eeaef8669",
+        "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+        "page": 1,
+        "section": "Технологическая карта"
+      },
+      "evidenceStatus": "VISUALLY_TRANSCRIBED",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "issuer": {
+        "raw": "АО \"ТД \"Перекресток\"",
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "Область применения"
+        }
+      },
+      "scope": {
+        "company": "АО «ТД Перекресток»",
+        "storeList": null,
+        "effectivePeriod": null
+      },
+      "sourceSigning": {
+        "rawDate": "18 февраля 2026г",
+        "date": "2026-02-18",
+        "signatureAndStampVisible": true,
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "Утверждаю"
+        }
+      },
+      "normativeDocument": {
+        "raw": "ТУ 9119-032-34589240-09 изм 13",
+        "citedTuRevision": "13",
+        "cardRevision": null,
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "Нормативный документ"
+        }
+      },
+      "storage": {
+        "rawValue": "+2° +6°C",
+        "temperatureMinC": 2,
+        "temperatureMaxC": 6,
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "Условия хранения"
+        }
+      },
+      "shelfLife": {
+        "rawValue": "не более 12 часов",
+        "maximumHours": 12,
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "Срок годности"
+        }
+      },
+      "manufacturingYield": {
+        "kind": "PRODUCTION_YIELD",
+        "rawValue": "1,000",
+        "rawUnit": "кг",
+        "unitLabel": "kg",
+        "normalizedGrams": 1000,
+        "status": "OBSERVED",
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "ВЫХОД ГОТОВОГО БЛЮДА"
+        }
+      },
+      "perPortionYield": null,
+      "salesWeight": null,
+      "cooking": null,
+      "cutting": [
+        {
+          "nameRaw": "Перец зеленый сладкий зачищенный п/ф",
+          "rawValue": "соломкой длиной 3 см и толщиной 0,3-0,4 см",
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        }
+      ],
+      "ingredients": [
+        {
+          "row": 1,
+          "kind": "INGREDIENT",
+          "nameRaw": "Перец сладкий отечествен. для производства",
+          "ingredientPlu": null,
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 1,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "1,177",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1177,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:4531ed8eeaef8669",
+              "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "15,04%",
+            "unit": "%",
+            "normalizedValue": 15.04,
+            "locator": {
+              "sourceId": "src:4531ed8eeaef8669",
+              "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "1,000",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1000,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:4531ed8eeaef8669",
+              "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:4531ed8eeaef8669",
+              "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "1,000",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1000,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:4531ed8eeaef8669",
+              "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса готового изделия"
+            }
+          }
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "textRaw": "Перец тщательно промыть проточной водой",
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "order": 2,
+          "textRaw": "Удалить плодоножку, перегородки и семена",
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 2
+          }
+        },
+        {
+          "order": 3,
+          "textRaw": "Нарезать соломкой длиной 3 см и толщиной 0,3-0,4 см",
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        },
+        {
+          "order": 4,
+          "textRaw": "Нарезанный перец переложите в гастроёмкость, поставьте маркировку сроком на 12ч. Храним при температуре от +2°C до +6°C",
+          "locator": {
+            "sourceId": "src:4531ed8eeaef8669",
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 4
+          }
+        }
+      ],
+      "packaging": {
+        "compositionRows": [],
+        "instructionStep": null
+      },
+      "photograph": {
+        "observedSubject": null,
+        "locator": {
+          "sourceId": "src:4531ed8eeaef8669",
+          "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+          "page": 1,
+          "section": "ФОТО"
+        }
+      },
+      "nutritionPer100g": null,
+      "notes": [
+        "Output PLU and raw ingredient PLU cells are blank."
+      ]
+    },
+    {
+      "id": "technical-material:cut-jalapeno",
+      "nameRaw": "Перец халапеньо резаный п/ф",
+      "identityType": "PREPARED_INGREDIENT",
+      "plu": null,
+      "filenamePluCandidate": null,
+      "source": {
+        "sourceId": "src:a709c4b32e1d50e0",
+        "filename": "Перец халапеньо резаный пф.pdf",
+        "path": "SELECT_missing_sources/sources/Перец халапеньо резаный пф.pdf",
+        "sha256": "a709c4b32e1d50e000d74a7ac35b3c3c6a955828ce5a13343e9cf3988772d650"
+      },
+      "locator": {
+        "sourceId": "src:a709c4b32e1d50e0",
+        "filename": "Перец халапеньо резаный пф.pdf",
+        "page": 1,
+        "section": "Технологическая карта"
+      },
+      "evidenceStatus": "VISUALLY_TRANSCRIBED",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "issuer": {
+        "raw": "АО \"ТД \"Перекресток\"",
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "Область применения"
+        }
+      },
+      "scope": {
+        "company": "АО «ТД Перекресток»",
+        "storeList": null,
+        "effectivePeriod": null
+      },
+      "sourceSigning": {
+        "rawDate": "10 ноября 2025г",
+        "date": "2025-11-10",
+        "signatureAndStampVisible": true,
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "Утверждаю"
+        }
+      },
+      "normativeDocument": {
+        "raw": "ТУ 9119-047-34589240-11 Изм 12",
+        "citedTuRevision": "12",
+        "cardRevision": null,
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "Нормативный документ"
+        }
+      },
+      "storage": {
+        "rawValue": "+2° +6°C",
+        "temperatureMinC": 2,
+        "temperatureMaxC": 6,
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "Условия хранения"
+        }
+      },
+      "shelfLife": {
+        "rawValue": "не более 72 часов",
+        "maximumHours": 72,
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "Срок годности"
+        }
+      },
+      "manufacturingYield": {
+        "kind": "PRODUCTION_YIELD",
+        "rawValue": "1,000",
+        "rawUnit": "кг",
+        "unitLabel": "kg",
+        "normalizedGrams": 1000,
+        "status": "OBSERVED",
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "ВЫХОД ГОТОВОГО БЛЮДА"
+        }
+      },
+      "perPortionYield": null,
+      "salesWeight": null,
+      "cooking": null,
+      "cutting": [
+        {
+          "nameRaw": "Перец халапеньо резаный п/ф",
+          "rawValue": "кубиком 0,5*0,5 см",
+          "locator": {
+            "sourceId": "src:a709c4b32e1d50e0",
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        }
+      ],
+      "ingredients": [
+        {
+          "row": 1,
+          "kind": "INGREDIENT",
+          "nameRaw": "МЛ Перец халапеньо марин. резан. д/ПР",
+          "ingredientPlu": "3706452",
+          "identifierNamespace": "TECHNICAL_COMPOSITION_PLU",
+          "locator": {
+            "sourceId": "src:a709c4b32e1d50e0",
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Состав",
+            "row": 1,
+            "column": "Наименование продуктов"
+          },
+          "grossMass": {
+            "kind": "GROSS_INPUT_MASS",
+            "rawValue": "2,000",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 2000,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:a709c4b32e1d50e0",
+              "filename": "Перец халапеньо резаный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса брутто"
+            }
+          },
+          "coldProcessingLoss": {
+            "rawValue": "50,00%",
+            "unit": "%",
+            "normalizedValue": 50.0,
+            "locator": {
+              "sourceId": "src:a709c4b32e1d50e0",
+              "filename": "Перец халапеньо резаный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Отходы (при хол. обработке)"
+            }
+          },
+          "netMass": {
+            "kind": "NET_INPUT_MASS",
+            "rawValue": "1,000",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1000,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:a709c4b32e1d50e0",
+              "filename": "Перец халапеньо резаный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса нетто"
+            }
+          },
+          "thermalProcessingLoss": {
+            "rawValue": "0,00%",
+            "unit": "%",
+            "normalizedValue": 0.0,
+            "locator": {
+              "sourceId": "src:a709c4b32e1d50e0",
+              "filename": "Перец халапеньо резаный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Потери (при тепл. обработке)"
+            }
+          },
+          "finishedMass": {
+            "kind": "FINISHED_COMPONENT_MASS",
+            "rawValue": "1,000",
+            "rawUnit": "кг",
+            "unitLabel": "kg",
+            "normalizedGrams": 1000,
+            "status": "OBSERVED",
+            "locator": {
+              "sourceId": "src:a709c4b32e1d50e0",
+              "filename": "Перец халапеньо резаный пф.pdf",
+              "page": 1,
+              "section": "Состав",
+              "row": 1,
+              "column": "Масса готового изделия"
+            }
+          }
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "textRaw": "Перец халапеньо нарезать кубиком 0,5*0,5 см",
+          "locator": {
+            "sourceId": "src:a709c4b32e1d50e0",
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 1
+          }
+        },
+        {
+          "order": 2,
+          "textRaw": "Нарезанный перец переложить в гастроемкость и закрыть крышкой",
+          "locator": {
+            "sourceId": "src:a709c4b32e1d50e0",
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 2
+          }
+        },
+        {
+          "order": 3,
+          "textRaw": "Храним при температуре от +2°C до +6°C, не более 72 часов",
+          "locator": {
+            "sourceId": "src:a709c4b32e1d50e0",
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Технология приготовления",
+            "step": 3
+          }
+        }
+      ],
+      "packaging": {
+        "compositionRows": [],
+        "instructionStep": null
+      },
+      "photograph": {
+        "observedSubject": null,
+        "locator": {
+          "sourceId": "src:a709c4b32e1d50e0",
+          "filename": "Перец халапеньо резаный пф.pdf",
+          "page": 1,
+          "section": "ФОТО"
+        }
+      },
+      "nutritionPer100g": null,
+      "notes": [
+        "Output PLU is blank. The printed ingredient PLU identifies incoming marinated pepper. This card's duration is scoped to the cut product."
+      ]
+    }
+  ]
+}

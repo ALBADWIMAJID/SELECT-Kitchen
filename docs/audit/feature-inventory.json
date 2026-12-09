@@ -1,0 +1,1256 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "pamyatka-povara (6).html",
+  "scope": "Legacy application in the audit workspace",
+  "browser": "Chrome 158.0.8127.108 on Windows, headless and loopback HTTP",
+  "statusCounts": {
+    "WORKING": 12,
+    "PARTIALLY WORKING": 21,
+    "BROKEN": 0,
+    "UNVERIFIED": 1,
+    "NOT IMPLEMENTED": 4
+  },
+  "browserTests": [
+    {
+      "id": "B01",
+      "description": "Home, category tabs, recipe and back navigation.",
+      "result": "PASS"
+    },
+    {
+      "id": "B02",
+      "description": "Render each of 105 embedded routes and check page title and card heading.",
+      "result": "PASS"
+    },
+    {
+      "id": "B03",
+      "description": "Visit a preparation from an ingredient link, a roll from a set, and an ingredient directory entry after filtering.",
+      "result": "PASS"
+    },
+    {
+      "id": "B04",
+      "description": "Complete a step, reload, and reset progress.",
+      "result": "PASS"
+    },
+    {
+      "id": "B05",
+      "description": "Verify batch preset/default, retention within tab and reset on reload. Verify rice calculation, including the observed half-gram tie discrepancy.",
+      "result": "PASS"
+    },
+    {
+      "id": "B06",
+      "description": "Filter shelf-life records, open a defrost procedure, and observe duplicated warnings.",
+      "result": "PASS"
+    },
+    {
+      "id": "B07",
+      "description": "Test case/whitespace, variant е/ё and a brief-supplied sales code query.",
+      "result": "PASS"
+    },
+    {
+      "id": "B08",
+      "description": "Increase text scale and reload.",
+      "result": "PASS"
+    },
+    {
+      "id": "B09",
+      "description": "Start two timers, advance browser time, acknowledge completion, toggle Android-clock preference and reload.",
+      "result": "PASS"
+    },
+    {
+      "id": "B10",
+      "description": "Download active JSON, import a benign version change, reload, reject invalid syntax, and confirm factory reset.",
+      "result": "PASS"
+    },
+    {
+      "id": "B11",
+      "description": "Import and replace a synthetic PDF, reload its list, open the viewer wrapper, verify Blob contents, then confirm deletion.",
+      "result": "PASS"
+    },
+    {
+      "id": "B12",
+      "description": "Copy an ingredient URL and read it from the permitted local clipboard.",
+      "result": "PASS"
+    },
+    {
+      "id": "B13",
+      "description": "Search in an already open offline page and verify that a fresh offline HTTP navigation fails.",
+      "result": "PASS"
+    },
+    {
+      "id": "B14",
+      "description": "Check uncaught page errors across the preceding cases.",
+      "result": "PASS"
+    }
+  ],
+  "features": [
+    {
+      "id": "F01",
+      "nameRu": "Разделы",
+      "status": "WORKING",
+      "purpose": "Choose a product family from home.",
+      "implementation": "renderHome builds category tiles and counts recipe cards per tab.",
+      "dependencies": "CATS, RECIPES",
+      "limitationsAndRisks": "Counts describe cards and utility tiles. The catalogue has no verified SKU coverage.",
+      "migrationAndImprovements": "Keep fast category navigation and use separately typed catalogue counts.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1042,
+          "endLine": 1064
+        }
+      ],
+      "browserTests": [
+        "B01"
+      ]
+    },
+    {
+      "id": "F02",
+      "nameRu": "Подразделы («Пиццы», «К-пицца», «Заготовки ПФ» и др.)",
+      "status": "WORKING",
+      "purpose": "Select the relevant recipe or preparation group.",
+      "implementation": "parseHash, renderCat select a default and build tabs from the category definition.",
+      "dependencies": "CATS.tabs, RECIPES.cat/tab, SAND_INFO",
+      "limitationsAndRisks": "Selected state is CSS-only. Empty recipe groups have no dedicated state.",
+      "migrationAndImprovements": "Preserve named groups and default tabs. Give tabs accessible state and a clear empty result.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 217,
+          "endLine": 225
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 946,
+          "endLine": 957
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1067,
+          "endLine": 1088
+        }
+      ],
+      "browserTests": [
+        "B01"
+      ]
+    },
+    {
+      "id": "F03",
+      "nameRu": "Карточка продукта · Выход",
+      "status": "WORKING",
+      "purpose": "Read the preparation reference and displayed yield.",
+      "implementation": "renderCat provides cards and badges. renderRecipe composes the resolved item view.",
+      "dependencies": "RECIPES, SAND_INFO, DEFROST, CATS",
+      "limitationsAndRisks": "Displayed weight is a string and product identity is ambiguous across commercial variants.",
+      "migrationAndImprovements": "Separate recipe, output weight, portion, SKU, and packaging fields.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 766,
+          "endLine": 767
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1082,
+          "endLine": 1114
+        }
+      ],
+      "browserTests": [
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "id": "F04",
+      "nameRu": "Ингредиенты",
+      "status": "WORKING",
+      "purpose": "Read composition and quantities.",
+      "implementation": "ingHtml renders ingredient tuple labels, quantities, and links.",
+      "dependencies": "RECIPES.ing, ING_LINKS, ING_CTX",
+      "limitationsAndRisks": "Quantities are free text, including compound measures and mixed units.",
+      "migrationAndImprovements": "Keep original quantity text and model validated normalized measures and applicability.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 770,
+          "endLine": 810
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 981,
+          "endLine": 994
+        }
+      ],
+      "browserTests": [
+        "B01",
+        "B03"
+      ]
+    },
+    {
+      "id": "F05",
+      "nameRu": "Приготовление",
+      "status": "WORKING",
+      "purpose": "Read ordered kitchen procedures.",
+      "implementation": "stepObj normalizes strings and objects. stepsHtml presents ordered steps and timer chips.",
+      "dependencies": "RECIPES.steps, DEFROST.steps, timers",
+      "limitationsAndRisks": "Many parameters are embedded in prose. Some procedures refer to photos absent from the source file.",
+      "migrationAndImprovements": "Preserve the text and separately validate critical parameters and image attachments.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 762,
+          "endLine": 765
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1010,
+          "endLine": 1027
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1091,
+          "endLine": 1114
+        }
+      ],
+      "browserTests": [
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "id": "F06",
+      "nameRu": "Заготовки ПФ",
+      "status": "WORKING",
+      "purpose": "Find semifinished and preparatory procedures.",
+      "implementation": "renderCat filters pf tabs. The common renderRecipe path presents preparation cards.",
+      "dependencies": "CATS.tabs, RECIPES.tab, ing/batch/steps/storage",
+      "limitationsAndRisks": "The pf tab includes cleaning, processing, reheating and batch preparation and is a broad grouping.",
+      "migrationAndImprovements": "Keep the quick entry and distinguish output-producing semifinished items from procedures.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 217,
+          "endLine": 225
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 281,
+          "endLine": 384
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 508,
+          "endLine": 582
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1067,
+          "endLine": 1114
+        }
+      ],
+      "browserTests": [
+        "B02",
+        "B03"
+      ]
+    },
+    {
+      "id": "F07",
+      "nameRu": "Ссылки на сырьё и заготовки",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Jump to a component preparation or directory entry.",
+      "implementation": "ingTarget/ingHref use normalized aliases and category context, with directory fallback.",
+      "dependencies": "ING_LINKS, ING_CTX, card lookup via allCards",
+      "limitationsAndRisks": "Both dough weights target the 600 g-ball preparation card. Some links open a category tab. Aliases do not establish ingredient identity.",
+      "migrationAndImprovements": "Replace automatic operational links with reviewed ID-based relations, preserving contextual product variants.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 268,
+          "endLine": 288
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 770,
+          "endLine": 810
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 981,
+          "endLine": 994
+        }
+      ],
+      "browserTests": [
+        "B03"
+      ]
+    },
+    {
+      "id": "F08",
+      "nameRu": "База сырья",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Find a raw ingredient and see its uses and referenced procedures.",
+      "implementation": "baseItems builds rows from recipe tuples and batches. renderBaseEntry shows reverse use, candidate shelf/defrost links and loosely matched PDF names.",
+      "dependencies": "RECIPES, ING_LINKS, ING_CTX, ING_SHELF, SHELF, DEFROST, PDFs",
+      "limitationsAndRisks": "Normalized labels can merge different forms. Food-safety associations rely on text heuristics. The PDF suggestion is unverified at runtime.",
+      "migrationAndImprovements": "Keep reverse lookup and make approved links explicit. Clearly label candidates and isolate pending safety data.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 770,
+          "endLine": 923
+        }
+      ],
+      "browserTests": [
+        "B03"
+      ]
+    },
+    {
+      "id": "F09",
+      "nameRu": "Состав сета",
+      "status": "WORKING",
+      "purpose": "Open constituent roll cards from a set.",
+      "implementation": "ingHtml converts the third tuple field to a direct card route when present.",
+      "dependencies": "RECIPES.ing tuple target, set-tab records",
+      "limitationsAndRisks": "Portion and cut instructions remain display strings. A linked standard card can have a different cut count from the composition note.",
+      "migrationAndImprovements": "Preserve set-specific portions and overrides alongside component references.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 599,
+          "endLine": 638
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 981,
+          "endLine": 994
+        }
+      ],
+      "browserTests": [
+        "B03"
+      ]
+    },
+    {
+      "id": "F10",
+      "nameRu": "Правила и полка",
+      "status": "WORKING",
+      "purpose": "Read sandwich operating notes and shelf/SAP reference records.",
+      "implementation": "renderCat selects sandwich info. blocksHtml renders paragraphs, warnings, quotes and tables.",
+      "dependencies": "SAND_INFO.blocks, CATS.tabs",
+      "limitationsAndRisks": "SAP references are display text. No verified relationship to sales PLUs or middleware.",
+      "migrationAndImprovements": "Preserve the distinct operational instructions and typed source/identifier references.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 651,
+          "endLine": 679
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1029,
+          "endLine": 1039
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1077,
+          "endLine": 1080
+        }
+      ],
+      "browserTests": [
+        "B02"
+      ]
+    },
+    {
+      "id": "F11",
+      "nameRu": "Отметка шагов · Сбросить",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Mark steps and reset preparation progress.",
+      "implementation": "stepsHtml reads check state. The delegate updates the step, count and progress and writes browser storage.",
+      "dependencies": "RECIPES/DEFROST.steps, pp_checks",
+      "limitationsAndRisks": "Click-only step rows are inaccessible by keyboard. Positional progress can become stale and lacks a separate preparation-instance identity.",
+      "migrationAndImprovements": "Use semantic checkboxes or toggles and versioned, per-session step identifiers.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 755,
+          "endLine": 756
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1010,
+          "endLine": 1027
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1505,
+          "endLine": 1534
+        }
+      ],
+      "browserTests": [
+        "B04"
+      ]
+    },
+    {
+      "id": "F12",
+      "nameRu": "Таймеры в шагах",
+      "status": "WORKING",
+      "purpose": "Start or stop a countdown for timed steps in the open application.",
+      "implementation": "stepsHtml picks a step-object timer or indexed timer. startTimer and tick use an absolute wall-clock deadline.",
+      "dependencies": "steps.timer, steps.tl, recipes.timers, in-memory timers",
+      "limitationsAndRisks": "One timer per card and step, with a single start per required repeat. Reload and OS behavior are separate features.",
+      "migrationAndImprovements": "Preserve deadline calculations and give timer runs distinct identities and explicit repeat instructions.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1003,
+          "endLine": 1024
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1394,
+          "endLine": 1437
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1535,
+          "endLine": 1544
+        }
+      ],
+      "browserTests": [
+        "B09"
+      ]
+    },
+    {
+      "id": "F13",
+      "nameRu": "Активные таймеры · Выключить сигнал",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Observe concurrent timers and manage completion.",
+      "implementation": "renderTimerList and tick show running and finished timers, badge, cancellation and bulk alarm acknowledgement.",
+      "dependencies": "In-memory timers, timer preference",
+      "limitationsAndRisks": "Panel buttons are replaced every 300 ms, risking keyboard focus and layout churn. Reload erases active timers.",
+      "migrationAndImprovements": "Update rows in place and persist recoverable run states.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1409,
+          "endLine": 1457
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1546,
+          "endLine": 1550
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1564,
+          "endLine": 1567
+        }
+      ],
+      "browserTests": [
+        "B09"
+      ]
+    },
+    {
+      "id": "F14",
+      "nameRu": "Сигнал таймера · экран",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Tell the user a foreground countdown expired.",
+      "implementation": "tick shows visual alert and toast, tries Web Audio and vibration. updateAlarm repeats attempts. Wake lock is best effort.",
+      "dependencies": "AudioContext, navigator.vibrate, navigator.wakeLock, timer state",
+      "limitationsAndRisks": "Visual expiry and acknowledgement were exercised. Sound, vibration and wake lock on physical devices remain unverified. No system notification.",
+      "migrationAndImprovements": "Use accessible visual/live states and device-gated sound, vibration and wake indicators.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1331,
+          "endLine": 1344
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1355,
+          "endLine": 1384
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1409,
+          "endLine": 1450
+        }
+      ],
+      "browserTests": [
+        "B09"
+      ]
+    },
+    {
+      "id": "F15",
+      "nameRu": "Будильник в телефоне",
+      "status": "UNVERIFIED",
+      "purpose": "Hand off an optional timer to Android Clock.",
+      "implementation": "setNativeTimer dispatches an Android intent when UA and preference match. iOS gets a notice.",
+      "dependencies": "User-agent detection, pp_native, pp_iosHint, Android intent",
+      "limitationsAndRisks": "Toggle persistence passed. Physical dispatch, fallback, clock acceptance and real screen-lock delivery remain unverified. In-app cancel does not cancel an OS alarm.",
+      "migrationAndImprovements": "Require explicit handoff status and real-device validation before describing background behavior.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1326,
+          "endLine": 1353
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1398,
+          "endLine": 1404
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1440,
+          "endLine": 1446
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1558,
+          "endLine": 1562
+        }
+      ],
+      "browserTests": [
+        "B09"
+      ]
+    },
+    {
+      "id": "F16",
+      "nameRu": "Восстановление таймеров",
+      "status": "NOT IMPLEMENTED",
+      "purpose": "Recover active timers when the browser reloads or suspends the page.",
+      "implementation": "Timer records live only in a page-level object. No checkpoint or restoration runs at startup.",
+      "dependencies": "In-memory timers",
+      "limitationsAndRisks": "Reload loses both active and finished timers. Suspended alarms are not guaranteed.",
+      "migrationAndImprovements": "Persist absolute deadlines, rehydrate safely and label deadlines that elapsed while inactive.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 755,
+          "endLine": 760
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1394,
+          "endLine": 1437
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1636,
+          "endLine": 1642
+        }
+      ],
+      "browserTests": [
+        "B09"
+      ]
+    },
+    {
+      "id": "F17",
+      "nameRu": "Расчёт замеса",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Select a predefined batch size and view published input weights and displayed yield.",
+      "implementation": "ingHtml reads one column, and the batch handler updates table quantities and yield. batchDef selects a default.",
+      "dependencies": "RECIPES.batch, batchSel",
+      "limitationsAndRisks": "Batch selection is session-only. Some nominal size labels are presented as yield and use ambiguous units. No arbitrary scaling.",
+      "migrationAndImprovements": "Preserve verified preset rows and distinguish input, output, nominal size, waste and selected units.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 282,
+          "endLine": 285
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 509,
+          "endLine": 511
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 975,
+          "endLine": 994
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1569,
+          "endLine": 1579
+        }
+      ],
+      "browserTests": [
+        "B05"
+      ]
+    },
+    {
+      "id": "F18",
+      "nameRu": "Калькулятор заправки риса",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Calculate dressing ingredients from the weighed mass of finished rice.",
+      "implementation": "calcHtml renders the rice input. The input handler multiplies by 0.15 and 0.009 and applies Math.round.",
+      "dependencies": "calc flag, HTML input value, fixed coefficients",
+      "limitationsAndRisks": "1500 g shows oil 13 g due to a binary floating-point half-gram tie. Input has no explicit precision/range policy. Only rice is supported.",
+      "migrationAndImprovements": "Move approved ratios into data and use tested fixed-point arithmetic and an approved rounding policy.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 509,
+          "endLine": 516
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 996,
+          "endLine": 1001
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1623,
+          "endLine": 1628
+        }
+      ],
+      "browserTests": [
+        "B05"
+      ]
+    },
+    {
+      "id": "F19",
+      "nameRu": "Масштабирование произвольного рецепта",
+      "status": "NOT IMPLEMENTED",
+      "purpose": "Calculate ingredient quantities for an arbitrary serving or product size.",
+      "implementation": "Ordinary cards print ingredient strings. Only preset batches and the separate rice calculator can change quantities.",
+      "dependencies": "RECIPES.ing and batch, calc flag",
+      "limitationsAndRisks": "Quantity strings cannot safely support generic arithmetic.",
+      "migrationAndImprovements": "Add only where typed measures, yields, and owner-approved rules exist.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 975,
+          "endLine": 1001
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1569,
+          "endLine": 1579
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1623,
+          "endLine": 1628
+        }
+      ],
+      "browserTests": []
+    },
+    {
+      "id": "F20",
+      "nameRu": "Сроки годности · Хранение",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Find storage instructions and card-level shelf durations.",
+      "implementation": "renderShelf renders grouped tables, conditions and notes. renderRecipe adds storage badges.",
+      "dependencies": "SHELF, SHELF_NOTES, RECIPES.storage, DEFROST.storage",
+      "limitationsAndRisks": "Factory values conflict on prepared jalapeño. Unknown codes look refrigerated. Group warnings are removed during filter. Primary-source authority is unverified.",
+      "migrationAndImprovements": "Preserve conflicting assertions with evidence and release only approved applicability and warnings.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 367,
+          "endLine": 369
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 682,
+          "endLine": 702
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 965,
+          "endLine": 974
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1107,
+          "endLine": 1108
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1117,
+          "endLine": 1148
+        }
+      ],
+      "browserTests": [
+        "B06"
+      ]
+    },
+    {
+      "id": "F21",
+      "nameRu": "Дефростация",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Open one of three defrost procedures and see warnings, storage and applicable timers.",
+      "implementation": "renderDefrost lists procedures. allCards tags defrost records and renderRecipe presents instructions.",
+      "dependencies": "DEFROST, SHELF, defrostMatch",
+      "limitationsAndRisks": "Defrost warnings occur twice on some cards. Heuristic links can suggest a procedure with unverified applicability.",
+      "migrationAndImprovements": "Show each warning once and use explicit approved food-specific links.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 705,
+          "endLine": 716
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 766,
+          "endLine": 767
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 827,
+          "endLine": 832
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1091,
+          "endLine": 1114
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1151,
+          "endLine": 1162
+        }
+      ],
+      "browserTests": [
+        "B02",
+        "B06"
+      ]
+    },
+    {
+      "id": "F22",
+      "nameRu": "Поиск",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Search products, ingredients, standards and procedures.",
+      "implementation": "buildIndex builds an in-memory index. doSearch lowercases, trims and returns the first 30 literal matches.",
+      "dependencies": "Recipes, ingredient directory, shelf groups, DEFROST, SAND_INFO",
+      "limitationsAndRisks": "No title ranking, verified sales-code index, PDF text index, or query continuity after closing. Shelf search covers the label.",
+      "migrationAndImprovements": "Index structured names, synonyms and verified codes and rank the title matches first.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 925,
+          "endLine": 943
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1464,
+          "endLine": 1481
+        }
+      ],
+      "browserTests": [
+        "B07",
+        "B13"
+      ]
+    },
+    {
+      "id": "F23",
+      "nameRu": "Нормализация поиска",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Find Russian labels despite minor spelling/typing variations.",
+      "implementation": "doSearch only trims/lowercases. normIng applies additional normalization for internal ingredient matching.",
+      "dependencies": "INDEX text and normIng",
+      "limitationsAndRisks": "Ordinary searches distinguish ё and е. Case and whitespace test passed. No token normalization or keyboard-layout handling.",
+      "migrationAndImprovements": "Share one tested normalization policy for search and surface exact names in results.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 770,
+          "endLine": 773
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 850,
+          "endLine": 853
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1117,
+          "endLine": 1122
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1474,
+          "endLine": 1480
+        }
+      ],
+      "browserTests": [
+        "B07"
+      ]
+    },
+    {
+      "id": "F24",
+      "nameRu": "Размер текста",
+      "status": "WORKING",
+      "purpose": "Increase text scale for kitchen visibility.",
+      "implementation": "Font action cycles 100/115/130 percent and startup restores the saved value.",
+      "dependencies": "FONTS, pp_font, rem CSS sizing",
+      "limitationsAndRisks": "One control cycles only three values. A malformed stored index can yield an invalid computed declaration.",
+      "migrationAndImprovements": "Preserve the preference and support document zoom and narrow layouts at all settings.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 755,
+          "endLine": 757
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1497,
+          "endLine": 1501
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1636,
+          "endLine": 1637
+        }
+      ],
+      "browserTests": [
+        "B08"
+      ]
+    },
+    {
+      "id": "F25",
+      "nameRu": "Назад · история навигации",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Return between category, item and utility routes.",
+      "implementation": "render and onHash maintain the stack and scroll memory. Back delegates to browser history when available.",
+      "dependencies": "location.hash, history, navStack, scrollMem",
+      "limitationsAndRisks": "Tab switches create history entries. Route decode, durable history and scroll restoration are unverified across devices and complex navigation.",
+      "migrationAndImprovements": "Keep deep links and use one coherent back/scroll/focus policy.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 946,
+          "endLine": 957
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1295,
+          "endLine": 1323
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1488,
+          "endLine": 1496
+        }
+      ],
+      "browserTests": [
+        "B01"
+      ]
+    },
+    {
+      "id": "F26",
+      "nameRu": "Скопировать ссылку на позицию",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Share an ingredient-directory route.",
+      "implementation": "copyLink copies the current URL using Clipboard API or execCommand fallback.",
+      "dependencies": "Clipboard API, current URL, active dataset",
+      "limitationsAndRisks": "Loopback with granted permissions worked. A file URL or different dataset may open the wrong asset or lack the intended record. The fallback reports success without checking execCommand's boolean result.",
+      "migrationAndImprovements": "Use stable ingredient IDs and verify copy success, with clear scope for local/shareable links.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 904,
+          "endLine": 908
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1552,
+          "endLine": 1557
+        }
+      ],
+      "browserTests": [
+        "B12"
+      ]
+    },
+    {
+      "id": "F27",
+      "nameRu": "Обновление памяток · Загрузить обновление (JSON)",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Replace local structured app data.",
+      "implementation": "importJsonFile parses and shallow-validates JSON, writes D, rebuilds index, clears checklists and returns home.",
+      "dependencies": "FACTORY, validateData, normalizeData, localStorage pp_data",
+      "limitationsAndRisks": "Ordinary round trip and invalid syntax feedback passed. No nested validation, staged model, preview, diff or last-known-good recovery.",
+      "migrationAndImprovements": "Validate deeply and stage a versioned atomic activation with explicit recovery.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 721,
+          "endLine": 753
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1165,
+          "endLine": 1186
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1264,
+          "endLine": 1279
+        }
+      ],
+      "browserTests": [
+        "B10"
+      ]
+    },
+    {
+      "id": "F28",
+      "nameRu": "Скачать текущие данные (JSON)",
+      "status": "WORKING",
+      "purpose": "Save an active structured dataset snapshot.",
+      "implementation": "exportJson serializes D, creates a Blob and begins a named download.",
+      "dependencies": "D, Blob and object URL",
+      "limitationsAndRisks": "Export omits settings, timer history and local PDFs. Legacy copy fallback was unverified.",
+      "migrationAndImprovements": "Keep the round trip, version metadata and clear scope for included assets.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1170,
+          "endLine": 1176
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1249,
+          "endLine": 1262
+        }
+      ],
+      "browserTests": [
+        "B10"
+      ]
+    },
+    {
+      "id": "F29",
+      "nameRu": "Сбросить к заводским данным",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Restore the embedded dataset and clear checklist progress.",
+      "implementation": "Second click within 3.5 seconds removes pp_data, resets D/checks/index and renders update.",
+      "dependencies": "FACTORY, pp_data, pp_checks",
+      "limitationsAndRisks": "No undo or preserved previous version. Retains PDFs, preferences, active timers and batch selections.",
+      "migrationAndImprovements": "Make reset scope explicit and provide recoverable dataset history.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1584,
+          "endLine": 1600
+        }
+      ],
+      "browserTests": [
+        "B10"
+      ]
+    },
+    {
+      "id": "F30",
+      "nameRu": "Загрузить PDF-памятки · список",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Keep selected PDFs in device-local storage.",
+      "implementation": "importPdfFiles writes Blob records by filename to IndexedDB and refreshDocList presents them.",
+      "dependencies": "pp-docs/docs, File, IndexedDB",
+      "limitationsAndRisks": "An identical filename overwrites. Type, bytes and size unchecked. No dataset provenance metadata, backup or cross-device sync.",
+      "migrationAndImprovements": "Add bounded validated imports, source identifiers, integrity checks and replace preview.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1177,
+          "endLine": 1186
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1188,
+          "endLine": 1227
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1281,
+          "endLine": 1292
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1631,
+          "endLine": 1634
+        }
+      ],
+      "browserTests": [
+        "B11"
+      ]
+    },
+    {
+      "id": "F31",
+      "nameRu": "Открыть PDF · Открыть в новой вкладке · Скачать",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Access a stored PDF through a browser view or download.",
+      "implementation": "renderDoc sets a Blob iframe and fallback links. The ingredient directory looks for a matching filename.",
+      "dependencies": "IndexedDB documents, Blob URLs, browser PDF handler",
+      "limitationsAndRisks": "Synthetic PDF bytes and iframe wrapper passed. Actual visual PDF-page rendering, fallback controls and filename suggestion are unverified. Async route races can display the wrong result.",
+      "migrationAndImprovements": "Fence asynchronous document loads by route and validate viewing and fallback on device targets.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 904,
+          "endLine": 922
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1229,
+          "endLine": 1247
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1295,
+          "endLine": 1298
+        }
+      ],
+      "browserTests": [
+        "B11"
+      ]
+    },
+    {
+      "id": "F32",
+      "nameRu": "Удалить PDF",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Remove a locally stored PDF.",
+      "implementation": "Second click within three seconds deletes the record and refreshes the list.",
+      "dependencies": "IndexedDB, document name, timeout",
+      "limitationsAndRisks": "Works for the synthetic fixture. Short confirmation, generic errors and no undo or recovery.",
+      "migrationAndImprovements": "Use clear labelled confirmation for the selected file and retain recoverable version information when appropriate.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1209,
+          "endLine": 1212
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1602,
+          "endLine": 1610
+        }
+      ],
+      "browserTests": [
+        "B11"
+      ]
+    },
+    {
+      "id": "F33",
+      "nameRu": "Хранение на устройстве",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Retain updates, documents and preferences on the same origin.",
+      "implementation": "store wraps LocalStorage and idb manages the PDF object store.",
+      "dependencies": "LocalStorage, IndexedDB, fallback memory",
+      "limitationsAndRisks": "Ordinary persistence passed. Quotas, eviction, denied persistence and separate origins or profiles remain unverified. Failure handling can mask data loss.",
+      "migrationAndImprovements": "Use transactional versioned storage with explicit durability/error states and offline backup policy.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 721,
+          "endLine": 760
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1188,
+          "endLine": 1227
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1264,
+          "endLine": 1292
+        }
+      ],
+      "browserTests": [
+        "B04",
+        "B08",
+        "B10",
+        "B11"
+      ]
+    },
+    {
+      "id": "F34",
+      "nameRu": "Мобильная вёрстка",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Present the catalogue in a browser at narrow and wide viewport widths.",
+      "implementation": "CSS uses a fluid grid capped at 900 px, a 640 px breakpoint and viewport-fit controls.",
+      "dependencies": "CSS, browser viewport",
+      "limitationsAndRisks": "Home and tested recipes fit the five tested widths. Shelf-life tables overflow at 320, 360 and 390 CSS px at both checked font sizes. Physical touch interaction remains unverified.",
+      "migrationAndImprovements": "Contain or redesign wide tables, and verify narrow screens, large text and touch operation.",
+      "relatedReports": [
+        "docs/audit/09_UI_UX_AUDIT.md#browser-checks-executed"
+      ],
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 6,
+          "endLine": 6
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 27,
+          "endLine": 55
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 59,
+          "endLine": 81
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 130,
+          "endLine": 135
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 158,
+          "endLine": 162
+        }
+      ],
+      "browserTests": [
+        "B01"
+      ]
+    },
+    {
+      "id": "F35",
+      "nameRu": "Работа без интернета · установка приложения",
+      "status": "PARTIALLY WORKING",
+      "purpose": "Use kitchen references without a connection and assess installation.",
+      "implementation": "Single HTML already loaded can navigate/search in-page. No service worker or manifest runs.",
+      "dependencies": "Embedded HTML/CSS/JS and browser state",
+      "limitationsAndRisks": "Open-page offline search passed. Fresh loopback HTTP navigation failed offline. Standalone install, cache updates, and cold-start offline are absent as app capabilities.",
+      "migrationAndImprovements": "Implement and verify explicit application shell and versioned data/asset caches with install UX.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 2,
+          "endLine": 195
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1062,
+          "endLine": 1064
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1636,
+          "endLine": 1642
+        }
+      ],
+      "browserTests": [
+        "B13"
+      ]
+    },
+    {
+      "id": "F36",
+      "nameRu": "Источники",
+      "status": "WORKING",
+      "purpose": "Identify the reference title in a card or factory source list.",
+      "implementation": "Home renders SOURCES and recipe views render r.src. Some source labels are static in utility views.",
+      "dependencies": "SOURCES, RECIPES.src, SAND_INFO.src, DEFROST.src",
+      "limitationsAndRisks": "Titles lack file/page/revision references. All 19 titles are embedded labels.",
+      "migrationAndImprovements": "Link each assertion to an exact source artifact, page, revision and verification status.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 705,
+          "endLine": 721
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1062,
+          "endLine": 1062
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1107,
+          "endLine": 1110
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1146,
+          "endLine": 1147
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1160,
+          "endLine": 1160
+        }
+      ],
+      "browserTests": [
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "id": "F37",
+      "nameRu": "Фото продукта · QR-коды · PLU · ассортимент",
+      "status": "NOT IMPLEMENTED",
+      "purpose": "Find a sales item by approved visual, code or assortment membership.",
+      "implementation": "Cards use emoji and textual references. Local PDF viewing can display an imported document in a browser viewer.",
+      "dependencies": "Factory card text, PDFs as opaque blobs",
+      "limitationsAndRisks": "No embedded product photo, QR decoding, sales PLU catalogue, assortment or store selection. SAP strings in sandwich guidance are a distinct reference.",
+      "migrationAndImprovements": "Only integrate verified product images, QR payloads and commercial IDs from approved sources.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 2,
+          "endLine": 195
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 414,
+          "endLine": 506
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 671,
+          "endLine": 677
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1091,
+          "endLine": 1114
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1177,
+          "endLine": 1184
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1229,
+          "endLine": 1247
+        }
+      ],
+      "browserTests": [
+        "B07"
+      ]
+    },
+    {
+      "id": "F38",
+      "nameRu": "Интеграции с корпоративными системами",
+      "status": "NOT IMPLEMENTED",
+      "purpose": "Connect the kitchen reference to approved operational services.",
+      "implementation": "The file contains reference text and browser actions, with no network integration code.",
+      "dependencies": "Source references only",
+      "limitationsAndRisks": "No corporate APIs, authentication, synchronization or instruction workflow where an approved system can execute actions.",
+      "migrationAndImprovements": "Keep references local and evaluate separate integrations only in an authorized phase.",
+      "sourceReferences": [
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 651,
+          "endLine": 679
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1177,
+          "endLine": 1184
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1345,
+          "endLine": 1353
+        },
+        {
+          "file": "pamyatka-povara (6).html",
+          "startLine": 1552,
+          "endLine": 1557
+        }
+      ],
+      "browserTests": []
+    }
+  ]
+}

@@ -1,1 +1,11 @@
 app/src/data/generated/* text eol=lf
+/app/index.html text eol=lf
+/app/review-public/** -text
+/app/src/assets/fonts/** -text
+/data/staging/** -text
+/docs/audit/** -text
+/docs/phase-02/** -text
+/pamyatka-povara*.html -text -whitespace
+/docs/audit/03_FEATURE_INVENTORY.md -whitespace
+/app/src/assets/fonts/OFL.txt -whitespace
+/.agents/skills/impeccable/reference/*.md -whitespace

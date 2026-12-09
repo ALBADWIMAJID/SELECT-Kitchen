@@ -12,5 +12,10 @@ export default defineConfig({
       reuseExistingServer: false,
     },
     { command: 'npm run dev -- --port 5183', url: 'http://127.0.0.1:5183', reuseExistingServer: false },
+    {
+      command: 'npm run preview -- --port 4184 --base /kitchen/',
+      url: 'http://127.0.0.1:4184/kitchen/',
+      reuseExistingServer: false,
+    },
   ],
 })

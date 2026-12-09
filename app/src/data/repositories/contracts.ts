@@ -39,6 +39,11 @@ export interface UserPreferencesRepository {
   scale(): Promise<TextScale | null>
   saveScale(value: TextScale): Promise<void>
 }
+export type FavoriteKey = `product/${string}` | `recipe/${string}`
+export interface FavoritesRepository {
+  favorites(): Promise<FavoriteKey[]>
+  saveFavorite(key: FavoriteKey, selected: boolean): Promise<void>
+}
 export interface TimerRepository {
   lookup(
     id: string,

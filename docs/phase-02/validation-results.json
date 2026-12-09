@@ -1,0 +1,164 @@
+{
+  "executed": 24,
+  "passed": 24,
+  "failed": 0,
+  "skipped": 2,
+  "checks": [
+    {
+      "id": "V01",
+      "name": "Original source checksums",
+      "status": "PASS",
+      "details": "14 source hashes and 15 historical hashes match"
+    },
+    {
+      "id": "V02",
+      "name": "JSON syntax",
+      "status": "PASS",
+      "details": "Parsed 24 Phase 02 JSON files with duplicate-key detection"
+    },
+    {
+      "id": "V03",
+      "name": "Legacy count parity",
+      "status": "PASS",
+      "details": "99 recipes, 551 recipe steps and 18 batches"
+    },
+    {
+      "id": "V04",
+      "name": "Original card IDs",
+      "status": "PASS",
+      "details": "105 route IDs independently extracted and compared in source order"
+    },
+    {
+      "id": "V05",
+      "name": "Field provenance",
+      "status": "PASS",
+      "details": "Legacy record locators and 3527 source observations resolve"
+    },
+    {
+      "id": "V06",
+      "name": "Identifier string types",
+      "status": "PASS",
+      "details": "75 staged PLUs and 398 store observations use strings"
+    },
+    {
+      "id": "V07",
+      "name": "Unique SKU IDs",
+      "status": "PASS",
+      "details": "75 distinct sales IDs"
+    },
+    {
+      "id": "V08",
+      "name": "Recipe and component references",
+      "status": "PASS",
+      "details": "67 SKU links and 32 set component links resolve"
+    },
+    {
+      "id": "V09",
+      "name": "Material states",
+      "status": "PASS",
+      "details": "121 material labels and 357 use rows preserve source state"
+    },
+    {
+      "id": "V10",
+      "name": "Identifier evidence",
+      "status": "PASS",
+      "details": "Each SKU traces to an actual source identifier and locator"
+    },
+    {
+      "id": "V11",
+      "name": "Whole and slice identity",
+      "status": "PASS",
+      "details": "9 whole/slice pairs have separate IDs and scopes"
+    },
+    {
+      "id": "V12",
+      "name": "Shawarma and Shaverma identity",
+      "status": "PASS",
+      "details": "8 distinct regional-name variant SKUs"
+    },
+    {
+      "id": "V13",
+      "name": "Guide inclusion rule",
+      "status": "PASS",
+      "details": "Guide [40, 55, 63] and cumulative workbook [40, 57, 65]"
+    },
+    {
+      "id": "V14",
+      "name": "Unknown store and program membership",
+      "status": "PASS",
+      "details": "No inferred tiers. 21 historical sandwich-program rows remain scoped."
+    },
+    {
+      "id": "V15",
+      "name": "Asset paths and checksums",
+      "status": "PASS",
+      "details": "74 photo and 66 QR files resolve and match hashes"
+    },
+    {
+      "id": "V16",
+      "name": "Asset evidence",
+      "status": "PASS",
+      "details": "Each asset has a PDF page and crop/object evidence"
+    },
+    {
+      "id": "V17",
+      "name": "QR print and decode fields",
+      "status": "PASS",
+      "details": "66 original-symbol records separate print and payload fields"
+    },
+    {
+      "id": "V18",
+      "name": "Phase 01 conflicts preserved",
+      "status": "PASS",
+      "details": "15 original findings and 10 follow-ups retained"
+    },
+    {
+      "id": "V19",
+      "name": "Unapproved instructions excluded",
+      "status": "PASS",
+      "details": "5 critical findings gated and no actionable fields present"
+    },
+    {
+      "id": "V20",
+      "name": "Distinct mass stages",
+      "status": "PASS",
+      "details": "Technical, title, recipe and sales mass fields stay distinct"
+    },
+    {
+      "id": "V21",
+      "name": "Missing information explicit",
+      "status": "PASS",
+      "details": "8 SKU and 45 recipe gaps are explicit"
+    },
+    {
+      "id": "V22",
+      "name": "Credential marker scan",
+      "status": "PASS",
+      "details": "Checked staged fields for credential markers. Screenshot redaction covered by PDF/asset review."
+    },
+    {
+      "id": "V23",
+      "name": "Deterministic rerun",
+      "status": "PASS",
+      "details": "Legacy snapshot and 9 generated JSON outputs match byte for byte"
+    },
+    {
+      "id": "V24",
+      "name": "Local staging visibility",
+      "status": "PASS",
+      "details": "All generated images are in private staging. No public or deployment directory exists."
+    },
+    {
+      "id": "V25",
+      "name": "Current store assignment verification",
+      "status": "SKIP",
+      "details": "No authoritative store-to-cluster rules or address-program store list supplied."
+    },
+    {
+      "id": "V26",
+      "name": "Operational approval decision",
+      "status": "SKIP",
+      "details": "Requires documented food-safety, product-operations and release-owner decisions."
+    }
+  ]
+}

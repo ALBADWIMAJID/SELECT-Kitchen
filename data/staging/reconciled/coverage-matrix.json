@@ -1,0 +1,2115 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "records": [
+    {
+      "skuId": "sku:4130566",
+      "plu": "4130566",
+      "name": "СП WIKE Соус соевый",
+      "inWorkbook": true,
+      "inPickList": false,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:4130670",
+      "plu": "4130670",
+      "name": "СП WIKE  Имбирь маринованный",
+      "inWorkbook": true,
+      "inPickList": false,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037889",
+      "plu": "78037889",
+      "name": "Пицца BBQ 980г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-bbq"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037889"
+      ],
+      "qrIds": [
+        "qr:pick:78037889"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037889"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037890",
+      "plu": "78037890",
+      "name": "Пицца BBQ кусок 120г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-bbq"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037890"
+      ],
+      "qrIds": [
+        "qr:pick:78037890"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037890"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037891",
+      "plu": "78037891",
+      "name": "Пицца АЛЬФРЕДО 880г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-alfredo"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037891"
+      ],
+      "qrIds": [
+        "qr:pick:78037891"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037891"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037892",
+      "plu": "78037892",
+      "name": "Пицца АЛЬФРЕДО кусок 110г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-alfredo"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037892"
+      ],
+      "qrIds": [
+        "qr:pick:78037892"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037892"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037893",
+      "plu": "78037893",
+      "name": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-ham"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037893"
+      ],
+      "qrIds": [
+        "qr:pick:78037893"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037893"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037894",
+      "plu": "78037894",
+      "name": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-ham"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037894"
+      ],
+      "qrIds": [
+        "qr:pick:78037894"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037894"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037897",
+      "plu": "78037897",
+      "name": "Пицца МАРГАРИТА 815г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-margarita"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037897"
+      ],
+      "qrIds": [
+        "qr:pick:78037897"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037897"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037898",
+      "plu": "78037898",
+      "name": "Пицца МАРГАРИТА кусок 100г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-margarita"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037898"
+      ],
+      "qrIds": [
+        "qr:pick:78037898"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037898"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037899",
+      "plu": "78037899",
+      "name": "Пицца МЯСНАЯ 910г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-meat"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037899"
+      ],
+      "qrIds": [
+        "qr:pick:78037899"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037899"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037900",
+      "plu": "78037900",
+      "name": "Пицца МЯСНАЯ кусок 110г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-meat"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037900"
+      ],
+      "qrIds": [
+        "qr:pick:78037900"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037900"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037901",
+      "plu": "78037901",
+      "name": "Пицца ПЕППЕРОНИ 920г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-pepperoni"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037901"
+      ],
+      "qrIds": [
+        "qr:pick:78037901"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037901"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037902",
+      "plu": "78037902",
+      "name": "Пицца ПЕППЕРОНИ кусок 110г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-pepperoni"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037902"
+      ],
+      "qrIds": [
+        "qr:pick:78037902"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037902"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037903",
+      "plu": "78037903",
+      "name": "Пицца ЧЕТЫРЕ СЫРА 835г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-4cheese"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037903"
+      ],
+      "qrIds": [
+        "qr:pick:78037903"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037903"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037904",
+      "plu": "78037904",
+      "name": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-4cheese"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037904"
+      ],
+      "qrIds": [
+        "qr:pick:78037904"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037904"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037927",
+      "plu": "78037927",
+      "name": "Шаверма мини 170г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sw-mini"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78037927"
+      ],
+      "qrIds": [
+        "qr:pick:78037927"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037927"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037928",
+      "plu": "78037928",
+      "name": "Шаурма мини 170г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sw-mini"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78037928"
+      ],
+      "qrIds": [
+        "qr:pick:78037928"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037928"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037929",
+      "plu": "78037929",
+      "name": "Шаверма 220г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sw-chicken"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78037929"
+      ],
+      "qrIds": [
+        "qr:pick:78037929"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037929"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037930",
+      "plu": "78037930",
+      "name": "Шаурма 220г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sw-chicken"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78037930"
+      ],
+      "qrIds": [
+        "qr:pick:78037930"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037930"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037933",
+      "plu": "78037933",
+      "name": "Бургер гриль с сыром 200г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bg-cheese"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037933"
+      ],
+      "qrIds": [
+        "qr:pick:78037933"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037933"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037934",
+      "plu": "78037934",
+      "name": "Чикенбургер с хрустящим беконом 160г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bg-chicken"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037934"
+      ],
+      "qrIds": [
+        "qr:pick:78037934"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037934"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037976",
+      "plu": "78037976",
+      "name": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-gunkan"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037976"
+      ],
+      "qrIds": [
+        "qr:pick:78037976"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037976"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037977",
+      "plu": "78037977",
+      "name": "Лава ролл с креветкой ванамей очищенной вареной 250г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-lava-shrimp"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037977"
+      ],
+      "qrIds": [
+        "qr:pick:78037977"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037977"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037978",
+      "plu": "78037978",
+      "name": "Лава ролл с филе форели слабосоленым 250г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-lava-trout"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037978"
+      ],
+      "qrIds": [
+        "qr:pick:78037978"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037978"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037979",
+      "plu": "78037979",
+      "name": "Мини ролл с филе форели",
+      "inWorkbook": false,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-mini-trout"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037979"
+      ],
+      "qrIds": [
+        "qr:pick:78037979"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037979"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78037980",
+      "plu": "78037980",
+      "name": "Мини ролл с огурцом 110г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-mini-cuc"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78037980"
+      ],
+      "qrIds": [
+        "qr:pick:78037980"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78037980"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038009",
+      "plu": "78038009",
+      "name": "Ролл Филадельфия",
+      "inWorkbook": false,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-phil"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038009"
+      ],
+      "qrIds": [
+        "qr:pick:78038009"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038009"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038010",
+      "plu": "78038010",
+      "name": "Ролл Филадельфия Лайт 185г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-phil-light"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038010"
+      ],
+      "qrIds": [
+        "qr:pick:78038010"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038010"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038011",
+      "plu": "78038011",
+      "name": "Ролл Снежная Калифорния 190г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-snow-cal"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038011"
+      ],
+      "qrIds": [
+        "qr:pick:78038011"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038011"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038012",
+      "plu": "78038012",
+      "name": "Ролл Дракон",
+      "inWorkbook": false,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-dragon"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038012"
+      ],
+      "qrIds": [
+        "qr:pick:78038012"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038012"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038015",
+      "plu": "78038015",
+      "name": "Ролл Дракон Лайт 190г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-dragon-light"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038015"
+      ],
+      "qrIds": [
+        "qr:pick:78038015"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038015"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038016",
+      "plu": "78038016",
+      "name": "Ролл с креветкой ванамей очищенной вареной и соусом манго 212г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [
+        "photo:pick:78038016"
+      ],
+      "qrIds": [
+        "qr:pick:78038016"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038016"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038017",
+      "plu": "78038017",
+      "name": "Ролл запеченный с огурцом 250г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bk-cucumber"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038017"
+      ],
+      "qrIds": [
+        "qr:pick:78038017"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038017"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038018",
+      "plu": "78038018",
+      "name": "Ролл Калифорния запеченный 246г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bk-california"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038018"
+      ],
+      "qrIds": [
+        "qr:pick:78038018"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038018"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038019",
+      "plu": "78038019",
+      "name": "Ролл с филе форели слабосоленым и соусом манго 194г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-mango"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038019"
+      ],
+      "qrIds": [
+        "qr:pick:78038019"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038019"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038020",
+      "plu": "78038020",
+      "name": "Ролл Сяке Маки 155г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bk-sake"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038020"
+      ],
+      "qrIds": [
+        "qr:pick:78038020"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038020"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038047",
+      "plu": "78038047",
+      "name": "Ролл ОКИНАВА 170г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-okinawa"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038047"
+      ],
+      "qrIds": [
+        "qr:pick:78038047"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038047"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038048",
+      "plu": "78038048",
+      "name": "Ролл Осака 200г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-osaka"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038048"
+      ],
+      "qrIds": [
+        "qr:pick:78038048"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038048"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038051",
+      "plu": "78038051",
+      "name": "Ролл Самурай 190г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "rl-samurai"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038051"
+      ],
+      "qrIds": [
+        "qr:pick:78038051"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038051"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038075",
+      "plu": "78038075",
+      "name": "Онигири с креветкой ванамей очищенной вареной и сурими спайс 100г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "on-shrimp-surimi"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038075"
+      ],
+      "qrIds": [
+        "qr:pick:78038075"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038075"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038076",
+      "plu": "78038076",
+      "name": "Онигири с филе форели слабосоленым спайс 100г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "on-trout"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038076"
+      ],
+      "qrIds": [
+        "qr:pick:78038076"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038076"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038077",
+      "plu": "78038077",
+      "name": "Япо буррито сурими 200г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bur-surimi"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038077"
+      ],
+      "qrIds": [
+        "qr:pick:78038077"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038077"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038078",
+      "plu": "78038078",
+      "name": "Сет Ролл Филадельфия и Ролл Снежная Калифорния 215г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-phil-cal"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038078"
+      ],
+      "qrIds": [
+        "qr:pick:78038078"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038078"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038079",
+      "plu": "78038079",
+      "name": "Сет Ролл филадельфия лайт и Ролл снежная калифорния 200г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-phil-light-cal"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038079"
+      ],
+      "qrIds": [
+        "qr:pick:78038079"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038079"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038080",
+      "plu": "78038080",
+      "name": "Сет НА ДВОИХ 515г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-duo"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038080"
+      ],
+      "qrIds": [
+        "qr:pick:78038080"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038080"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038081",
+      "plu": "78038081",
+      "name": "Сет №1 610г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-1"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038081"
+      ],
+      "qrIds": [
+        "qr:pick:78038081"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038081"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038082",
+      "plu": "78038082",
+      "name": "Сет СУМО 365г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-sumo"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038082"
+      ],
+      "qrIds": [
+        "qr:pick:78038082"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038082"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038123",
+      "plu": "78038123",
+      "name": "Сет Мини ролл с огурцом и мини ролл с филе форели слабосоленым 122г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-mini-mix"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038123"
+      ],
+      "qrIds": [
+        "qr:pick:78038123"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038123"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038129",
+      "plu": "78038129",
+      "name": "Сет Лайт 195г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-light"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038129"
+      ],
+      "qrIds": [
+        "qr:pick:78038129"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038129"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038131",
+      "plu": "78038131",
+      "name": "Сет Премиум 810г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-premium"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038131"
+      ],
+      "qrIds": [
+        "qr:pick:78038131"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038131"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038132",
+      "plu": "78038132",
+      "name": "Сет Фукуи 400г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-fukui"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038132"
+      ],
+      "qrIds": [
+        "qr:pick:78038132"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038132"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038274",
+      "plu": "78038274",
+      "name": "Клаб сэндвич с индейкой и томатами 110г",
+      "inWorkbook": false,
+      "inPickList": false,
+      "inSandwichProgram": true,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sand-turkey"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "photoIds": [
+        "photo:manual:78038274"
+      ],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038275",
+      "plu": "78038275",
+      "name": "Клаб сэндвич с курицей и моцареллой 115г",
+      "inWorkbook": false,
+      "inPickList": false,
+      "inSandwichProgram": true,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sand-chick-moz"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "photoIds": [
+        "photo:manual:78038275"
+      ],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038276",
+      "plu": "78038276",
+      "name": "Клаб сэндвич с курицей, пепперони и ветчиной 120г",
+      "inWorkbook": false,
+      "inPickList": false,
+      "inSandwichProgram": true,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sand-chick-pep"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "photoIds": [
+        "photo:manual:78038276"
+      ],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038277",
+      "plu": "78038277",
+      "name": "Клаб сэндвич с тунцом и свежими огурцами 104г",
+      "inWorkbook": false,
+      "inPickList": false,
+      "inSandwichProgram": true,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sand-tuna"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "SOURCE_SUPPORTED_MATCH",
+      "photoIds": [
+        "photo:manual:78038277"
+      ],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038314",
+      "plu": "78038314",
+      "name": "Сырные палочки",
+      "inWorkbook": true,
+      "inPickList": false,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038426",
+      "plu": "78038426",
+      "name": "МЛ Наггетсы куриные жареные 100г",
+      "inWorkbook": true,
+      "inPickList": false,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038428",
+      "plu": "78038428",
+      "name": "МЛ Картофель фри 100г",
+      "inWorkbook": true,
+      "inPickList": false,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [],
+      "qrIds": [],
+      "verifiedQrIds": [],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038429",
+      "plu": "78038429",
+      "name": "МЛ К-пицца бургер 192г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "k-burger"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038429"
+      ],
+      "qrIds": [
+        "qr:pick:78038429"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038429"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038430",
+      "plu": "78038430",
+      "name": "МЛ К-пицца мясная гриль 192г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "k-grill"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038430"
+      ],
+      "qrIds": [
+        "qr:pick:78038430"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038430"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038431",
+      "plu": "78038431",
+      "name": "МЛ К-пицца пепперони барбекю",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "k-pepbbq"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038431"
+      ],
+      "qrIds": [
+        "qr:pick:78038431"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038431"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78038514",
+      "plu": "78038514",
+      "name": "МЛ Боул рисом мяса кур.зап.соус.сп.230г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bowl-chicken"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78038514"
+      ],
+      "qrIds": [
+        "qr:pick:78038514"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78038514"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039344",
+      "plu": "78039344",
+      "name": "Ролл с креветкой спайси и соусом унаги 226 гр",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [
+        "photo:pick:78039344"
+      ],
+      "qrIds": [
+        "qr:pick:78039344"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039344"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039345",
+      "plu": "78039345",
+      "name": "Япо-буррито с креветкой спайси 208 гр",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "bur-shrimp"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78039345"
+      ],
+      "qrIds": [
+        "qr:pick:78039345"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039345"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039346",
+      "plu": "78039346",
+      "name": "Фреш ролл с форелью спайси 230 гр",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "UNMATCHED",
+      "photoIds": [
+        "photo:pick:78039346"
+      ],
+      "qrIds": [
+        "qr:pick:78039346"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039346"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039348",
+      "plu": "78039348",
+      "name": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": true,
+      "legacyRecipeIds": [
+        "pz-mexican"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78039348"
+      ],
+      "qrIds": [
+        "qr:pick:78039348"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039348"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039349",
+      "plu": "78039349",
+      "name": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": true,
+      "legacyRecipeIds": [
+        "pz-mexican"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78039349"
+      ],
+      "qrIds": [
+        "qr:pick:78039349"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039349"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039432",
+      "plu": "78039432",
+      "name": "Пицца Том ям 900г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-tomyam"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78039432"
+      ],
+      "qrIds": [
+        "qr:pick:78039432"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039432"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039478",
+      "plu": "78039478",
+      "name": "МЛ Шаурма сырная с чеддером 216г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": true,
+      "legacyRecipeIds": [
+        "sw-cheese"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78039478"
+      ],
+      "qrIds": [
+        "qr:pick:78039478"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039478"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039479",
+      "plu": "78039479",
+      "name": "МЛ Шаурма острая с халапеньо 216г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": true,
+      "legacyRecipeIds": [
+        "sw-spicy"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78039479"
+      ],
+      "qrIds": [
+        "qr:pick:78039479"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039479"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039480",
+      "plu": "78039480",
+      "name": "МЛ Шаверма сырная с чеддером 216г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sw-cheese"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78039480"
+      ],
+      "qrIds": [
+        "qr:pick:78039480"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039480"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039481",
+      "plu": "78039481",
+      "name": "МЛ Шаверма острая с халапеньо 216г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "sw-spicy"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "AMBIGUOUS_MATCH",
+      "photoIds": [
+        "photo:pick:78039481"
+      ],
+      "qrIds": [
+        "qr:pick:78039481"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039481"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039484",
+      "plu": "78039484",
+      "name": "Пицца Том ям кусок 112г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "low",
+        "base",
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "pz-tomyam"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78039484"
+      ],
+      "qrIds": [
+        "qr:pick:78039484"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039484"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "skuId": "sku:78039674",
+      "plu": "78039674",
+      "name": "МЛ Сет №2 922г",
+      "inWorkbook": true,
+      "inPickList": true,
+      "inSandwichProgram": false,
+      "assortmentGuideTiers": [
+        "high"
+      ],
+      "technicalCardAvailable": false,
+      "legacyRecipeIds": [
+        "set-2"
+      ],
+      "productionRecipeAvailable": false,
+      "recipeStatus": "CANDIDATE_MATCH",
+      "photoIds": [
+        "photo:pick:78039674"
+      ],
+      "qrIds": [
+        "qr:pick:78039674"
+      ],
+      "verifiedQrIds": [
+        "qr:pick:78039674"
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    }
+  ]
+}

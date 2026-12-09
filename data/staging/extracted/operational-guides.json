@@ -1,0 +1,653 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "records": [
+    {
+      "id": "guide:printer-support",
+      "title": "Создание заявок на термопринтер",
+      "category": "EQUIPMENT_SUPPORT",
+      "purpose": "Историческая инструкция по заявке для неисправного принтера этикеток.",
+      "scope": "Описанный стационарный термопринтер и существующий интерфейс поддержки.",
+      "source": {
+        "sourceId": "src:f8717bcc8aaea42f",
+        "filename": "Инструкция создание заявок на принтер.pdf",
+        "path": "SELECT_missing_sources/sources/Инструкция создание заявок на принтер.pdf",
+        "sha256": "f8717bcc8aaea42f912099123ab69a728ad168855298597a800f7c87a05f382b"
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "availability": "PRIVATE_REFERENCE_ONLY",
+      "steps": [
+        {
+          "order": 1,
+          "text": "В разделе поддержки для мобильного/лейбл-принтера выберите тему неисправности.",
+          "locator": {
+            "sourceId": "src:f8717bcc8aaea42f",
+            "filename": "Инструкция создание заявок на принтер.pdf",
+            "page": 1,
+            "section": "1"
+          }
+        },
+        {
+          "order": 2,
+          "text": "Для случая «Не печатает принтер» укажите вид «Стационарный термопринтер» и тип «Много Лосося».",
+          "locator": {
+            "sourceId": "src:f8717bcc8aaea42f",
+            "filename": "Инструкция создание заявок на принтер.pdf",
+            "page": 1,
+            "section": "2"
+          }
+        },
+        {
+          "order": 3,
+          "text": "Для случая «Зависает принтер» укажите те же вид и тип оборудования.",
+          "locator": {
+            "sourceId": "src:f8717bcc8aaea42f",
+            "filename": "Инструкция создание заявок на принтер.pdf",
+            "page": 1,
+            "section": "3"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "text": "Для других неисправностей заявки создаются аналогично.",
+          "locator": {
+            "sourceId": "src:f8717bcc8aaea42f",
+            "filename": "Инструкция создание заявок на принтер.pdf",
+            "page": 1,
+            "section": "Важно"
+          }
+        }
+      ],
+      "issuer": "SELECT",
+      "documentRevision": null,
+      "effectivePeriod": null,
+      "additionalSource": [
+        {
+          "sourceId": "src:f02b54256de552d6",
+          "filename": "Пик лист КОК.pdf",
+          "page": 7,
+          "section": "Повтор инструкции"
+        }
+      ],
+      "officialLinks": [
+        {
+          "url": "https://support.x5.ru/create-appeal/1147/form",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:f8717bcc8aaea42f",
+            "filename": "Инструкция создание заявок на принтер.pdf",
+            "page": 1,
+            "section": "PDF link annotation",
+            "annotation": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "guide:label-printing",
+      "title": "Печать этикеток для продукции",
+      "category": "LABEL_REFERENCE",
+      "purpose": "Памятка по установке ленты и формированию этикетки через существующий интерфейс.",
+      "scope": "Чековый принтер и авторизованный процесс UNO, Много лосося.",
+      "source": {
+        "sourceId": "src:f02b54256de552d6",
+        "filename": "Пик лист КОК.pdf",
+        "path": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "sha256": "f02b54256de552d66dc1d18ab54103c83824bd7af8bed7cf02213514e4af33e2"
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "availability": "PRIVATE_REFERENCE_ONLY",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Зажмите две зелёные кнопки по бокам принтера.",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "1. Открыть крышку чекового принтера"
+          }
+        },
+        {
+          "order": 2,
+          "text": "Раздвиньте крепление, вставьте лентой вверх, закройте крышку и нажмите кнопку печати для проверки.",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "2. Вставьте чековую ленту"
+          }
+        },
+        {
+          "order": 3,
+          "text": "В UNO последовательно откройте «Все процессы», «Производство», «Много лосося».",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "3. Печать этикетки, 1–4"
+          }
+        },
+        {
+          "order": 4,
+          "text": "Отсканируйте оригинальный QR или введите PLU и количество изготовленной продукции.",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "3. Печать этикетки, 5–6"
+          }
+        },
+        {
+          "order": 5,
+          "text": "Укажите время приготовления в строке «Дата производства» и время выноса в зал.",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "3. Печать этикетки, 7–8"
+          }
+        },
+        {
+          "order": 6,
+          "text": "Сохраните и наклейте этикетку на упаковку по стандарту.",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "3. Печать этикетки, 9–10"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "text": "В памятке указан доступ с учётной записи ЛТЗ/МК.",
+          "locator": {
+            "sourceId": "src:f02b54256de552d6",
+            "filename": "Пик лист КОК.pdf",
+            "page": 6,
+            "section": "Печать этикетки, 1"
+          }
+        }
+      ],
+      "issuer": "Перекрёсток | X5Group",
+      "documentRevision": null,
+      "effectivePeriod": null,
+      "officialLinks": []
+    },
+    {
+      "id": "guide:order-receipt",
+      "title": "Как создать чек по заказу",
+      "category": "CONTRACTOR_REFERENCE",
+      "purpose": "Справочная инструкция для исполнителей по получению и передаче чека.",
+      "scope": "Рокет Ворк и «Мой налог» по описанному в документе процессу.",
+      "source": {
+        "sourceId": "src:b4fabde04f8249c0",
+        "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+        "path": "SELECT_missing_sources/sources/Как_создать_чек_по_заказу_инструкция_.pdf",
+        "sha256": "b4fabde04f8249c0b8921bf457a72b49d82f17dd2d7069e375f134395d84c4d0"
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "availability": "PRIVATE_REFERENCE_ONLY",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Откройте принятый заказ после перехода в статус «Нужен чек».",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 2,
+            "section": "Когда нужен чек"
+          }
+        },
+        {
+          "order": 2,
+          "text": "Нажмите «Создать чек» и выберите автоматический или ручной способ.",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 3,
+            "section": "Шаг 1"
+          }
+        },
+        {
+          "order": 3,
+          "text": "Завершите подтверждение в официальном интерфейсе «Мой налог» и дождитесь создания чека.",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 4,
+            "section": "Способ А"
+          }
+        },
+        {
+          "order": 4,
+          "text": "Скопируйте поля из официального окна заказа. В «Мой налог» выберите «Продажа» и получателя «Юридическому лицу или ИП», затем сверьте сведения и выдайте чек.",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 5,
+            "section": "Способ Б, создание"
+          }
+        },
+        {
+          "order": 5,
+          "text": "В официальном интерфейсе скопируйте ссылку на выданный чек, вернитесь в Рокет Ворк и отправьте ссылку на проверку.",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 6,
+            "section": "Способ Б, отправка"
+          }
+        },
+        {
+          "order": 6,
+          "text": "Просмотрите статус заказа или раздел «Документы». При отклонении исправьте причину, указанную в заказе, либо обратитесь в поддержку.",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 7,
+            "section": "Что дальше"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "text": "Создание второго чека для уже отправленного заказа может продублировать доход.",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 7,
+            "section": "FAQ"
+          }
+        }
+      ],
+      "issueMonth": "2026-10",
+      "issuer": null,
+      "documentRevision": null,
+      "effectivePeriod": null,
+      "officialLinks": [
+        {
+          "hostText": "lknpd.nalog.ru",
+          "accessStatus": "DOMAIN_ONLY_FROM_GUIDE",
+          "locator": {
+            "sourceId": "src:b4fabde04f8249c0",
+            "filename": "Как_создать_чек_по_заказу_инструкция_.pdf",
+            "page": 6,
+            "section": "Способ Б"
+          }
+        }
+      ],
+      "redaction": "Example account, receipt and transaction values are omitted. Source screenshots are excluded from exports."
+    },
+    {
+      "id": "guide:sandwich-preparation-and-display",
+      "title": "Приготовление сэндвичей в КОК",
+      "category": "KITCHEN_WORKFLOW",
+      "purpose": "Адресная замена четырёх позиций и порядок приготовления, упаковки и выкладки.",
+      "scope": "Адресная программа из 21 магазина, указанная на слайде 2.",
+      "source": {
+        "sourceId": "src:0c7837313f937286",
+        "filename": "Мануал сэндвичи в КОК.pdf",
+        "path": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+        "sha256": "0c7837313f937286029903c960e2e7da62e970ec20062004cbcf62559fa17627"
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "availability": "PRIVATE_REFERENCE_ONLY",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Используйте бумажные треугольники при выкладке в кондитерской витрине и подаче гостю.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "Выкладка в кафе и подача гостю"
+          }
+        },
+        {
+          "order": 2,
+          "text": "Сначала приготовьте всю партию и нарежьте сэндвичи. Затем замените перчатки и упакуйте партию в треугольники.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Общая информация, порядок действий"
+          }
+        },
+        {
+          "order": 3,
+          "text": "При трёх сотрудниках шаурмист сначала готовит сэндвичи, затем шаурму и бургеры при наличии.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Общая информация, 3"
+          }
+        },
+        {
+          "order": 4,
+          "text": "При двух сотрудниках пиццер-шаурмист сначала накрывает витрину пиццы, затем сэндвичи не позднее 10:00, затем шаурму и бургеры при наличии.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Общая информация, 3"
+          }
+        },
+        {
+          "order": 5,
+          "text": "Подготовьте соусы Альфредо и Майонезный для шапок заранее и возьмите полочные ингредиенты с вечера исходя из планируемых продаж.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Важно — заготовки"
+          }
+        },
+        {
+          "order": 6,
+          "text": "Для ингредиентов с полки предусмотрено отражение в РХ по отдельной инструкции.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Важно — полочные ингредиенты"
+          }
+        },
+        {
+          "order": 7,
+          "text": "Распечатайте и передайте поварам графические памятки. На странице показана сборка с тунцом и индейкой.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 4,
+            "section": "Важно — памятки"
+          }
+        },
+        {
+          "order": 8,
+          "text": "На странице показана сборка с курицей, пепперони и ветчиной и сборка с курицей и моцареллой.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 5,
+            "section": "Важно — памятки"
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "text": "Памятка запрещает обжаривание сэндвичей в гриле.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "Выкладка в кафе и подача гостю"
+          }
+        },
+        {
+          "text": "В памятке предусмотрена многослойная обмотка стеклянных банок с горчицей плёнкой.",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Важно — стеклянные банки"
+          }
+        }
+      ],
+      "issuer": null,
+      "documentRevision": null,
+      "tentativeIntroDate": "2026-07-13",
+      "effectivePeriod": null,
+      "productionYieldObservations": [
+        {
+          "nameRaw": "Клаб сэндвич с тунцом и свежими огурцами",
+          "massKind": "ASSEMBLY_YIELD",
+          "grams": 208,
+          "rawValue": "Выход: 208 г",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 4,
+            "section": "Памятка по приготовлению"
+          }
+        },
+        {
+          "nameRaw": "Клаб сэндвич с индейкой и томатами",
+          "massKind": "ASSEMBLY_YIELD",
+          "grams": 220,
+          "rawValue": "Выход: 220 г",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 4,
+            "section": "Памятка по приготовлению"
+          }
+        },
+        {
+          "nameRaw": "Клаб сэндвич с курицей, пепперони и ветчиной",
+          "massKind": "ASSEMBLY_YIELD",
+          "grams": 240,
+          "rawValue": "Выход: 240 г",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 5,
+            "section": "Памятка по приготовлению"
+          }
+        },
+        {
+          "nameRaw": "Клаб сэндвич с курицей и моцареллой",
+          "massKind": "ASSEMBLY_YIELD",
+          "grams": 230,
+          "rawValue": "Выход: 230 г",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 5,
+            "section": "Памятка по приготовлению"
+          }
+        }
+      ],
+      "openedIngredientObservations": [
+        {
+          "nameRaw": "Горчица Французская Маркет, Натурово Зернистая (вскрытая)",
+          "conditionRaw": "+2°C +6°C",
+          "durationRaw": "7 суток",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Сроки годности вскрытых ингредиентов с полки",
+            "row": 1
+          }
+        },
+        {
+          "nameRaw": "Ветчина/Колбаса из мяса индейки Индилайт (вскрытая)",
+          "conditionRaw": "+2°C +6°C",
+          "durationRaw": "5 суток",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Сроки годности вскрытых ингредиентов с полки",
+            "row": 2
+          }
+        },
+        {
+          "nameRaw": "Тунец консервированный (вскрытый)",
+          "conditionRaw": "+2°C +6°C",
+          "durationRaw": "24 часа",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Сроки годности вскрытых ингредиентов с полки",
+            "row": 3
+          }
+        },
+        {
+          "nameRaw": "Хлеб тостовый (вскрытый)",
+          "conditionRaw": "+2°C +25°C",
+          "durationRaw": "72 часа",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "Сроки годности вскрытых ингредиентов с полки",
+            "row": 4
+          }
+        }
+      ],
+      "officialLinks": [
+        {
+          "url": "https://infocenter.x5.ru/bucket/media/files/260724/ÐıÐ»Ð°Ð±_Ñ†Ñ“Ð½Ð´Ð²Ð¸Ñ⁄_Ñ†_Ñ‡Ñ…Ð½ÑƒÐ¾Ð¼_Ð¸_Ñ†Ð²ÐµÐ¶Ð¸Ð¼Ð¸_Ð¾Ð³Ñ…Ñ•ÑƒÐ°Ð¼Ð¸_208Ð³.xlsx",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "PDF link annotation",
+            "annotation": 1
+          }
+        },
+        {
+          "url": "https://infocenter.x5.ru/bucket/media/files/814933/ÐıÐ»Ð°Ð±_Ñ†Ñ“Ð½Ð´Ð²Ð¸Ñ⁄_Ñ†_ÐºÑ…Ñ•Ð¸ÑƒÐµÐ¹_Ð¿ÐµÐ¿Ð¿ÐµÑ•Ð¾Ð½Ð¸_Ð¸_Ð²ÐµÑ‡Ñ⁄Ð¸Ð½Ð¾Ð¹_240Ð³.xlsx",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "PDF link annotation",
+            "annotation": 2
+          }
+        },
+        {
+          "url": "https://infocenter.x5.ru/bucket/media/files/743181/ÐıÐ»Ð°Ð±_Ñ†Ñ“Ð½Ð´Ð²Ð¸Ñ⁄_Ñ†_ÐºÑ…Ñ•Ð¸ÑƒÐµÐ¹_Ð¸_Ð¼Ð¾ÑƒÐ°Ñ•ÐµÐ»Ð»Ð¾Ð¹_230Ð³.xlsx",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "PDF link annotation",
+            "annotation": 3
+          }
+        },
+        {
+          "url": "https://infocenter.x5.ru/bucket/media/files/029365/ÐıÐ»Ð°Ð±_Ñ†Ñ“Ð½Ð´Ð²Ð¸Ñ⁄_Ñ†_Ð¸Ð½Ð´ÐµÐ¹ÐºÐ¾Ð¹_Ð¸_Ñ‡Ð¾Ð¼Ð°Ñ‡Ð°Ð¼Ð¸_220Ð³.xlsx",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "PDF link annotation",
+            "annotation": 4
+          }
+        },
+        {
+          "url": "https://infocenter.x5.ru/perekrestok/base/categories/759/articles/2573",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "PDF link annotation",
+            "annotation": 5
+          }
+        },
+        {
+          "url": "https://infocenter.x5.ru/perekrestok/base/categories/759/articles/2573",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "PDF link annotation",
+            "annotation": 1
+          }
+        },
+        {
+          "url": "https://infocenter.x5.ru/bucket/media/files/157435/Ñ†Ð¿ÐµÑƒÐ¸Ñ—Ð¸ÐºÐ°ÑƒÐ¸Ñ‘_Ð¿Ñ•Ð¾Ð´Ñ…ÐºÑ‡Ñ‰_Ñ†_Ð¿Ð¾Ð»ÐºÐ¸_Ñ†Ñ“Ð½Ð´Ð²Ð¸Ñ⁄Ð¸_Ð²_ÐıÐžÐı.pdf",
+          "queryOrFragmentOmitted": false,
+          "accessStatus": "REFERENCE_ONLY_NOT_OPENED",
+          "locator": {
+            "sourceId": "src:0c7837313f937286",
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 3,
+            "section": "PDF link annotation",
+            "annotation": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "guide:shawarma-preparation-reference",
+      "title": "Памятка по приготовлению шаурмы-шавермы",
+      "category": "PREPARATION_REFERENCE",
+      "purpose": "Иллюстрированная памятка по сборке четырёх вариантов.",
+      "scope": "Четыре совместно названных варианта Шаурма/шаверма без конкретных PLU.",
+      "source": {
+        "sourceId": "src:160f923674dc2629",
+        "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+        "path": "SELECT_missing_sources/sources/Памятка по приготовлению шаурмы-шавермы.pdf",
+        "sha256": "160f923674dc2629fbd4feecfd9e3d34f78b55851aae832d3d95f3061663e2d5"
+      },
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+      "availability": "PRIVATE_REFERENCE_ONLY",
+      "steps": [
+        {
+          "order": 1,
+          "text": "В памятке показаны состав, порядок сборки и упаковка базовых вариантов.",
+          "locator": {
+            "sourceId": "src:160f923674dc2629",
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 1,
+            "section": "Технология приготовления — курица и мини"
+          }
+        },
+        {
+          "order": 2,
+          "text": "В памятке показаны состав, сборка и упаковка вариантов 216 г.",
+          "locator": {
+            "sourceId": "src:160f923674dc2629",
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 2,
+            "section": "Технология приготовления — острая и сырная"
+          }
+        }
+      ],
+      "warnings": [],
+      "issuer": null,
+      "documentRevision": null,
+      "effectivePeriod": null,
+      "officialLinks": [],
+      "observedGrill": {
+        "temperatureRaw": "200°C",
+        "durationRaw": "15 секунд с каждой стороны",
+        "locators": [
+          {
+            "sourceId": "src:160f923674dc2629",
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 1,
+            "section": "Технология приготовления"
+          },
+          {
+            "sourceId": "src:160f923674dc2629",
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 2,
+            "section": "Технология приготовления"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3411 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "records": [
+    {
+      "id": "sku:4130566",
+      "plu": "4130566",
+      "name": "СП WIKE Соус соевый",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "СП WIKE Соус соевый",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 56,
+            "range": "A56:H56"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:4130670",
+      "plu": "4130670",
+      "name": "СП WIKE  Имбирь маринованный",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "СП WIKE  Имбирь маринованный",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 57,
+            "range": "A57:H57"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037889",
+      "plu": "78037889",
+      "name": "Пицца BBQ 980г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца BBQ 980г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 5,
+            "range": "A5:H5"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца BBQ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              166.34,
+              474.27,
+              278.75,
+              611.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              166.34,
+              511.27
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "980г",
+        "normalizedValue": 980,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037890",
+      "plu": "78037890",
+      "name": "Пицца BBQ кусок 120г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца BBQ кусок 120г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 4,
+            "range": "A4:H4"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца BBQ кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              166.34,
+              612.27,
+              278.9,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              166.34,
+              649.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "120г",
+        "normalizedValue": 120,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037891",
+      "plu": "78037891",
+      "name": "Пицца АЛЬФРЕДО 880г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца АЛЬФРЕДО 880г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 3,
+            "range": "A3:H3"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца АЛЬФРЕДО",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              438.94,
+              477.27,
+              551.8,
+              611.522
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              438.94,
+              511.27
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "880г",
+        "normalizedValue": 880,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037892",
+      "plu": "78037892",
+      "name": "Пицца АЛЬФРЕДО кусок 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца АЛЬФРЕДО кусок 110г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 2,
+            "range": "A2:H2"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца АЛЬФРЕДО кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              438.1,
+              615.27,
+              551.95,
+              754.017
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              438.1,
+              661.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "110г",
+        "normalizedValue": 110,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037893",
+      "plu": "78037893",
+      "name": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца ВЕТЧИНА-ГРИБЫ 950г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 9,
+            "range": "A9:H9"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ВЕТЧИНА-ГРИБЫ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              45.6,
+              475.02,
+              164.1,
+              611.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              45.6,
+              523.27
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "950г",
+        "normalizedValue": 950,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037894",
+      "plu": "78037894",
+      "name": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца ВЕТЧИНА-ГРИБЫ кусок 115г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 8,
+            "range": "A8:H8"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ВЕТЧИНА-ГРИБЫ кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              40.15,
+              613.02,
+              164.1,
+              754.021
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              45.36,
+              661.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "115г",
+        "normalizedValue": 115,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037897",
+      "plu": "78037897",
+      "name": "Пицца МАРГАРИТА 815г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца МАРГАРИТА 815г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 7,
+            "range": "A7:H7"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца МАРГАРИТА",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              300.53,
+              613.77,
+              431.85,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              300.53,
+              652.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "815г",
+        "normalizedValue": 815,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037898",
+      "plu": "78037898",
+      "name": "Пицца МАРГАРИТА кусок 100г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца МАРГАРИТА кусок 100г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 6,
+            "range": "A6:H6"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца МАРГАРИТА кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              298.82,
+              62.457,
+              432.0,
+              198.953
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              300.05,
+              112.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "100г",
+        "normalizedValue": 100,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037899",
+      "plu": "78037899",
+      "name": "Пицца МЯСНАЯ 910г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца МЯСНАЯ 910г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 13,
+            "range": "A13:H13"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца МЯСНАЯ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              166.34,
+              613.77,
+              279.5,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              166.34,
+              652.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "910г",
+        "normalizedValue": 910,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037900",
+      "plu": "78037900",
+      "name": "Пицца МЯСНАЯ кусок 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца МЯСНАЯ кусок 110г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 12,
+            "range": "A12:H12"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца МЯСНАЯ кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              166.34,
+              62.457,
+              279.65,
+              198.96
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              166.34,
+              112.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "110г",
+        "normalizedValue": 110,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037901",
+      "plu": "78037901",
+      "name": "Пицца ПЕППЕРОНИ 920г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца ПЕППЕРОНИ 920г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 11,
+            "range": "A11:H11"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ПЕППЕРОНИ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              46.68,
+              616.97,
+              163.9,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              46.68,
+              652.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "920г",
+        "normalizedValue": 920,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037902",
+      "plu": "78037902",
+      "name": "Пицца ПЕППЕРОНИ кусок 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца ПЕППЕРОНИ кусок 110г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 10,
+            "range": "A10:H10"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ПЕППЕРОНИ кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              45.6,
+              65.657,
+              163.9,
+              198.96
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              45.6,
+              112.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "110г",
+        "normalizedValue": 110,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037903",
+      "plu": "78037903",
+      "name": "Пицца ЧЕТЫРЕ СЫРА 835г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца ЧЕТЫРЕ СЫРА 835г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 15,
+            "range": "A15:H15"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ЧЕТЫРЕ СЫРА",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              437.74,
+              615.27,
+              553.3,
+              754.021
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              437.74,
+              664.3
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "835г",
+        "normalizedValue": 835,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037904",
+      "plu": "78037904",
+      "name": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца ЧЕТЫРЕ СЫРА кусок 100г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 14,
+            "range": "A14:H14"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ЧЕТЫРЕ СЫРА кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              437.74,
+              63.957,
+              553.45,
+              198.96
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              437.74,
+              112.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "100г",
+        "normalizedValue": 100,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037927",
+      "plu": "78037927",
+      "name": "Шаверма мини 170г",
+      "identityType": "SHAVERMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Шаверма мини 170г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 16,
+            "range": "A16:H16"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаверма мини 170г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              434.35,
+              617.77,
+              552.82,
+              753.978
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              434.35,
+              654.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "170г",
+        "normalizedValue": 170,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037928",
+      "plu": "78037928",
+      "name": "Шаурма мини 170г",
+      "identityType": "SHAWARMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Шаурма мини 170г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 18,
+            "range": "A18:H18"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаурма мини 170г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              296.45,
+              338.07,
+              411.75,
+              471.22
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              296.45,
+              375.41
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "170г",
+        "normalizedValue": 170,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037929",
+      "plu": "78037929",
+      "name": "Шаверма 220г",
+      "identityType": "SHAVERMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Шаверма 220г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 17,
+            "range": "A17:H17"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаверма 220г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              304.49,
+              616.27,
+              428.7,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              304.49,
+              654.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "220г",
+        "normalizedValue": 220,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037930",
+      "plu": "78037930",
+      "name": "Шаурма 220г",
+      "identityType": "SHAWARMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Шаурма 220г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 19,
+            "range": "A19:H19"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаурма 220г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              296.45,
+              481.47,
+              410.6,
+              614.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              296.45,
+              516.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "220г",
+        "normalizedValue": 220,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037933",
+      "plu": "78037933",
+      "name": "Бургер гриль с сыром 200г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Бургер гриль с сыром 200г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 20,
+            "range": "A20:H20"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Бургер гриль с сыром",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              41.88,
+              619.47,
+              157.32,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              41.88,
+              666.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "200г",
+        "normalizedValue": 200,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037934",
+      "plu": "78037934",
+      "name": "Чикенбургер с хрустящим беконом 160г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Чикенбургер с хрустящим беконом 160г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 21,
+            "range": "A21:H21"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Чикенбургер с хрустящим беконом",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              169.7,
+              616.27,
+              291.35,
+              754.016
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              169.7,
+              666.82
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "160г",
+        "normalizedValue": 160,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037976",
+      "plu": "78037976",
+      "name": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Гунканы с сурими 5шт. ОСТРОЕ! 155г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 25,
+            "range": "A25:H25"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Гунканы с сурими",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              309.89,
+              205.81,
+              425.25,
+              338.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              309.89,
+              256.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "155г",
+        "normalizedValue": 155,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037977",
+      "plu": "78037977",
+      "name": "Лава ролл с креветкой ванамей очищенной вареной 250г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Лава ролл с креветкой ванамей очищенной вареной 250г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 34,
+            "range": "A34:H34"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Лава ролл с креветкой",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              310.49,
+              340.77,
+              425.8,
+              473.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              310.49,
+              379.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "250г",
+        "normalizedValue": 250,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037978",
+      "plu": "78037978",
+      "name": "Лава ролл с филе форели слабосоленым 250г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Лава ролл с филе форели слабосоленым 250г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 40,
+            "range": "A40:H40"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Лава ролл с филе форели",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              436.27,
+              342.27,
+              557.35,
+              473.025
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              436.27,
+              379.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "250г",
+        "normalizedValue": 250,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037979",
+      "plu": "78037979",
+      "name": "Мини ролл с филе форели",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "PICK_LIST",
+          "rawName": "Мини ролл с филе форели",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              174.26,
+              621.77,
+              299.75,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              174.26,
+              660.22
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78037980",
+      "plu": "78037980",
+      "name": "Мини ролл с огурцом 110г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Мини ролл с огурцом 110г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 22,
+            "range": "A22:H22"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Мини ролл с огурцом",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              45.12,
+              624.97,
+              163.1,
+              754.016
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              45.12,
+              660.22
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "110г",
+        "normalizedValue": 110,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038009",
+      "plu": "78038009",
+      "name": "Ролл Филадельфия",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Филадельфия",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              434.13,
+              623.27,
+              557.35,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              435.07,
+              660.22
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038010",
+      "plu": "78038010",
+      "name": "Ролл Филадельфия Лайт 185г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Филадельфия Лайт 185г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 38,
+            "range": "A38:H38"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Филадельфия Лайт",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              306.7,
+              621.77,
+              425.8,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              310.13,
+              672.22
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "185г",
+        "normalizedValue": 185,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038011",
+      "plu": "78038011",
+      "name": "Ролл Снежная Калифорния 190г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Снежная Калифорния 190г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 36,
+            "range": "A36:H36"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Снежная Калифорния",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              433.77,
+              491.77,
+              555.85,
+              619.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              437.86,
+              537.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "190г",
+        "normalizedValue": 190,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038012",
+      "plu": "78038012",
+      "name": "Ролл Дракон",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Дракон",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              174.74,
+              340.77,
+              299.75,
+              473.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              174.74,
+              379.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038015",
+      "plu": "78038015",
+      "name": "Ролл Дракон Лайт 190г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Дракон Лайт 190г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 37,
+            "range": "A37:H37"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Дракон Лайт",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              46.08,
+              343.97,
+              163.1,
+              473.017
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              46.08,
+              379.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "190г",
+        "normalizedValue": 190,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038016",
+      "plu": "78038016",
+      "name": "Ролл с креветкой ванамей очищенной вареной и соусом манго 212г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл с креветкой ванамей очищенной вареной и соусом манго 212г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 35,
+            "range": "A35:H35"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл с креветкой и соусом манго",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              174.5,
+              488.77,
+              299.0,
+              619.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              174.5,
+              537.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "212г",
+        "normalizedValue": 212,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038017",
+      "plu": "78038017",
+      "name": "Ролл запеченный с огурцом 250г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл запеченный с огурцом 250г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 29,
+            "range": "A29:H29"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл запеченный с огурцом",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              45.6,
+              208.02,
+              163.55,
+              338.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              46.44,
+              256.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "250г",
+        "normalizedValue": 250,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038018",
+      "plu": "78038018",
+      "name": "Ролл Калифорния запеченный 246г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Калифорния запеченный 246г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 32,
+            "range": "A32:H32"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Калифорния запеченный",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              174.5,
+              207.27,
+              299.0,
+              338.521
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              174.5,
+              256.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "246г",
+        "normalizedValue": 246,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038019",
+      "plu": "78038019",
+      "name": "Ролл с филе форели слабосоленым и соусом манго 194г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл с филе форели слабосоленым и соусом манго 194г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 41,
+            "range": "A41:H41"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл с филе форели и соусом манго",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              305.95,
+              490.27,
+              434.3,
+              619.519
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              310.13,
+              537.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "194г",
+        "normalizedValue": 194,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038020",
+      "plu": "78038020",
+      "name": "Ролл Сяке Маки 155г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Сяке Маки 155г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 33,
+            "range": "A33:H33"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Сяке Маки",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              43.5,
+              489.52,
+              163.55,
+              619.17
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              44.76,
+              525.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "155г",
+        "normalizedValue": 155,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038047",
+      "plu": "78038047",
+      "name": "Ролл ОКИНАВА 170г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл ОКИНАВА 170г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 31,
+            "range": "A31:H31"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл ОКИНАВА",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              432.27,
+              208.57,
+              556.7,
+              338.521
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              435.67,
+              244.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "170г",
+        "normalizedValue": 170,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038048",
+      "plu": "78038048",
+      "name": "Ролл Осака 200г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Осака 200г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 30,
+            "range": "A30:H30"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Осака",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              39.0,
+              74.27,
+              163.3,
+              203.516
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              44.52,
+              121.7
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "200г",
+        "normalizedValue": 200,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038051",
+      "plu": "78038051",
+      "name": "Ролл Самурай 190г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл Самурай 190г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 28,
+            "range": "A28:H28"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл Самурай",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              174.62,
+              71.828,
+              299.5,
+              203.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              174.62,
+              121.7
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "190г",
+        "normalizedValue": 190,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038075",
+      "plu": "78038075",
+      "name": "Онигири с креветкой ванамей очищенной вареной и сурими спайс 100г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Онигири с креветкой ванамей очищенной вареной и сурими спайс 100г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 23,
+            "range": "A23:H23"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Онигири с креветкой и сурими спайс",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              165.62,
+              195.82,
+              284.7,
+              318.82
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              165.62,
+              241.37
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "100г",
+        "normalizedValue": 100,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038076",
+      "plu": "78038076",
+      "name": "Онигири с филе форели слабосоленым спайс 100г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Онигири с филе форели слабосоленым спайс 100г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 24,
+            "range": "A24:H24"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Онигири с филе форели спайс",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              300.29,
+              196.32,
+              422.03,
+              318.821
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              300.29,
+              241.37
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "100г",
+        "normalizedValue": 100,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038077",
+      "plu": "78038077",
+      "name": "Япо буррито сурими 200г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Япо буррито сурими 200г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 27,
+            "range": "A27:H27"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Япо-буррито сурими",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              40.68,
+              197.67,
+              152.475,
+              318.82
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              40.68,
+              241.37
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "200г",
+        "normalizedValue": 200,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038078",
+      "plu": "78038078",
+      "name": "Сет Ролл Филадельфия и Ролл Снежная Калифорния 215г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет Ролл Филадельфия и Ролл Снежная Калифорния 215г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 45,
+            "range": "A45:H45"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет Ролл Филадельфия и Ролл Снежная Калифорния",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              309.29,
+              499.22,
+              423.63,
+              628.468
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              309.29,
+              546.67
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "215г",
+        "normalizedValue": 215,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038079",
+      "plu": "78038079",
+      "name": "Сет Ролл филадельфия лайт и Ролл снежная калифорния 200г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет Ролл филадельфия лайт и Ролл снежная калифорния 200г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 39,
+            "range": "A39:H39"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет Ролл Филадельфия лайт и Ролл снежная калифорния",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              173.66,
+              499.22,
+              298.25,
+              628.47
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              173.66,
+              546.67
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "200г",
+        "normalizedValue": 200,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038080",
+      "plu": "78038080",
+      "name": "Сет НА ДВОИХ 515г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет НА ДВОИХ 515г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 50,
+            "range": "A50:H50"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет НА ДВОИХ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              435.07,
+              632.22,
+              553.62,
+              755.519
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              435.07,
+              661.78
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "515г",
+        "normalizedValue": 515,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038081",
+      "plu": "78038081",
+      "name": "Сет №1 610г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет №1 610г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 49,
+            "range": "A49:H49"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет №1",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              45.96,
+              633.82,
+              159.5,
+              755.517
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              45.96,
+              661.78
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "610г",
+        "normalizedValue": 610,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038082",
+      "plu": "78038082",
+      "name": "Сет СУМО 365г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет СУМО 365г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 46,
+            "range": "A46:H46"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет СУМО",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              309.05,
+              630.72,
+              421.4,
+              755.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              309.05,
+              661.78
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "365г",
+        "normalizedValue": 365,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038123",
+      "plu": "78038123",
+      "name": "Сет Мини ролл с огурцом и мини ролл с филе форели слабосоленым 122г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет Мини ролл с огурцом и мини ролл с филе форели слабосоленым 122г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 26,
+            "range": "A26:H26"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет Мини с огурцом и Мини с филе форели",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              46.44,
+              498.47,
+              163.55,
+              628.47
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              46.44,
+              546.67
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "122г",
+        "normalizedValue": 122,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038129",
+      "plu": "78038129",
+      "name": "Сет Лайт 195г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет Лайт 195г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 42,
+            "range": "A42:H42"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет Лайт",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              46.2,
+              374.77,
+              158.27,
+              493.97
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              46.2,
+              400.13
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "195г",
+        "normalizedValue": 195,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038131",
+      "plu": "78038131",
+      "name": "Сет Премиум 810г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет Премиум 810г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 51,
+            "range": "A51:H51"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет Премиум",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              171.14,
+              370.97,
+              279.72,
+              493.97
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              171.14,
+              400.13
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "810г",
+        "normalizedValue": 810,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038132",
+      "plu": "78038132",
+      "name": "Сет Фукуи 400г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сет Фукуи 400г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 47,
+            "range": "A47:H47"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет Фукуи",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              296.33,
+              373.52,
+              415.579,
+              493.968
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              296.33,
+              400.13
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "400г",
+        "normalizedValue": 400,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038274",
+      "plu": "78038274",
+      "name": "Клаб сэндвич с индейкой и томатами 110г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "SANDWICH_PROGRAM",
+          "rawName": "Клаб сэндвич с индейкой и томатами 110г",
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 1,
+            "section": "Вводимый ассортимент",
+            "row": 4
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": {
+        "raw": "110г",
+        "normalizedValue": 110,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038275",
+      "plu": "78038275",
+      "name": "Клаб сэндвич с курицей и моцареллой 115г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "SANDWICH_PROGRAM",
+          "rawName": "Клаб сэндвич с курицей и моцареллой 115г",
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 1,
+            "section": "Вводимый ассортимент",
+            "row": 3
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": {
+        "raw": "115г",
+        "normalizedValue": 115,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038276",
+      "plu": "78038276",
+      "name": "Клаб сэндвич с курицей, пепперони и ветчиной 120г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "SANDWICH_PROGRAM",
+          "rawName": "Клаб сэндвич с курицей, пепперони и ветчиной 120г",
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 1,
+            "section": "Вводимый ассортимент",
+            "row": 2
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": {
+        "raw": "120г",
+        "normalizedValue": 120,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038277",
+      "plu": "78038277",
+      "name": "Клаб сэндвич с тунцом и свежими огурцами 104г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "SANDWICH_PROGRAM",
+          "rawName": "Клаб сэндвич с тунцом и свежими огурцами 104г",
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Мануал сэндвичи в КОК.pdf",
+            "pageNumber": 1,
+            "section": "Вводимый ассортимент",
+            "row": 1
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": {
+        "raw": "104г",
+        "normalizedValue": 104,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038314",
+      "plu": "78038314",
+      "name": "Сырные палочки",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Сырные палочки",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 54,
+            "range": "A54:H54"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038426",
+      "plu": "78038426",
+      "name": "МЛ Наггетсы куриные жареные 100г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Наггетсы куриные жареные 100г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 52,
+            "range": "A52:H52"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": {
+        "raw": "100г",
+        "normalizedValue": 100,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038428",
+      "plu": "78038428",
+      "name": "МЛ Картофель фри 100г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Картофель фри 100г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 53,
+            "range": "A53:H53"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "SOURCE_SUPPORTED_MATCH",
+      "titleMassObservation": {
+        "raw": "100г",
+        "normalizedValue": 100,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038429",
+      "plu": "78038429",
+      "name": "МЛ К-пицца бургер 192г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ К-пицца бургер 192г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 58,
+            "range": "A58:H58"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "К-пицца бургер",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              42.84,
+              263.79,
+              159.603,
+              382.441
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              42.84,
+              301.61
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "192г",
+        "normalizedValue": 192,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038430",
+      "plu": "78038430",
+      "name": "МЛ К-пицца мясная гриль 192г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ К-пицца мясная гриль 192г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 59,
+            "range": "A59:H59"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "К-пицца мясная гриль",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              174.5,
+              266.21,
+              290.37,
+              382.44
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              174.5,
+              301.61
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "192г",
+        "normalizedValue": 192,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038431",
+      "plu": "78038431",
+      "name": "МЛ К-пицца пепперони барбекю",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ К-пицца пепперони барбекю",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 60,
+            "range": "A60:H60"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "К-пицца пепперони барбекю",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              308.21,
+              264.34,
+              421.9,
+              382.44
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              308.21,
+              301.61
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": null,
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78038514",
+      "plu": "78038514",
+      "name": "МЛ Боул рисом мяса кур.зап.соус.сп.230г",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Боул рисом мяса кур.зап.соус.сп.230г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 55,
+            "range": "A55:H55"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Боул с рисом из мяса курицы запеченной с соусом спайси",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              52.44,
+              64.97,
+              162.809,
+              185.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              52.44,
+              105.14
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "230г",
+        "normalizedValue": 230,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039344",
+      "plu": "78039344",
+      "name": "Ролл с креветкой спайси и соусом унаги 226 гр",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Ролл с креветкой спайси и соусом унаги 226 гр",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 61,
+            "range": "A61:H61"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Ролл с креветкой спайси и соусом унаги",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              429.77,
+              80.802,
+              553.98,
+              202.99
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              435.31,
+              121.7
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "226 гр",
+        "normalizedValue": 226,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039345",
+      "plu": "78039345",
+      "name": "Япо-буррито с креветкой спайси 208 гр",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Япо-буррито с креветкой спайси 208 гр",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 62,
+            "range": "A62:H62"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Япо-буррито с креветкой спайси",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              435.43,
+              194.82,
+              558.9,
+              318.819
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              435.43,
+              241.37
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "208 гр",
+        "normalizedValue": 208,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039346",
+      "plu": "78039346",
+      "name": "Фреш ролл с форелью спайси 230 гр",
+      "identityType": "SALES_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Фреш ролл с форелью спайси 230 гр",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 63,
+            "range": "A63:H63"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Фреш ролл с форелью спайси",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 4,
+            "cropRegionPoints": [
+              305.95,
+              80.775,
+              424.85,
+              203.065
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              309.05,
+              121.7
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "230 гр",
+        "normalizedValue": 230,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039348",
+      "plu": "78039348",
+      "name": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Пицца МЕКСИКАНСКАЯ 998г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 70,
+            "range": "A70:H70"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца МЕКСИКАНСКАЯ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              299.69,
+              477.27,
+              429.6,
+              611.52
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              299.69,
+              511.27
+            ]
+          }
+        },
+        {
+          "role": "TECHNICAL_CARD",
+          "rawName": "Пицца Мексиканская 998г",
+          "association": "SOURCE_SUPPORTED_MATCH",
+          "locator": {
+            "sourceId": "src:8553b36d8fc5f349",
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технологическая карта"
+          },
+          "basis": "Matching technical title, product form and weight; workbook/pick list verify the filename PLU."
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "998г",
+        "normalizedValue": 998,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039349",
+      "plu": "78039349",
+      "name": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Пицца МЕКСИКАНСКАЯ кусок 123г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 71,
+            "range": "A71:H71"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца МЕКСИКАНСКАЯ кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              299.81,
+              613.02,
+              430.5,
+              754.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              299.81,
+              661.3
+            ]
+          }
+        },
+        {
+          "role": "TECHNICAL_CARD",
+          "rawName": "МЛ Пицца Мексиканская кусок 123г",
+          "association": "SOURCE_SUPPORTED_MATCH",
+          "locator": {
+            "sourceId": "src:bf2a7db7f15131a9",
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технологическая карта"
+          },
+          "basis": "Matching technical title, product form and weight; workbook/pick list verify the filename PLU."
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "123г",
+        "normalizedValue": 123,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039432",
+      "plu": "78039432",
+      "name": "Пицца Том ям 900г",
+      "identityType": "WHOLE_PRODUCT",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца Том ям 900г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 65,
+            "range": "A65:H65"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ТОМ-ЯМ",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 1,
+            "cropRegionPoints": [
+              45.36,
+              349.23,
+              163.55,
+              472.02
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              45.36,
+              388.25
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "900г",
+        "normalizedValue": 900,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039478",
+      "plu": "78039478",
+      "name": "МЛ Шаурма сырная с чеддером 216г",
+      "identityType": "SHAWARMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Шаурма сырная с чеддером 216г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 69,
+            "range": "A69:H69"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаурма сырная с чеддером 216г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              169.34,
+              336.17,
+              292.068,
+              471.216
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              169.34,
+              387.41
+            ]
+          }
+        },
+        {
+          "role": "TECHNICAL_CARD",
+          "rawName": "МЛ Шаурма сырная с чеддером 216г",
+          "association": "EXACT_IDENTIFIER_MATCH",
+          "locator": {
+            "sourceId": "src:be75958d5a3038b0",
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технологическая карта"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "216г",
+        "normalizedValue": 216,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039479",
+      "plu": "78039479",
+      "name": "МЛ Шаурма острая с халапеньо 216г",
+      "identityType": "SHAWARMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Шаурма острая с халапеньо 216г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 68,
+            "range": "A68:H68"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаурма острая с халапеньо 216г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              41.28,
+              340.5,
+              159.8,
+              471.218
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              41.28,
+              387.41
+            ]
+          }
+        },
+        {
+          "role": "TECHNICAL_CARD",
+          "rawName": "МЛ Шаурма острая с халапеньо 216г",
+          "association": "EXACT_IDENTIFIER_MATCH",
+          "locator": {
+            "sourceId": "src:45fe5bc018888442",
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технологическая карта"
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "216г",
+        "normalizedValue": 216,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039480",
+      "plu": "78039480",
+      "name": "МЛ Шаверма сырная с чеддером 216г",
+      "identityType": "SHAVERMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Шаверма сырная с чеддером 216г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 67,
+            "range": "A67:H67"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаверма сырная с чеддером 216г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              168.74,
+              480.39,
+              292.2,
+              614.016
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              168.74,
+              528.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "216г",
+        "normalizedValue": 216,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039481",
+      "plu": "78039481",
+      "name": "МЛ Шаверма острая с халапеньо 216г",
+      "identityType": "SHAVERMA",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Шаверма острая с халапеньо 216г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 66,
+            "range": "A66:H66"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Шаверма острая с халапеньо 216г",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 3,
+            "cropRegionPoints": [
+              42.12,
+              484.74,
+              157.725,
+              614.018
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              42.12,
+              528.79
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "216г",
+        "normalizedValue": 216,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039484",
+      "plu": "78039484",
+      "name": "Пицца Том ям кусок 112г",
+      "identityType": "INDIVIDUAL_SALES_PORTION",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "Пицца Том ям кусок 112г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 64,
+            "range": "A64:H64"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Пицца ТОМ ЯМ кусок",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 2,
+            "cropRegionPoints": [
+              44.76,
+              483.12,
+              164.379,
+              608.43
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              44.76,
+              526.75
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "112г",
+        "normalizedValue": 112,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "sku:78039674",
+      "plu": "78039674",
+      "name": "МЛ Сет №2 922г",
+      "identityType": "SET",
+      "sources": [
+        {
+          "role": "EXCEL",
+          "rawName": "МЛ Сет №2 922г",
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "row": 48,
+            "range": "A48:H48"
+          }
+        },
+        {
+          "role": "PICK_LIST",
+          "rawName": "Сет №2",
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+            "pageNumber": 5,
+            "cropRegionPoints": [
+              173.66,
+              635.87,
+              299.939,
+              755.514
+            ],
+            "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+            "printedPluBaselinePoints": [
+              173.66,
+              661.78
+            ]
+          }
+        }
+      ],
+      "identifierVerification": "VERIFIED_SOURCE_IDENTIFIER",
+      "identityMatchStatus": "EXACT_IDENTIFIER_MATCH",
+      "titleMassObservation": {
+        "raw": "922г",
+        "normalizedValue": 922,
+        "unit": "g",
+        "field": "PRODUCT_TITLE_DECLARED_MASS"
+      },
+      "approvedSalesWeight": null,
+      "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    }
+  ]
+}

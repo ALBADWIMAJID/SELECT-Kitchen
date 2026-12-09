@@ -1,0 +1,13 @@
+# Development publication policy
+
+**DEVELOPMENT_ONLY · NOT_APPROVED_FOR_OPERATIONAL_USE.** The application accepts a single reviewed metadata fixture. The release grants no authority to cook, store, defrost, calculate, distribute internal materials or determine a store assortment.
+
+1. The private migrator verifies the original pilot against both the accepted Phase 02.1 fixture digest in code and its manifest. It validates product identities, recipe names, category/tab references and mapping dispositions against staging.
+2. The browser projection contains only a manifest, product ID/PLU/printed name/form/mapping status, recipe availability fixed to false, recipe index IDs/names/category/tab, category and tab labels, and two required empty operational arrays.
+3. Structural and relationship validation run before acceptance. The central policy compares the exact serialized release with a SHA-256 pin supplied by application code. An imported flag or self-declared hash has no authority. The catalog constructor, snapshot activation and snapshot restoration all use this policy. The 512 KiB browser import ceiling applies even when the response has no content-length header.
+4. Approval records distinguish source evidence from a documented authorization. The private critical-field contract requires the source/locator, applicable scope, revision and review state. An approval claim requires a documented decision covering that field, source, revision and scope. Phase 03 has no operational approver trust store or operational publisher.
+5. The local build permits application source and installed dependencies, disables public-directory copying and source maps, then audits the exact output file set and release hash. The audit checks original filenames, private evidence fields and historical step text. The development server uses an isolated root, filesystem limits and loopback binding. The production shell restricts scripts, styles and connections to the same origin. Rendering uses native text APIs.
+
+The historical sources, prices, sales-weight fields, quantities, ingredient uses, timing, temperatures, shelf rules, photos, QR payloads, store assignments, address-program lists and source documents remain private. Printed names may contain a source title weight. Search receives only the allowed metadata projection. Public mapping status describes evidence strength.
+
+The release digest identifies the reviewed local bytes. Operational use would require an authorized decision, verification of the decision’s authority and scope, and a separate release process. The five critical exclusions remain visible in the private conflict register under CF-01, CF-02, CF-03, CF-16 and CF-17.

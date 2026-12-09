@@ -1,0 +1,166 @@
+{
+  "phase": "03",
+  "asOf": "2026-12-09",
+  "technicalStatus": "COMPLETE",
+  "classification": "DEVELOPMENT_ONLY",
+  "operationalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "originalChecksumVerification": {
+    "originals": 14,
+    "priorReports": 15,
+    "matched": true
+  },
+  "migration": {
+    "sources": 14,
+    "pdfs": 12,
+    "pages": 31,
+    "worksheets": 2,
+    "products": 75,
+    "recipes": 99,
+    "routes": 105,
+    "observations": 3527,
+    "photos": 74,
+    "qrs": 66,
+    "mappings": 67,
+    "candidate": 55,
+    "ambiguous": 8,
+    "sourceSupported": 4,
+    "unmatchedProducts": 8,
+    "unmatchedRecipes": 45,
+    "materials": 121,
+    "ingredientUses": 357,
+    "setComponents": 32,
+    "conflicts": 23,
+    "critical": [
+      "CF-01",
+      "CF-02",
+      "CF-03",
+      "CF-16",
+      "CF-17"
+    ],
+    "batchTables": 18,
+    "storeRows": 398,
+    "shelfRules": 75,
+    "approvedValues": 0,
+    "instructions": 0
+  },
+  "archive": {
+    "path": "data/private/phase-03/archive.json",
+    "bytes": 4280104,
+    "sha256": "6387ecdc1f853359988b36b6d80dba6969863b2eae51f2bfd022d7b33ab68d1f"
+  },
+  "checks": {
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "deterministicMigration": "PASS",
+    "buildAudit": "PASS",
+    "packDryRun": "PASS"
+  },
+  "tests": {
+    "phase02": {
+      "passed": 24,
+      "failed": 0,
+      "skipped": 2
+    },
+    "vitest": {
+      "passed": 37,
+      "failed": 0,
+      "skipped": 0
+    },
+    "playwright": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "total": {
+      "passed": 71,
+      "failed": 0,
+      "skipped": 2
+    },
+    "skippedChecks": [
+      "V25 current store assignments",
+      "V26 operational approval"
+    ],
+    "viewportWidths": [
+      320,
+      360,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "browser": "Chromium 145.0.7632.6 (Playwright headless shell)",
+    "physicalDevicesTested": false,
+    "installedPwaTested": false
+  },
+  "searchBenchmark": {
+    "runtime": "v24.11.1",
+    "platform": "win32",
+    "records": 174,
+    "queries": 10,
+    "warmup": 1000,
+    "runs": 20000,
+    "results": 262000,
+    "totalMs": 420.03880000000004,
+    "p50Ms": 0.017899999999997362,
+    "p95Ms": 0.037399999999990996,
+    "maxMs": 0.5149000000000115
+  },
+  "build": {
+    "status": "PASS",
+    "bytes": 136049,
+    "files": [
+      {
+        "path": "dist/assets/index-CEA9m9hx.js",
+        "bytes": 103934,
+        "sha256": "8435ce2780165a47e66aef1b51593f6200680dc9eeeecc0673a4d45fafa7eb20"
+      },
+      {
+        "path": "dist/assets/index-Dqt9B6EN.css",
+        "bytes": 4413,
+        "sha256": "3a88df68bcca09f3b54406d676668ed5504d35bdbfacbfd55b4558e0cb30225b"
+      },
+      {
+        "path": "dist/assets/pilot-DvHmJuY3.json",
+        "bytes": 26754,
+        "sha256": "1ffd69d6ecc11f753815203d54a2fb0dc705c56a25588b08c1eadfee4a376214"
+      },
+      {
+        "path": "dist/index.html",
+        "bytes": 948,
+        "sha256": "0e31d94c8993ee08650505b8ea6d42e3e3cf6cb9e83d5b22166f5360582d3a99"
+      }
+    ],
+    "restrictedContentAudit": "PASS",
+    "warnings": [
+      "Two Zod optimizer annotation comments removed by Rollup"
+    ]
+  },
+  "screenshots": [
+    {
+      "path": "docs/phase-03/screenshots/product-1440.png",
+      "bytes": 48688,
+      "sha256": "7a26ca2a85b4019862510ed90d099c458b55739bf9cb5389b7707f391f184567"
+    },
+    {
+      "path": "docs/phase-03/screenshots/product-390.png",
+      "bytes": 32893,
+      "sha256": "f209f0d2430a5828b7297b9cfff4cb3456c6622a4215e5fec95be728256a3df9"
+    },
+    {
+      "path": "docs/phase-03/screenshots/search-1440.png",
+      "bytes": 30183,
+      "sha256": "b237ade85a3984d02ed6a1e907d5d9493460aaf2e451574fd1c05eb1c7019e3e"
+    },
+    {
+      "path": "docs/phase-03/screenshots/search-390.png",
+      "bytes": 25119,
+      "sha256": "96b2b1e2ca5762ed8834b55db65a58f3c7c027183523ed022da484985ade506c"
+    }
+  ],
+  "launch": {
+    "command": "npm run dev",
+    "url": "http://127.0.0.1:5173/"
+  },
+  "deployment": "LOCAL_ONLY",
+  "phase04": "NOT_STARTED"
+}

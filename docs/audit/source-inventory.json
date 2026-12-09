@@ -1,0 +1,56 @@
+{
+  "audit_date": "2026-12-09",
+  "scope": "Recursive local workspace scan. The supplied brief is external to the workspace. Audit reports and scripts are excluded from source verification.",
+  "summary": {
+    "discovered_source_files": 1,
+    "inspected_source_files": 1,
+    "inaccessible_discovered_files": 0,
+    "missing_expected_sources": 13,
+    "discovered_spreadsheets": 0,
+    "discovered_pdfs": 0,
+    "discovered_standalone_images": 0
+  },
+  "discovered_sources": [
+    {
+      "filename": "pamyatka-povara (6).html",
+      "relative_path": "pamyatka-povara (6).html",
+      "file_type": "html",
+      "size_bytes": 211671,
+      "sha256": "cbaa36afd875cc42922d226fd5be4cf9e5256ef4ac4f0d57e41443acb18d86f4",
+      "page_count": null,
+      "worksheet_count": null,
+      "purpose": "Russian kitchen reference and workflow assistant",
+      "available_information": ["Inline HTML, CSS and JavaScript", "Factory recipes, preparation cards, shelf-life, defrost and source labels", "Browser state and local document-management implementation"],
+      "extraction_method": ["Recursive file enumeration and SHA-256", "UTF-8 source review", "Selective local dataset execution", "Local browser tests"],
+      "inspection_status": "VERIFIED",
+      "extraction_limitations": ["Embedded source labels do not identify authoritative document revisions or pages", "User-specific browser storage is outside the supplied file"],
+      "relationships": ["FACTORY combines built-in datasets at line 721", "Embedded source labels at line 718", "Local-only PDF workflow at lines 1188–1246 and 1281–1291"]
+    }
+  ],
+  "missing_reference_defaults": {
+    "inspection_status": "MISSING",
+    "relative_path": null,
+    "size_bytes": null,
+    "sha256": null,
+    "page_count": null,
+    "worksheet_count": null,
+    "available_information": ["Filename in the supplied audit brief"],
+    "extraction_method": null,
+    "extraction_limitations": ["The recursive workspace scan found no matching source file"]
+  },
+  "missing_expected_sources": [
+    {"filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx", "file_type": "xlsx", "purpose": "Assortment and store classification", "relationships": ["Workbook-to-assortment-PDF product, store and PLU comparisons"]},
+    {"filename": "Пик лист КОК.pdf", "file_type": "pdf", "purpose": "Expected product pick list", "relationships": ["Product and PLU reconciliation"]},
+    {"filename": "Памятка_ассортимент_с_фото (1).pdf", "file_type": "pdf", "purpose": "Expected assortment and photographic reference", "relationships": ["Workbook comparison", "Product image and possible QR inspection"]},
+    {"filename": "Мануал сэндвичи в КОК.pdf", "file_type": "pdf", "purpose": "Expected sandwich operating guide", "relationships": ["Candidate embedded source label and cards, HTML lines 652–679"]},
+    {"filename": "Памятка по приготовлению шаурмы-шавермы.pdf", "file_type": "pdf", "purpose": "Expected shawarma and shaverma guide", "relationships": ["Candidate recipe source, HTML lines 346–361"]},
+    {"filename": "78039348 Пицца Мексиканская 998г.pdf", "file_type": "pdf", "purpose": "Expected whole Mexican pizza technical card", "relationships": ["Candidate HTML recipe pz-mexican, lines 246–249"]},
+    {"filename": "78039349 Пицца Мексиканская кусок 123г.pdf", "file_type": "pdf", "purpose": "Expected Mexican pizza slice technical card", "relationships": ["Candidate portioning relationship, HTML line 248"]},
+    {"filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf", "file_type": "pdf", "purpose": "Expected cheese shawarma technical card", "relationships": ["Candidate HTML recipe sw-cheese, lines 358–361"]},
+    {"filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf", "file_type": "pdf", "purpose": "Expected spicy shawarma technical card", "relationships": ["Candidate HTML recipe sw-spicy, lines 354–357"]},
+    {"filename": "Перец зеленый сладкий зачищенный пф.pdf", "file_type": "pdf", "purpose": "Expected green pepper semifinished product document", "relationships": ["Candidate ingredient, HTML lines 247–248"]},
+    {"filename": "Перец халапеньо резаный пф.pdf", "file_type": "pdf", "purpose": "Expected jalapeño semifinished product document", "relationships": ["Candidate comparison with HTML lines 367–369 and 689"]},
+    {"filename": "Инструкция создание заявок на принтер.pdf", "file_type": "pdf", "purpose": "Expected printer request instruction", "relationships": ["Operational reference"]},
+    {"filename": "Как_создать_чек_по_заказу_инструкция_.pdf", "file_type": "pdf", "purpose": "Expected order receipt instruction", "relationships": ["Operational reference"]}
+  ]
+}

@@ -1,25 +1,21 @@
 # SELECT Kitchen Assistant
 
-A local Russian-language engineering prototype for product lookup. The development release contains 75 sales identities and an index of 99 legacy recipes. Kitchen instructions require documented approval.
+A mobile-first Russian kitchen reference application for management review. The authorized release includes the commercial catalogue, original recipes and reference cards, product photographs, QR codes, shelf-life and assortment data, and the document library. Operational approval remains pending.
 
 ## Run locally
 
-Use Node 24.11 or later in the 24.x line and npm. From the project root on PowerShell, run the commands below. The application tree includes the validated development fixture as a generated release. Regeneration requires the local Phase 02 staging files.
+Use Node 24.11 or later in the 24.x line and npm.
 
 ```powershell
 npm ci --ignore-scripts --no-audit --fund=false
 npm run dev
 ```
 
-Open [the local app](http://127.0.0.1:5173/). The development server binds to loopback. Home, catalog, search, product detail, recipe index cards and settings are functional. Text scale and the validated release persist in a separate IndexedDB database.
+Open [the local app](http://127.0.0.1:5173/). For the built app, run `npm run build` and `npm run preview`, then open [the local preview](http://127.0.0.1:4173/). The server binds to loopback. Review assets and the pinned identity snapshot are in the private repository, so a checkout can build and run without source extraction.
 
-## Reproduce the checks
+## Validate
 
 ```powershell
-python -B tools/data/source_recovery.py --verify
-python -B tests/data/validate_phase2.py
-npm run data:migrate
-npm run data:validate
 npm run typecheck
 npm run lint
 npm test
@@ -29,8 +25,16 @@ npm run test:e2e
 node tools/migration/benchmark.ts
 ```
 
-For the production build, run `npm run preview` and open [the local preview](http://127.0.0.1:4173/). The browser suite launches its own loopback development and preview servers on ports 5183 and 4183. Run the build before the browser suite.
+Reproduce the reviewed pack with `python -B tools/migration/build_review.py --check` using Python 3.13, Pillow 12.1.0 and pypdf 6.4.2. Run the same command without `--check` to regenerate the app release from reviewed staging and the original source files. The text-only receipt PDF is pinned and available in the checkout. The full Phase 02 source-integrity suite requires the local original receipt PDF, which contains sign-in and transaction screenshots.
 
-The browser source root is `app/`. The private normalized archive is generated at `data/private/phase-03/archive.json`. Only `dist/` contains the built application. No service worker, installation or deployment is configured.
+```powershell
+python -B tools/data/source_recovery.py --verify
+python -B tests/data/validate_phase2.py
+npm run data:migrate
+npm run data:validate
+node tools/migration/capture-review.mjs
+```
 
-Read the [architecture](docs/phase-03/01_ARCHITECTURE.md), [publication policy](docs/phase-03/04_PUBLICATION_POLICY.md), [test results](docs/phase-03/05_TEST_RESULTS.md) and [product direction](PRODUCT.md).
+The app retains native DOM, TypeScript, Zod, Vite and IndexedDB. Historical instructions are read-only source material. Batch selection reads the original fixed columns. The final service worker and device installation are future work.
+
+[Design](DESIGN.md) · [Architecture and release](docs/phase-04/01_DESIGN_SYSTEM.md) · [Content coverage](docs/phase-04/03_CONTENT_COVERAGE.md) · [Executed checks](docs/phase-04/07_TEST_RESULTS.md)

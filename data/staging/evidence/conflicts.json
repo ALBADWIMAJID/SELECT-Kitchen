@@ -1,0 +1,2372 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "conflicts": [
+    {
+      "id": "CF-01",
+      "subject": "Перец халапеньо нарезанный п/ф",
+      "severity": "CRITICAL",
+      "field": "Shelf life after cutting",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-01",
+        "subject": "Перец халапеньо нарезанный п/ф",
+        "plu": null,
+        "field": "Shelf life after cutting",
+        "severity": "CRITICAL",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "367–369",
+            "document_date": null,
+            "value": "12 h at +2…+6 °C in the preparation card. The card explicitly mentions the table discrepancy."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "688–689",
+            "document_date": null,
+            "value": "36 h at +2…+6 °C in the shelf table."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "369, 689",
+            "document_date": null,
+            "value": "Both give 7 days for the separately described opened jar."
+          }
+        ],
+        "impact": "Operators can see different holding limits for the same cut material.",
+        "verification_action": "Obtain the approved cut-jalapeño technical card and shelf standard. Have the food-safety owner confirm applicability, start event and approved labeling."
+      },
+      "possibleExplanation": "The technical card describes cut product and has an older date than the HTML dataset label. The opened jar is a separate state.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Условия хранения; Срок годности; Технология приготовления"
+          },
+          "observedValue": "Cut 0.5 × 0.5 cm, covered container, +2…+6 °C, no more than 72 h. Header PLU blank. Ingredient row PLU 3706452 identifies the source ingredient.",
+          "documentDate": "2025-11-10"
+        }
+      ],
+      "affectedIds": [
+        "legacy:sh-jalapeno",
+        "technical-material:cut-jalapeno",
+        "ingredient-plu:3706452"
+      ],
+      "status": "PENDING_OWNER_APPROVAL",
+      "recommendedResolution": "Obtain the approved cut-jalapeño technical card and shelf standard. Have the food-safety owner confirm applicability, start event and approved labeling.",
+      "missingEvidence": "The technical card describes cut product and has an older date than the HTML dataset label. The opened jar is a separate state.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-02",
+      "subject": "Заправленный рис для роллов",
+      "severity": "CRITICAL",
+      "field": "Holding mode and temperature",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-02",
+        "subject": "Заправленный рис для роллов",
+        "plu": null,
+        "field": "Holding mode and temperature",
+        "severity": "CRITICAL",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "509, 513–516",
+            "document_date": null,
+            "value": "Cooled dressed rice goes in a switched-off cooker or covered container. The card says 12 h and supplies no measured holding temperature."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "689, 698, 970–973",
+            "document_date": null,
+            "value": "The shelf row says на подогреве for 12 h, while its r code renders +15…+25 °C. Shelf notes separately describe a rice cooker or thermos as the heating condition."
+          }
+        ],
+        "impact": "The same ingredient appears to require incompatible holding procedures. The displayed condition adds a third cue for operators.",
+        "verification_action": "Have the food-safety owner confirm the holding mode, temperature or process controls, start event, and equipment scope against approved rice and shelf references."
+      },
+      "possibleExplanation": "Recovered documents contain no approved dressed-rice holding rule. Verify heating mode and physical controls.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:rp-rice"
+      ],
+      "status": "INSUFFICIENT_EVIDENCE",
+      "recommendedResolution": "Have the food-safety owner confirm the holding mode, temperature or process controls, start event, and equipment scope against approved rice and shelf references.",
+      "missingEvidence": "Recovered documents contain no approved dressed-rice holding rule. Verify heating mode and physical controls.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-03",
+      "subject": "Филе форели",
+      "severity": "CRITICAL",
+      "field": "Matched material identity and storage/defrost applicability",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-03",
+        "subject": "Филе форели",
+        "plu": null,
+        "field": "Matched material identity and storage/defrost applicability",
+        "severity": "CRITICAL",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "415–417, 427–429",
+            "document_date": null,
+            "value": "Recipe ingredient is explicitly trout fillet."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "684, 691, 709–711, 800–831, 895–903",
+            "document_date": null,
+            "value": "The alias maps филе форели to лосось. Fuzzy matching admits salmon and prepared mix rows. Routing maps trout text to df-fish, whose procedure is titled Лосось и угорь."
+          }
+        ],
+        "impact": "The interface can present rules under a different material identity without proven applicability.",
+        "verification_action": "Obtain approved material-specific rules. Replace inferred operating links with explicit applicability verified by the food-safety owner."
+      },
+      "possibleExplanation": "The assortment and pick list identify trout products. Product identification supplies no authority to reuse salmon defrost rules.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 4,
+            "section": "РОЛЛЫ"
+          },
+          "observedValue": "The pick list calls 78037979 a mini roll with trout fillet.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A24:B24"
+          },
+          "observedValue": "Workbook names a lightly salted trout product under PLU 78038076."
+        }
+      ],
+      "affectedIds": [
+        "legacy:df-fish",
+        "legacy:rl-mini-trout",
+        "sku:78037979",
+        "sku:78038076"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Obtain approved material-specific rules. Replace inferred operating links with explicit applicability verified by the food-safety owner.",
+      "missingEvidence": "The assortment and pick list identify trout products. Product identification supplies no authority to reuse salmon defrost rules.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-04",
+      "subject": "К-пицца, тесто для пиццы",
+      "severity": "HIGH",
+      "field": "Dough portion and linked preparation card",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-04",
+        "subject": "К-пицца, тесто для пиццы",
+        "plu": null,
+        "field": "Dough portion and linked preparation card",
+        "severity": "HIGH",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "269, 273, 277",
+            "document_date": null,
+            "value": "Three К-пицца recipes each use 1 × 110 g dough portion."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "282–288, 777, 804–810",
+            "document_date": null,
+            "value": "The 110 g ingredient links to pf-dough, which defines forming 600 g balls and contains no 110 g method."
+          }
+        ],
+        "impact": "The available linked portioning instructions do not cover the recipe use.",
+        "verification_action": "Obtain the approved dough and К-пицца preparation rules and verify the link and portioning scope."
+      },
+      "possibleExplanation": "К-пицца commercial identity is confirmed. No recovered card establishes its dough portion procedure.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A58:C60"
+          },
+          "observedValue": "Three distinct К-пицца PLUs are по АП."
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 2,
+            "section": "К-ПИЦЦА"
+          },
+          "observedValue": "Separate printed identities 78038429, 78038430 and 78038431.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:pf-dough",
+        "legacy:k-burger",
+        "legacy:k-grill",
+        "legacy:k-pepbbq"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Obtain the approved dough and К-пицца preparation rules and verify the link and portioning scope.",
+      "missingEvidence": "К-пицца commercial identity is confirmed. No recovered card establishes its dough portion procedure.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-05",
+      "subject": "К-пицца бургер, огурец маринованный",
+      "severity": "HIGH",
+      "field": "Pickle cutting dimension",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-05",
+        "subject": "К-пицца бургер, огурец маринованный",
+        "plu": null,
+        "field": "Pickle cutting dimension",
+        "severity": "HIGH",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "269–270",
+            "document_date": null,
+            "value": "К-пицца бургер calls for 0.2–0.3 cm slices."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "331–333, 770–788, 804–810",
+            "document_date": null,
+            "value": "The global link normalizes the ingredient onto a burger-prep card specifying 0.5 cm rings."
+          }
+        ],
+        "impact": "Following the linked card can produce a different specification for К-пицца.",
+        "verification_action": "Have the recipe owner verify the distinct cuts and assign context-specific preparation IDs."
+      },
+      "possibleExplanation": "The pick list supports product identity only. A scope-specific pickle technical card is still missing.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 2,
+            "section": "К-ПИЦЦА"
+          },
+          "observedValue": "78038429 К-пицца бургер",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:k-burger",
+        "legacy:pf-pickle",
+        "sku:78038429"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Have the recipe owner verify the distinct cuts and assign context-specific preparation IDs.",
+      "missingEvidence": "The pick list supports product identity only. A scope-specific pickle technical card is still missing.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-06",
+      "subject": "Клаб сэндвич с тунцом и свежими огурцами",
+      "severity": "HIGH",
+      "field": "Sauce identity and applicability of linked formulation",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-06",
+        "subject": "Клаб сэндвич с тунцом и свежими огурцами",
+        "plu": null,
+        "field": "Sauce identity and applicability of linked formulation",
+        "severity": "HIGH",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "387–389",
+            "document_date": null,
+            "value": "The sandwich ingredient is Соус майонезный для шапки п/ф, 40 g. No sauce formulation is given in the sandwich card."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "567–570, 780, 804–810",
+            "document_date": null,
+            "value": "Global alias routes to Майонезный соус для запекания ПФ under rolls, which lists roe and two cheeses in addition to mayonnaise."
+          }
+        ],
+        "impact": "An unverified recipe association can change the ingredient and allergen declaration.",
+        "verification_action": "Confirm the sauce identity, ingredients and allergen specification with the sandwich recipe and food-safety owners before carrying over the relationship."
+      },
+      "possibleExplanation": "The sandwich manual independently names a mayonnaise preparation for the topping. Sauce equivalence and allergen identity still require a formulation.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Организация приготовления"
+          },
+          "observedValue": "The майонезный для шапок and Альфредо preparations are mentioned, with no formulation there.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:sand-tuna",
+        "legacy:rp-bake-sauce"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Confirm the sauce identity, ingredients and allergen specification with the sandwich recipe and food-safety owners before carrying over the relationship.",
+      "missingEvidence": "The sandwich manual independently names a mayonnaise preparation for the topping. Sauce equivalence and allergen identity still require a formulation.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-07",
+      "subject": "Рис для роллов — приготовление",
+      "severity": "MEDIUM",
+      "field": "Displayed batch yield",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-07",
+        "subject": "Рис для роллов — приготовление",
+        "plu": null,
+        "field": "Displayed batch yield",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "509–516",
+            "document_date": null,
+            "value": "Selectors represent 1000–3000 g of dry rice. The recipe calls for measuring actual cooked rice for dressing."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "975–989, 1570–1579",
+            "document_date": null,
+            "value": "The generic yield renderer labels the dry-rice input amount Выход. No explicit cooked yield is supplied."
+          }
+        ],
+        "impact": "A displayed raw input can be mistaken for a cooked output quantity.",
+        "verification_action": "Label the selector as dry input. Use a distinct measured or approved cooked-output field."
+      },
+      "possibleExplanation": "The generic output label can be corrected in a future migration by treating the rice tier as dry input. The verified cooked yield is absent.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:rp-rice"
+      ],
+      "status": "RESOLUTION_PROPOSED",
+      "recommendedResolution": "Label the selector as dry input. Use a distinct measured or approved cooked-output field.",
+      "missingEvidence": "The generic output label can be corrected in a future migration by treating the rice tier as dry input. The verified cooked yield is absent.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-08",
+      "subject": "Тесто для пиццы — замес",
+      "severity": "MEDIUM",
+      "field": "Input, output and remainder mass balance",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-08",
+        "subject": "Тесто для пиццы — замес",
+        "plu": null,
+        "field": "Input, output and remainder mass balance",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "283–284",
+            "document_date": null,
+            "value": {
+              "ball_counts": [
+                4,
+                6,
+                8,
+                10,
+                12,
+                14,
+                16
+              ],
+              "input_g": [
+                2524,
+                3780,
+                5048,
+                6304,
+                7572,
+                8830,
+                10096
+              ]
+            }
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "285, 976–978",
+            "document_date": null,
+            "value": {
+              "output_plus_remainder_g": [
+                2529,
+                3793,
+                5058,
+                6322,
+                7587,
+                8851,
+                10104
+              ],
+              "excess_g": [
+                5,
+                13,
+                10,
+                18,
+                15,
+                21,
+                8
+              ]
+            }
+          }
+        ],
+        "impact": "The stored output and remainder exceed the listed input totals without a stated calculation or measurement basis.",
+        "verification_action": "Request the approved batch table and its stages, measurement basis, and tolerances. Preserve all original values until explained."
+      },
+      "possibleExplanation": "The supplied technical cards contain finished product masses. They do not establish this dough-batch input and remainder basis.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:pf-dough"
+      ],
+      "status": "INSUFFICIENT_EVIDENCE",
+      "recommendedResolution": "Request the approved batch table and its stages, measurement basis, and tolerances. Preserve all original values until explained.",
+      "missingEvidence": "The supplied technical cards contain finished product masses. They do not establish this dough-batch input and remainder basis.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-09",
+      "subject": "Сеты роллов",
+      "severity": "MEDIUM",
+      "field": "Set weight versus linked component-card weights",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-09",
+        "subject": "Сеты роллов",
+        "plu": null,
+        "field": "Set weight versus linked component-card weights",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "603–605, 611–613, 619–621, 630–631, 636–637",
+            "document_date": null,
+            "value": {
+              "sets": [
+                "№ 2",
+                "Сумо",
+                "Фукуи",
+                "Лайт",
+                "Филадельфия + Снежная Калифорния"
+              ],
+              "card_weights_g": [
+                922,
+                396,
+                374,
+                184,
+                202
+              ]
+            }
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "415, 419, 427, 431, 443, 451, 491, 495, 499, 603–637",
+            "document_date": null,
+            "value": {
+              "component_sums_g_before_condiments": [
+                898,
+                393,
+                373,
+                178,
+                203
+              ]
+            }
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "601–625",
+            "document_date": null,
+            "value": "The first seven sets separately mention 20 g ginger plus 10 g wasabi. Weight inclusion and set-specific component variations are unspecified."
+          }
+        ],
+        "impact": "A linked component sum is insufficient to reconstruct the labeled set weight or the sales weight.",
+        "verification_action": "Obtain set technical cards and pick-list records. Confirm card component portions, garnish and packaging inclusion, and the weight stage."
+      },
+      "possibleExplanation": "Workbook and assortment titles supply a third type of mass evidence for several sets. Recipe output, condiments and commercial label mass may have distinct boundaries.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A42:B51"
+          },
+          "observedValue": "Source title masses include Лайт 195 g, Сумо 365 g, Фукуи 400 g, №2 922 g and Филадельфия + Снежная Калифорния 215 g."
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "СЕТЫ"
+          },
+          "observedValue": "The high assortment repeats these commercial names and masses.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:set-2",
+        "legacy:set-sumo",
+        "legacy:set-fukui",
+        "legacy:set-light",
+        "legacy:set-phil-cal"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Obtain set technical cards and pick-list records. Confirm card component portions, garnish and packaging inclusion, and the weight stage.",
+      "missingEvidence": "Workbook and assortment titles supply a third type of mass evidence for several sets. Recipe output, condiments and commercial label mass may have distinct boundaries.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-10",
+      "subject": "Batch preparations with gram selectors",
+      "severity": "MEDIUM",
+      "field": "Nominal displayed yield versus sum of input rows",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-10",
+        "subject": "Batch preparations with gram selectors",
+        "plu": null,
+        "field": "Nominal displayed yield versus sum of input rows",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "340–341, 377–382, 521–534, 563–580",
+            "document_date": null,
+            "value": "Twelve non-rice tables with gram selectors have at least one tier whose ingredient input sum differs from the selector value. For example, the BBQ mayonnaise input totals are 110, 548, and 1098 g."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "377–378, 975–989",
+            "document_date": null,
+            "value": "The renderer labels the selector values as yield, e.g. 100, 500, and 1000 g for BBQ mayonnaise. Input totals may legitimately differ from output when stage or loss is documented."
+          }
+        ],
+        "impact": "The current data cannot establish whether the numbers are nominal tiers, measured yields or a mass-balance error. Rice is tracked separately in CF-07.",
+        "verification_action": "Use tools/audit/inspect-legacy-data.cjs to reproduce the candidate rows. Obtain the approved tier tables, weight stages and any allowances before deriving quantities."
+      },
+      "possibleExplanation": "No corresponding raw input/production-yield source was recovered for the batch tables.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:sh-bbq",
+        "legacy:rp-lava",
+        "legacy:rp-mango"
+      ],
+      "status": "INSUFFICIENT_EVIDENCE",
+      "recommendedResolution": "Use tools/audit/inspect-legacy-data.cjs to reproduce the candidate rows. Obtain the approved tier tables, weight stages and any allowances before deriving quantities.",
+      "missingEvidence": "No corresponding raw input/production-yield source was recovered for the batch tables.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-11",
+      "subject": "Крабовый микс с креветкой спайси ПФ",
+      "severity": "MEDIUM",
+      "field": "Portion basis by batch tier",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-11",
+        "subject": "Крабовый микс с креветкой спайси ПФ",
+        "plu": null,
+        "field": "Portion basis by batch tier",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "559–562, 975–989",
+            "document_date": null,
+            "value": "Choices are 1, 3, 5 and 10 portions."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "560",
+            "document_date": null,
+            "value": "Inputs total 50, 150, 264 and 528 g, respectively. Input per portion changes from 50 g to 52.8 g."
+          }
+        ],
+        "impact": "The application cannot establish a single nominal portion weight or loss at all tiers.",
+        "verification_action": "Confirm whether the larger tiers intentionally include an allowance and obtain the authoritative portion mass."
+      },
+      "possibleExplanation": "No recovered document establishes the portion and batch allowance convention.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:rp-crab-shrimp"
+      ],
+      "status": "INSUFFICIENT_EVIDENCE",
+      "recommendedResolution": "Confirm whether the larger tiers intentionally include an allowance and obtain the authoritative portion mass.",
+      "missingEvidence": "No recovered document establishes the portion and batch allowance convention.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-12",
+      "subject": "Калькулятор заправки риса",
+      "severity": "MEDIUM",
+      "field": "Oil rounding at half-gram boundary",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-12",
+        "subject": "Калькулятор заправки риса",
+        "plu": null,
+        "field": "Oil rounding at half-gram boundary",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "513",
+            "document_date": null,
+            "value": "The card says 9 g of oil per kg cooked rice. For 1500 g, the exact amount is 13.5 g."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "1623–1628",
+            "document_date": null,
+            "value": "The browser displays 13 g because Math.round(1500 * 0.009) receives 13.499999999999998."
+          }
+        ],
+        "impact": "The chosen numeric representation changes the displayed quantity at some rounding boundaries.",
+        "verification_action": "Confirm the grams and rounding policy, then test exact boundary calculations against the approved policy."
+      },
+      "possibleExplanation": "A future exact unit calculation can avoid the float boundary. Approved rounding remains unknown.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:rp-rice"
+      ],
+      "status": "RESOLUTION_PROPOSED",
+      "recommendedResolution": "Confirm the grams and rounding policy, then test exact boundary calculations against the approved policy.",
+      "missingEvidence": "A future exact unit calculation can avoid the float boundary. Approved rounding remains unknown.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-13",
+      "subject": "Мини ролл с филе форели и Мини ролл с огурцом",
+      "severity": "MEDIUM",
+      "field": "Recipe-card weight and quantified inputs",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-13",
+        "subject": "Мини ролл с филе форели и Мини ролл с огурцом",
+        "plu": null,
+        "field": "Recipe-card weight and quantified inputs",
+        "severity": "MEDIUM",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "415, 419",
+            "document_date": null,
+            "value": "Each nominal card weight is 110 g."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "416–417, 420–421",
+            "document_date": null,
+            "value": "Two gram-denominated ingredients total 120 g in each card, with one nori sheet listed separately. Both procedures mention trimming edges."
+          }
+        ],
+        "impact": "Nominal weight and pre-trim inputs describe potentially different stages. The weight basis and measured loss cannot be inferred.",
+        "verification_action": "Obtain technical and sales records for the two mini-rolls. Verify trim loss, finished output and sales-weight fields independently."
+      },
+      "possibleExplanation": "A cucumber mini-roll commercial title confirms 110 g. The trout pick-list label has a distinct PLU with no printed mass. Neither establishes pre-trim yields.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A22:B22"
+          },
+          "observedValue": "78037980 Мини ролл с огурцом 110г"
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 4,
+            "section": "РОЛЛЫ"
+          },
+          "observedValue": "Distinct IDs 78037979 trout and 78037980 cucumber.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:rl-mini-trout",
+        "legacy:rl-mini-cuc",
+        "sku:78037979",
+        "sku:78037980"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Obtain technical and sales records for the two mini-rolls. Verify trim loss, finished output and sales-weight fields independently.",
+      "missingEvidence": "A cucumber mini-roll commercial title confirms 110 g. The trout pick-list label has a distinct PLU with no printed mass. Neither establishes pre-trim yields.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-14",
+      "subject": "Бекон для пиццы",
+      "severity": "HIGH",
+      "field": "Ingredient state and preparation-link scope",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-14",
+        "subject": "Бекон для пиццы",
+        "plu": null,
+        "field": "Ingredient state and preparation-link scope",
+        "severity": "HIGH",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "238–240, 272–274, 693",
+            "document_date": null,
+            "value": "Pizza cards name Бекон in slices and describe slicing or placing it. The pizza shelf row names Бекон."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "334–336, 689, 770–788",
+            "document_date": null,
+            "value": "Both plain and fried bacon aliases open the same burger card Бекон жареный ПФ. The shelf table has a separate fried-bacon row."
+          }
+        ],
+        "impact": "A global alias conflates two potentially distinct preparation states and their associated instructions.",
+        "verification_action": "Verify the approved ingredient state and preparation scope for each pizza use, then map product-specific links."
+      },
+      "possibleExplanation": "Recovered pick-list identities leave the raw/cooked bacon association unverified.",
+      "newEvidence": [],
+      "affectedIds": [
+        "legacy:pz-meat",
+        "legacy:k-grill",
+        "legacy:pf-bacon"
+      ],
+      "status": "INSUFFICIENT_EVIDENCE",
+      "recommendedResolution": "Verify the approved ingredient state and preparation scope for each pizza use, then map product-specific links.",
+      "missingEvidence": "Recovered pick-list identities leave the raw/cooked bacon association unverified.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-15",
+      "subject": "Онигири с филе форели спайс",
+      "severity": "HIGH",
+      "field": "Filling identity and linked formulation",
+      "scope": "See per-source locators and affected identities.",
+      "originalFinding": {
+        "id": "CF-15",
+        "subject": "Онигири с филе форели спайс",
+        "plu": null,
+        "field": "Filling identity and linked formulation",
+        "severity": "HIGH",
+        "evidence_status": "CONFLICT",
+        "resolution_status": "OPEN_UNVERIFIED",
+        "values": [
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "589–591",
+            "document_date": null,
+            "value": "The card names Замес форель спайси as its 16 g filling, with no formulation."
+          },
+          {
+            "source": "pamyatka-povara (6).html",
+            "locator": "575–578, 785",
+            "document_date": null,
+            "value": "The alias opens Замес «Запечённая форель» ПФ, whose batch lists trout and mayonnaise sauce for baking without a named spicy component."
+          }
+        ],
+        "impact": "The recipe can direct an operator to a differently named filling for another product scope.",
+        "verification_action": "Obtain the approved onigiri filling and verify whether the two names identify the same preparation."
+      },
+      "possibleExplanation": "The workbook and pick list confirm a spicy trout onigiri identity. The filling formulation remains absent.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A24:B24"
+          },
+          "observedValue": "78038076 Онигири с филе форели слабосоленым спайс 100г"
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 5,
+            "section": "ОНИГИРИ и прочее"
+          },
+          "observedValue": "78038076 Онигири с филе форели спайс",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:on-trout",
+        "legacy:rp-mix-trout",
+        "sku:78038076"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "recommendedResolution": "Obtain the approved onigiri filling and verify whether the two names identify the same preparation.",
+      "missingEvidence": "The workbook and pick list confirm a spicy trout onigiri identity. The filling formulation remains absent.",
+      "approvalRequirements": "Authorized owner review. Food safety approval required for critical parameters.",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-16",
+      "subject": "Пицца Мексиканская",
+      "severity": "CRITICAL",
+      "field": "Cooking duration",
+      "scope": "Whole and slice technical documents; legacy whole recipe",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 13–14"
+          },
+          "observedValue": "300–350 °C, 4.5–5 min",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 13–14"
+          },
+          "observedValue": "300–350 °C, 4.5–5 min",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "pamyatka-povara (6).html",
+            "lines": "198, 246–249"
+          },
+          "observedValue": "300–350 °C, 2.5–3 min; 180 s timer"
+        }
+      ],
+      "affectedIds": [
+        "sku:78039348",
+        "sku:78039349",
+        "legacy:pz-mexican"
+      ],
+      "possibleExplanation": "Shared legacy bake instructions and technical method may have different process or equipment scope.",
+      "recommendedResolution": "Confirm current equipment-specific bake procedure and timer semantics. No pilot timer.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-17",
+      "subject": "Шаурма сырная и острая",
+      "severity": "CRITICAL",
+      "field": "Grill duration and side semantics",
+      "scope": "Specialty Shawarma only in technical PLU headers",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 7"
+          },
+          "observedValue": "200 °C, 30–45 сек. с двух сторон",
+          "documentDate": "2026-02-27"
+        },
+        {
+          "locator": {
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 7"
+          },
+          "observedValue": "200 °C, 30–45 сек. с двух сторон",
+          "documentDate": "2026-02-27"
+        },
+        {
+          "locator": {
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 2,
+            "section": "Рецептуры острой и сырной"
+          },
+          "observedValue": "Manual specifies 15 seconds per side.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "pamyatka-povara (6).html",
+            "lines": "354–361"
+          },
+          "observedValue": "200 °C, 15 seconds each side; one 15 s timer on each card."
+        }
+      ],
+      "affectedIds": [
+        "sku:78039478",
+        "sku:78039479",
+        "legacy:sw-cheese",
+        "legacy:sw-spicy"
+      ],
+      "possibleExplanation": "Technical wording leaves the 30–45 seconds per-side versus total interpretation open.",
+      "recommendedResolution": "Confirm approved grill timing, packaging sequence and applicability by PLU, equipment and side. No pilot timer.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-18",
+      "subject": "Роллы и наборы",
+      "severity": "MEDIUM",
+      "field": "Title mass vs legacy nominal recipe mass",
+      "scope": "Commercial titles and recipe-card header string fields",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A29:B41"
+          },
+          "observedValue": "Examples: baked cucumber 250 g, baked California 246 g, Lava shrimp/trout 250 g, Dragon Light 190 g, Philadelphia Light 185 g."
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ"
+          },
+          "observedValue": "Repeats the commercial title masses.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "pamyatka-povara (6).html",
+            "lines": "431–448, 467–506"
+          },
+          "observedValue": "Values include 238/234 g for baked cucumber/California, 238 g for both Lava rolls, 170 g for Dragon Light and 186 g for Philadelphia Light."
+        }
+      ],
+      "affectedIds": [
+        "sku:78038017",
+        "sku:78038018",
+        "sku:78037977",
+        "sku:78037978",
+        "sku:78038015",
+        "sku:78038010"
+      ],
+      "possibleExplanation": "The fields can represent different weight stages or commercially revised formulations.",
+      "recommendedResolution": "Retain separate mass observations and request current product and technical records.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-19",
+      "subject": "Шаурма сырная и острая",
+      "severity": "HIGH",
+      "field": "Cabbage identity in technical cards",
+      "scope": "Ingredient table and organoleptic description within each technical card",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Состав; Органолептические показатели"
+          },
+          "observedValue": "The ingredient table lists white cabbage. Description says red cabbage.",
+          "documentDate": "2026-02-27"
+        },
+        {
+          "locator": {
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "Состав; Органолептические показатели"
+          },
+          "observedValue": "The ingredient table lists white cabbage. Description says red cabbage.",
+          "documentDate": "2026-02-27"
+        },
+        {
+          "locator": {
+            "filename": "pamyatka-povara (6).html",
+            "lines": "354–360"
+          },
+          "observedValue": "Both legacy cards list white cabbage."
+        }
+      ],
+      "affectedIds": [
+        "sku:78039478",
+        "sku:78039479",
+        "legacy:sw-cheese",
+        "legacy:sw-spicy"
+      ],
+      "possibleExplanation": "Potentially reused description text.",
+      "recommendedResolution": "Confirm the intended cabbage material per PLU and document a corrected approved source.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-20",
+      "subject": "Пицца Мексиканская",
+      "severity": "HIGH",
+      "field": "Dough edge formation",
+      "scope": "Whole recipe and two technical cards",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 3 and 5"
+          },
+          "observedValue": "БЕЗ БОРТОВ; grease circumference.",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 3 and 5"
+          },
+          "observedValue": "БЕЗ БОРТОВ; grease circumference.",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "pamyatka-povara (6).html",
+            "lines": "199, 246–249"
+          },
+          "observedValue": "Generic DOUGH instruction says формируем борты. The Mexican step list does not invoke OIL."
+        }
+      ],
+      "affectedIds": [
+        "sku:78039348",
+        "sku:78039349",
+        "legacy:pz-mexican"
+      ],
+      "possibleExplanation": "Legacy shared dough text may not reflect this technical-card scope.",
+      "recommendedResolution": "Confirm product-specific edge and oil application with the recipe owner.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-21",
+      "subject": "Ассортимент кластеров",
+      "severity": "MEDIUM",
+      "field": "Product membership across workbook and guide",
+      "scope": "Global tier comparisons. Store assignments unknown.",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A2:C71"
+          },
+          "observedValue": "Incremental counts 40/17/8, plus 3 по АП. Cumulative workbook comparison 40/57/65."
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 1,
+            "section": "ВСЕГО"
+          },
+          "observedValue": "40 positions",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 2,
+            "section": "ВСЕГО"
+          },
+          "observedValue": "55 positions",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ВСЕГО"
+          },
+          "observedValue": "63 positions",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "assortment:low",
+        "assortment:base",
+        "assortment:high"
+      ],
+      "possibleExplanation": "The guide omits the four Шаверма variants and lists two rolls absent from Excel. Pick list corroborates the two roll identifiers.",
+      "recommendedResolution": "Confirm the current tier and regional scope with product operations. Keep source memberships separate.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-22",
+      "subject": "Витрины в Лист3",
+      "severity": "MEDIUM",
+      "field": "Display cabinet counts for the same store code",
+      "scope": "Hidden workbook sheet Лист3. No effective-date or cluster fields are present.",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 255,
+            "range": "A255:C255",
+            "cell": "C255"
+          },
+          "observedValue": 2,
+          "storeCode": "2071"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 301,
+            "range": "A301:C301",
+            "cell": "C301"
+          },
+          "observedValue": 1,
+          "storeCode": "2071"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 227,
+            "range": "A227:C227",
+            "cell": "C227"
+          },
+          "observedValue": 2,
+          "storeCode": "2142"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 372,
+            "range": "A372:C372",
+            "cell": "C372"
+          },
+          "observedValue": 3,
+          "storeCode": "2142"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 90,
+            "range": "A90:C90",
+            "cell": "C90"
+          },
+          "observedValue": 1,
+          "storeCode": "2148"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 330,
+            "range": "A330:C330",
+            "cell": "C330"
+          },
+          "observedValue": 2,
+          "storeCode": "2148"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 260,
+            "range": "A260:C260",
+            "cell": "C260"
+          },
+          "observedValue": 2,
+          "storeCode": "2265"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 331,
+            "range": "A331:C331",
+            "cell": "C331"
+          },
+          "observedValue": 3,
+          "storeCode": "2265"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 273,
+            "range": "A273:C273",
+            "cell": "C273"
+          },
+          "observedValue": 2,
+          "storeCode": "2276"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 367,
+            "range": "A367:C367",
+            "cell": "C367"
+          },
+          "observedValue": 1,
+          "storeCode": "2276"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 256,
+            "range": "A256:C256",
+            "cell": "C256"
+          },
+          "observedValue": 2,
+          "storeCode": "2336"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 303,
+            "range": "A303:C303",
+            "cell": "C303"
+          },
+          "observedValue": 1,
+          "storeCode": "2336"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 294,
+            "range": "A294:C294",
+            "cell": "C294"
+          },
+          "observedValue": 2,
+          "storeCode": "2421"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 395,
+            "range": "A395:C395",
+            "cell": "C395"
+          },
+          "observedValue": 1,
+          "storeCode": "2421"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 228,
+            "range": "A228:C228",
+            "cell": "C228"
+          },
+          "observedValue": 2,
+          "storeCode": "2425"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 373,
+            "range": "A373:C373",
+            "cell": "C373"
+          },
+          "observedValue": 1,
+          "storeCode": "2425"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 156,
+            "range": "A156:C156",
+            "cell": "C156"
+          },
+          "observedValue": 1,
+          "storeCode": "2787"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 390,
+            "range": "A390:C390",
+            "cell": "C390"
+          },
+          "observedValue": 2,
+          "storeCode": "2787"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 191,
+            "range": "A191:C191",
+            "cell": "C191"
+          },
+          "observedValue": 1,
+          "storeCode": "B142"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 398,
+            "range": "A398:C398",
+            "cell": "C398"
+          },
+          "observedValue": 3,
+          "storeCode": "B142"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 92,
+            "range": "A92:C92",
+            "cell": "C92"
+          },
+          "observedValue": 1,
+          "storeCode": "B171"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 335,
+            "range": "A335:C335",
+            "cell": "C335"
+          },
+          "observedValue": 3,
+          "storeCode": "B171"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 152,
+            "range": "A152:C152",
+            "cell": "C152"
+          },
+          "observedValue": 1,
+          "storeCode": "B182"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 388,
+            "range": "A388:C388",
+            "cell": "C388"
+          },
+          "observedValue": 3,
+          "storeCode": "B182"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 141,
+            "range": "A141:C141",
+            "cell": "C141"
+          },
+          "observedValue": 1,
+          "storeCode": "B233"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 375,
+            "range": "A375:C375",
+            "cell": "C375"
+          },
+          "observedValue": 2,
+          "storeCode": "B233"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 23,
+            "range": "A23:C23",
+            "cell": "C23"
+          },
+          "observedValue": 1,
+          "storeCode": "B235"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 383,
+            "range": "A383:C383",
+            "cell": "C383"
+          },
+          "observedValue": 2,
+          "storeCode": "B235"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 150,
+            "range": "A150:C150",
+            "cell": "C150"
+          },
+          "observedValue": 1,
+          "storeCode": "B238"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 384,
+            "range": "A384:C384",
+            "cell": "C384"
+          },
+          "observedValue": 2,
+          "storeCode": "B238"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 93,
+            "range": "A93:C93",
+            "cell": "C93"
+          },
+          "observedValue": 1,
+          "storeCode": "B263"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 338,
+            "range": "A338:C338",
+            "cell": "C338"
+          },
+          "observedValue": 2,
+          "storeCode": "B263"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 24,
+            "range": "A24:C24",
+            "cell": "C24"
+          },
+          "observedValue": 1,
+          "storeCode": "B264"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 386,
+            "range": "A386:C386",
+            "cell": "C386"
+          },
+          "observedValue": 2,
+          "storeCode": "B264"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 241,
+            "range": "A241:C241",
+            "cell": "C241"
+          },
+          "observedValue": 3,
+          "storeCode": "B266"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 392,
+            "range": "A392:C392",
+            "cell": "C392"
+          },
+          "observedValue": 2,
+          "storeCode": "B266"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 175,
+            "range": "A175:C175",
+            "cell": "C175"
+          },
+          "observedValue": 1,
+          "storeCode": "B320"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 340,
+            "range": "A340:C340",
+            "cell": "C340"
+          },
+          "observedValue": 3,
+          "storeCode": "B320"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 67,
+            "range": "A67:C67",
+            "cell": "C67"
+          },
+          "observedValue": 1,
+          "storeCode": "B324"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 304,
+            "range": "A304:C304",
+            "cell": "C304"
+          },
+          "observedValue": 2,
+          "storeCode": "B324"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 170,
+            "range": "A170:C170",
+            "cell": "C170"
+          },
+          "observedValue": 1,
+          "storeCode": "B327"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 298,
+            "range": "A298:C298",
+            "cell": "C298"
+          },
+          "observedValue": 2,
+          "storeCode": "B327"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 142,
+            "range": "A142:C142",
+            "cell": "C142"
+          },
+          "observedValue": 1,
+          "storeCode": "B329"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 376,
+            "range": "A376:C376",
+            "cell": "C376"
+          },
+          "observedValue": 2,
+          "storeCode": "B329"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 213,
+            "range": "A213:C213",
+            "cell": "C213"
+          },
+          "observedValue": 2,
+          "storeCode": "B336"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 341,
+            "range": "A341:C341",
+            "cell": "C341"
+          },
+          "observedValue": 1,
+          "storeCode": "B336"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 214,
+            "range": "A214:C214",
+            "cell": "C214"
+          },
+          "observedValue": 2,
+          "storeCode": "B337"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 342,
+            "range": "A342:C342",
+            "cell": "C342"
+          },
+          "observedValue": 1,
+          "storeCode": "B337"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 265,
+            "range": "A265:C265",
+            "cell": "C265"
+          },
+          "observedValue": 2,
+          "storeCode": "B343"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 343,
+            "range": "A343:C343",
+            "cell": "C343"
+          },
+          "observedValue": 1,
+          "storeCode": "B343"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 215,
+            "range": "A215:C215",
+            "cell": "C215"
+          },
+          "observedValue": 2,
+          "storeCode": "B346"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 345,
+            "range": "A345:C345",
+            "cell": "C345"
+          },
+          "observedValue": 3,
+          "storeCode": "B346"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 221,
+            "range": "A221:C221",
+            "cell": "C221"
+          },
+          "observedValue": 3,
+          "storeCode": "B351"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 354,
+            "range": "A354:C354",
+            "cell": "C354"
+          },
+          "observedValue": 1,
+          "storeCode": "B351"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 86,
+            "range": "A86:C86",
+            "cell": "C86"
+          },
+          "observedValue": 1,
+          "storeCode": "B370"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 327,
+            "range": "A327:C327",
+            "cell": "C327"
+          },
+          "observedValue": 2,
+          "storeCode": "B370"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 283,
+            "range": "A283:C283",
+            "cell": "C283"
+          },
+          "observedValue": 2,
+          "storeCode": "B41G"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 377,
+            "range": "A377:C377",
+            "cell": "C377"
+          },
+          "observedValue": 3,
+          "storeCode": "B41G"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 106,
+            "range": "A106:C106",
+            "cell": "C106"
+          },
+          "observedValue": 1,
+          "storeCode": "B500"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 349,
+            "range": "A349:C349",
+            "cell": "C349"
+          },
+          "observedValue": 2,
+          "storeCode": "B500"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 243,
+            "range": "A243:C243",
+            "cell": "C243"
+          },
+          "observedValue": 2,
+          "storeCode": "B506"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "Лист3",
+            "row": 393,
+            "range": "A393:C393",
+            "cell": "C393"
+          },
+          "observedValue": 1,
+          "storeCode": "B506"
+        }
+      ],
+      "affectedIds": [
+        "store-code:2071",
+        "store-code:2142",
+        "store-code:2148",
+        "store-code:2265",
+        "store-code:2276",
+        "store-code:2336",
+        "store-code:2421",
+        "store-code:2425",
+        "store-code:2787",
+        "store-code:B142",
+        "store-code:B171",
+        "store-code:B182",
+        "store-code:B233",
+        "store-code:B235",
+        "store-code:B238",
+        "store-code:B263",
+        "store-code:B264",
+        "store-code:B266",
+        "store-code:B320",
+        "store-code:B324",
+        "store-code:B327",
+        "store-code:B329",
+        "store-code:B336",
+        "store-code:B337",
+        "store-code:B343",
+        "store-code:B346",
+        "store-code:B351",
+        "store-code:B370",
+        "store-code:B41G",
+        "store-code:B500",
+        "store-code:B506"
+      ],
+      "possibleExplanation": "31 repeated codes have different reported count observations. Their effective context is missing.",
+      "recommendedResolution": "Confirm current store/cabinet scope with the source owner. Preserve each raw row and leave cluster assignments unknown.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "CF-23",
+      "subject": "Пицца Мексиканская",
+      "severity": "MEDIUM",
+      "field": "Printed thermal loss percentages and row masses",
+      "scope": "Whole and slice technical ingredient tables. Figures transcribed as separate columns.",
+      "originalFinding": null,
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Состав, rows Перец халапеньо and Соус барбекю"
+          },
+          "observedValue": "Jalapeño 0.030 kg net, 0.020 kg finished and 0.00% thermal loss. BBQ 0.040 kg net, 0.040 kg finished and 33.33% thermal loss.",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Состав, rows Перец халапеньо and Соус барбекю"
+          },
+          "observedValue": "Jalapeño 0.004 kg net, 0.002 kg finished and 0.00% thermal loss. BBQ 0.005 kg net, 0.005 kg finished and 33.33% thermal loss.",
+          "documentDate": "2025-11-28"
+        }
+      ],
+      "affectedIds": [
+        "sku:78039348",
+        "sku:78039349",
+        "technical-card:mexican-whole",
+        "technical-card:mexican-slice"
+      ],
+      "possibleExplanation": "Printed percentages and column-to-column changes have inconsistent apparent arithmetic. The percentage basis or transcription history is unknown.",
+      "recommendedResolution": "Ask the document owner to confirm intended loss and mass definitions. Preserve all original columns.",
+      "missingEvidence": "Current effective applicability and responsible-owner decision.",
+      "approvalRequirements": "Product operations and food safety for operational fields. Assortment owner for commercial scope.",
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    }
+  ],
+  "externalChecks": [
+    {
+      "id": "XR-01",
+      "subject": "Пицца Мексиканская, целая и кусок",
+      "originalFinding": {
+        "id": "XR-01",
+        "subject": "Пицца Мексиканская, целая и кусок",
+        "candidate_plu_labels": [
+          "78039348",
+          "78039349"
+        ],
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "246–249",
+        "html_evidence": "One 998 g card, with a divide-into-eight step and whole/slice storage note.",
+        "missing_evidence": "Both cards and product pick list. Brief filenames alone cannot establish sales identity or portion weight."
+      },
+      "possibleExplanation": "Distinct identified whole and slice SKUs. The PDF header PLUs are blank, and the card associations are supported by titles, product form and workbook/pick-list IDs.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A70:B71"
+          },
+          "observedValue": "78039348 whole title 998 g and 78039349 slice title 123 g."
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 1,
+            "section": "ПИЦЦА 40 СМ"
+          },
+          "observedValue": "78039348 whole.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 2,
+            "section": "ПИЦЦА 40 СМ КУСОК"
+          },
+          "observedValue": "78039349 slice.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Масса готового изделия"
+          },
+          "observedValue": "0.998 kg",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "78039349 Пицца Мексиканская кусок 123г.pdf",
+            "page": 1,
+            "section": "Масса готового изделия"
+          },
+          "observedValue": "0.123 kg",
+          "documentDate": "2025-11-28"
+        }
+      ],
+      "affectedIds": [
+        "sku:78039348",
+        "sku:78039349",
+        "legacy:pz-mexican"
+      ],
+      "status": "EXPLAINED_BY_DIFFERENT_SCOPE",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-02",
+      "subject": "Шаурма и Шаверма, отдельные продажи",
+      "originalFinding": {
+        "id": "XR-02",
+        "subject": "Шаурма и Шаверма, отдельные продажи",
+        "candidate_plu_labels": [],
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "220, 346–361",
+        "html_evidence": "Four combined-name finished recipes with no sales identifier fields.",
+        "missing_evidence": "Technical records, assortment and pick list with exact product PLUs and scope."
+      },
+      "possibleExplanation": "Eight printed PLUs are four paired, distinct Shawarma and Shaverma variants. The guide groups the variants in recipe prose. Code grouping does not approve method equivalence.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A16:B19, A66:B69"
+          },
+          "observedValue": "Four Шаурма and four Шаверма identifiers."
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 3,
+            "section": "Бургер/Шаверма/Шаурма"
+          },
+          "observedValue": "Eight distinct PLUs.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "Памятка по приготовлению шаурмы-шавермы.pdf",
+            "page": 1,
+            "section": "Рецептуры"
+          },
+          "observedValue": "Combined-name 220 g and 170 g recipes.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "sku:78037928",
+        "sku:78037927",
+        "sku:78037930",
+        "sku:78037929",
+        "sku:78039478",
+        "sku:78039480",
+        "sku:78039479",
+        "sku:78039481"
+      ],
+      "status": "EXPLAINED_BY_DIFFERENT_SCOPE",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-03",
+      "subject": "Шаурма сырная и острая",
+      "originalFinding": {
+        "id": "XR-03",
+        "subject": "Шаурма сырная и острая",
+        "candidate_plu_labels": [
+          "78039478",
+          "78039479"
+        ],
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "354–361",
+        "html_evidence": "Two separate 216 g cards, differentiated ingredients and combined shawarma/shaverma names.",
+        "missing_evidence": "Official technical cards, product identifiers, recipe matching and applicability."
+      },
+      "possibleExplanation": "Both cards print their own exact PLUs and both outputs are 0.216 kg. Neither covers a separate Shaverma PLU in its header.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "PLU; Выход готового блюда"
+          },
+          "observedValue": "78039478; 0.216 kg",
+          "documentDate": "2026-02-27"
+        },
+        {
+          "locator": {
+            "filename": "78039479 МЛ Шаурма острая с халапеньо 216г.pdf",
+            "page": 1,
+            "section": "PLU; Выход готового блюда"
+          },
+          "observedValue": "78039479; 0.216 kg",
+          "documentDate": "2026-02-27"
+        },
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A68:B69"
+          },
+          "observedValue": "Exact workbook IDs."
+        }
+      ],
+      "affectedIds": [
+        "sku:78039478",
+        "sku:78039479",
+        "sku:78039480",
+        "sku:78039481"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-04",
+      "subject": "Сэндвичи, выход сборки и вес продажи",
+      "originalFinding": {
+        "id": "XR-04",
+        "subject": "Сэндвичи, выход сборки и вес продажи",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "387–406, 653–661",
+        "html_evidence": "Cards list 208/220/240/230 g with two portions of approximately 104/110/120/115 g respectively. The operating guide says one triangle equals one portion.",
+        "missing_evidence": "Pick-list or authorized PLU-specific sales weights and any actual measured yield."
+      },
+      "possibleExplanation": "The manual's commercial rows describe a sold triangle. The legacy headline masses describe two-triangle assembly. The four named portions corroborate the legacy approximate half values within the documented 21-store program.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 1,
+            "section": "Вводимый ассортимент"
+          },
+          "observedValue": "78038277 tuna 104 g; 78038276 chicken/pepperoni/ham 120 g; 78038275 chicken/mozzarella 115 g; 78038274 turkey/tomato 110 g. All show RUB 169 as documented program prices.",
+          "documentDate": null
+        },
+        {
+          "locator": {
+            "filename": "Мануал сэндвичи в КОК.pdf",
+            "page": 2,
+            "section": "Адресная программа"
+          },
+          "observedValue": "21 named SAP store rows. The p. 1 implementation date is indicative, around 13 July 2026.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "legacy:sand-tuna",
+        "legacy:sand-turkey",
+        "legacy:sand-chick-pep",
+        "legacy:sand-chick-moz",
+        "sku:78038277",
+        "sku:78038276",
+        "sku:78038275",
+        "sku:78038274"
+      ],
+      "status": "EXPLAINED_BY_DIFFERENT_SCOPE",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-05",
+      "subject": "Роллы, вес между источниками",
+      "originalFinding": {
+        "id": "XR-05",
+        "subject": "Роллы, вес между источниками",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "415–506, 599–638",
+        "html_evidence": "Several recipe and set weights are internally comparable. See CF-09 and CF-13 for limited arithmetic checks.",
+        "missing_evidence": "Pick list, photo assortment, and scope-matched technical cards distinguishing output from sales weight."
+      },
+      "possibleExplanation": "Workbook and guide corroborate title masses for multiple rolls. Legacy recipe masses differ for Лава, Дракон Лайт, Филадельфия Лайт and some baked rolls; their measurement stages remain unverified.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A29:B41"
+          },
+          "observedValue": "Commercial title mass observations."
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "РОЛЛЫ"
+          },
+          "observedValue": "Printed names with masses.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [],
+      "status": "EVIDENCE_ADDED",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-06",
+      "subject": "К-пицца, уровни ассортимента",
+      "originalFinding": {
+        "id": "XR-06",
+        "subject": "К-пицца, уровни ассортимента",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "217–218, 267–279",
+        "html_evidence": "UI tab with three records.",
+        "missing_evidence": "Workbook and assortment PDF with explicit cluster/address-program scope."
+      },
+      "possibleExplanation": "Workbook classifies three К-пицца SKUs as по АП. The guide's cumulative pages omit all three. No store eligibility field or rule was supplied.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A58:C60"
+          },
+          "observedValue": "78038429/78038430/78038431 по АП"
+        },
+        {
+          "locator": {
+            "filename": "Памятка_ассортимент_с_фото (1).pdf",
+            "page": 3,
+            "section": "ВЫСОКИЙ КЛАСТЕР"
+          },
+          "observedValue": "К-пицца not in the global list.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [
+        "sku:78038429",
+        "sku:78038430",
+        "sku:78038431"
+      ],
+      "status": "EXPLAINED_BY_DIFFERENT_SCOPE",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-07",
+      "subject": "Покрытие ассортимента и SKU",
+      "originalFinding": {
+        "id": "XR-07",
+        "subject": "Покрытие ассортимента и SKU",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "228–649, 671–677",
+        "html_evidence": "99 recipe records containing route IDs. The 11 SAP-coded retail ingredients belong to a separate guide.",
+        "missing_evidence": "Verified sales SKU master and assortment per applicable scope, needed for products with missing recipes and recipes without applicable PLUs."
+      },
+      "possibleExplanation": "Coverage now records product presence and candidate recipe associations. Lack of a source-to-legacy PLU means those recipe associations need owner review.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Кластеризация_итог_ С ассортиментом по УА.xlsx",
+            "sheet": "E кластеры Много лосося",
+            "range": "A2:B71"
+          },
+          "observedValue": "68 workbook sales identities. Blank rows 43–44."
+        },
+        {
+          "locator": {
+            "filename": "Пик лист КОК.pdf",
+            "page": 1,
+            "section": "ПИЦЦА 40 СМ"
+          },
+          "observedValue": "Example independent printed identifiers.",
+          "documentDate": null
+        }
+      ],
+      "affectedIds": [],
+      "status": "EVIDENCE_ADDED",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-08",
+      "subject": "Перец халапеньо, применимый срок",
+      "originalFinding": {
+        "id": "XR-08",
+        "subject": "Перец халапеньо, применимый срок",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "367–369, 689",
+        "html_evidence": "CF-01 establishes an HTML discrepancy only.",
+        "missing_evidence": "Approved cut-pepper card, shelf-life standard, amendment and store/product applicability."
+      },
+      "possibleExplanation": "The recovered technical card supplies 72 h for the cut state; existing 12 h and 36 h remain conflicting pending applicability and authority review.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Перец халапеньо резаный пф.pdf",
+            "page": 1,
+            "section": "Условия хранения; Срок годности; Технология приготовления"
+          },
+          "observedValue": "Cut 0.5 × 0.5 cm, covered container, +2…+6 °C, no more than 72 h. Header PLU blank. Ingredient row PLU 3706452 identifies the source ingredient.",
+          "documentDate": "2025-11-10"
+        }
+      ],
+      "affectedIds": [
+        "legacy:sh-jalapeno",
+        "technical-material:cut-jalapeno",
+        "ingredient-plu:3706452"
+      ],
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-09",
+      "subject": "Режимы приготовления и таймеры",
+      "originalFinding": {
+        "id": "XR-09",
+        "subject": "Режимы приготовления и таймеры",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "198, 211, 270, 274, 278, 303–324, 348, 352, 356, 360, 1017–1024",
+        "html_evidence": "Whole pizza, К-пицца, salamander, grill, and patty procedures use different scopes and times. Some inline timers represent the upper endpoint of a range or one side of a step.",
+        "missing_evidence": "Approved equipment- and product-specific temperatures, durations, start events and timer semantics."
+      },
+      "possibleExplanation": "Mexican pizza cards and two Shawarma cards provide direct cook evidence that differs from legacy timing. See CF-16 and CF-17.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "78039348 Пицца Мексиканская 998г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 13–14"
+          },
+          "observedValue": "300–350 °C and 4.5–5 min",
+          "documentDate": "2025-11-28"
+        },
+        {
+          "locator": {
+            "filename": "78039478 МЛ Шаурма сырная с чеддером 216г.pdf",
+            "page": 1,
+            "section": "Технология приготовления, 7"
+          },
+          "observedValue": "200 °C and 30–45 s с двух сторон",
+          "documentDate": "2026-02-27"
+        }
+      ],
+      "affectedIds": [
+        "sku:78039348",
+        "sku:78039349",
+        "sku:78039478",
+        "sku:78039479"
+      ],
+      "status": "PENDING_OWNER_APPROVAL",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    },
+    {
+      "id": "XR-10",
+      "subject": "Перец зелёный сладкий зачищенный п/ф",
+      "originalFinding": {
+        "id": "XR-10",
+        "subject": "Перец зелёный сладкий зачищенный п/ф",
+        "evidence_status": "UNVERIFIED",
+        "html_locator": "247–248, 687",
+        "html_evidence": "Mexican pizza lists green pepper strips and the shelf table lists cleaned sweet green pepper.",
+        "missing_evidence": "Technical card establishing material stage, cutting specifications, weights, losses and applicability."
+      },
+      "possibleExplanation": "The green pepper card confirms the cleaned semifinished state, precision cut, mass stages and holding. Its product PLU is blank.",
+      "newEvidence": [
+        {
+          "locator": {
+            "filename": "Перец зеленый сладкий зачищенный пф.pdf",
+            "page": 1,
+            "section": "Состав; Технология приготовления; Условия хранения"
+          },
+          "observedValue": "Gross 1.177 kg, net 1 kg, finished 1 kg; strips 3 cm long and 0.3–0.4 cm thick; +2…+6 °C, no more than 12 h.",
+          "documentDate": "2026-02-18"
+        }
+      ],
+      "affectedIds": [
+        "technical-material:green-pepper",
+        "legacy:pz-mexican"
+      ],
+      "status": "EVIDENCE_ADDED",
+      "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE"
+    }
+  ],
+  "summary": {
+    "originalConflictsRetained": 15,
+    "newConflicts": 8,
+    "externalChecksRetained": 10,
+    "statusCounts": {
+      "PENDING_OWNER_APPROVAL": 11,
+      "INSUFFICIENT_EVIDENCE": 5,
+      "EVIDENCE_ADDED": 11,
+      "RESOLUTION_PROPOSED": 2,
+      "EXPLAINED_BY_DIFFERENT_SCOPE": 4
+    },
+    "criticalOpen": 5,
+    "approvedResolutions": 0
+  }
+}

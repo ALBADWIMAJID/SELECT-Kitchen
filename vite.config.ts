@@ -1,14 +1,23 @@
 import { defineConfig } from 'vite'
 import { isAbsolute, resolve } from 'node:path'
+import { readFileSync } from 'node:fs'
 
 export default defineConfig({
   root: 'app',
-  publicDir: false,
+  base: './',
+  publicDir: 'review-public',
   envDir: false,
   plugins: [
     {
       name: 'application-boundary',
       apply: 'build',
+      generateBundle() {
+        this.emitFile({
+          type: 'asset',
+          fileName: 'assets/golos-OFL.txt',
+          source: readFileSync('app/src/assets/fonts/OFL.txt'),
+        })
+      },
       moduleParsed(module) {
         const path = module.id.split('?')[0]
         if (!path || !isAbsolute(path)) return
@@ -29,7 +38,7 @@ export default defineConfig({
               attrs: {
                 'http-equiv': 'Content-Security-Policy',
                 content:
-                  "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
+                  "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
               },
               injectTo: 'head-prepend',
             },

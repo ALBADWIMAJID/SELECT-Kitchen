@@ -1,0 +1,321 @@
+{
+  "technicalStatus": "COMPLETE",
+  "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "images": {
+    "photos": 74,
+    "verifiedPhotoPlus": 70,
+    "matchStatuses": {
+      "EXACT_IDENTIFIER_MATCH": 66,
+      "SOURCE_SUPPORTED_MATCH": 4,
+      "AMBIGUOUS_MATCH": 4
+    }
+  },
+  "qr": {
+    "symbols": 66,
+    "decodeStatuses": {
+      "DECODED": 66
+    },
+    "payloadTypes": {
+      "NUMERIC": 66
+    },
+    "matchesPrintedPlu": 66
+  },
+  "sources": {
+    "originals": 14,
+    "pdfPages": 31,
+    "worksheets": 2,
+    "missing": [],
+    "legacyMatchesPhase01": true
+  },
+  "counts": {
+    "legacyRecipes": 99,
+    "legacyAddressableCards": 105,
+    "salesSkus": 75,
+    "workbookProducts": 68,
+    "storeRows": 398,
+    "distinctStoreCodes": 316,
+    "technicalCards": 6,
+    "operationalGuides": 5,
+    "fieldObservations": 3527,
+    "recipeMappings": 67,
+    "unmatchedSkus": 8,
+    "unmatchedRecipes": 45,
+    "ingredientUses": 357,
+    "materialLabels": 121,
+    "setComponents": 32,
+    "coverageRows": 75
+  },
+  "assortment": {
+    "low": {
+      "workbookTierCount": 40,
+      "workbookCumulativeCount": 40,
+      "guidePrintedCount": 40,
+      "guideMatchedCount": 40,
+      "sharedCount": 38,
+      "workbookOnlyPlus": [
+        "78037927",
+        "78037929"
+      ],
+      "guideOnlyPlus": [
+        "78038009",
+        "78038012"
+      ],
+      "guideUnmatchedPositions": []
+    },
+    "base": {
+      "workbookTierCount": 17,
+      "workbookCumulativeCount": 57,
+      "guidePrintedCount": 55,
+      "guideMatchedCount": 55,
+      "sharedCount": 53,
+      "workbookOnlyPlus": [
+        "78037927",
+        "78037929",
+        "78039480",
+        "78039481"
+      ],
+      "guideOnlyPlus": [
+        "78038009",
+        "78038012"
+      ],
+      "guideUnmatchedPositions": []
+    },
+    "high": {
+      "workbookTierCount": 8,
+      "workbookCumulativeCount": 65,
+      "guidePrintedCount": 63,
+      "guideMatchedCount": 63,
+      "sharedCount": 61,
+      "workbookOnlyPlus": [
+        "78037927",
+        "78037929",
+        "78039480",
+        "78039481"
+      ],
+      "guideOnlyPlus": [
+        "78038009",
+        "78038012"
+      ],
+      "guideUnmatchedPositions": []
+    }
+  },
+  "conflicts": {
+    "originalConflictsRetained": 15,
+    "newConflicts": 8,
+    "externalChecksRetained": 10,
+    "statusCounts": {
+      "PENDING_OWNER_APPROVAL": 11,
+      "INSUFFICIENT_EVIDENCE": 5,
+      "EVIDENCE_ADDED": 11,
+      "RESOLUTION_PROPOSED": 2,
+      "EXPLAINED_BY_DIFFERENT_SCOPE": 4
+    },
+    "criticalOpen": 5,
+    "approvedResolutions": 0
+  },
+  "pilot": {
+    "formatVersion": 1,
+    "classification": "DEVELOPMENT_ONLY",
+    "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+    "included": {
+      "productIdentityRows": 75,
+      "recipeIndexRows": 99,
+      "categoryRows": 7,
+      "operationalValues": 0
+    },
+    "excluded": {
+      "operationalRecipeCards": 99,
+      "operationalGuideCardsFromLegacy": 3,
+      "defrostProcedures": 3,
+      "shelfRows": 75,
+      "assets": "ALL",
+      "timers": "ALL",
+      "calculators": "ALL",
+      "storeEligibility": "ALL",
+      "commercialQuantitiesAndPrices": "ALL"
+    },
+    "unverifiedCriticalConflictIds": [
+      "CF-01",
+      "CF-02",
+      "CF-03",
+      "CF-16",
+      "CF-17"
+    ],
+    "approvalEvidence": [],
+    "datasetPath": "data/staging/pilot/pilot-dataset.json",
+    "sha256": "1b03aeb66e52c9c5410c525f534ebf6d55fcc448abc2ee0a7da5ab2c155d95c6"
+  },
+  "validation": {
+    "executed": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 2,
+    "checks": [
+      {
+        "id": "V01",
+        "name": "Original source checksums",
+        "status": "PASS",
+        "details": "14 source hashes and 15 historical hashes match"
+      },
+      {
+        "id": "V02",
+        "name": "JSON syntax",
+        "status": "PASS",
+        "details": "Parsed 24 Phase 02 JSON files with duplicate-key detection"
+      },
+      {
+        "id": "V03",
+        "name": "Legacy count parity",
+        "status": "PASS",
+        "details": "99 recipes, 551 recipe steps and 18 batches"
+      },
+      {
+        "id": "V04",
+        "name": "Original card IDs",
+        "status": "PASS",
+        "details": "105 route IDs independently extracted and compared in source order"
+      },
+      {
+        "id": "V05",
+        "name": "Field provenance",
+        "status": "PASS",
+        "details": "Legacy record locators and 3527 source observations resolve"
+      },
+      {
+        "id": "V06",
+        "name": "Identifier string types",
+        "status": "PASS",
+        "details": "75 staged PLUs and 398 store observations use strings"
+      },
+      {
+        "id": "V07",
+        "name": "Unique SKU IDs",
+        "status": "PASS",
+        "details": "75 distinct sales IDs"
+      },
+      {
+        "id": "V08",
+        "name": "Recipe and component references",
+        "status": "PASS",
+        "details": "67 SKU links and 32 set component links resolve"
+      },
+      {
+        "id": "V09",
+        "name": "Material states",
+        "status": "PASS",
+        "details": "121 material labels and 357 use rows preserve source state"
+      },
+      {
+        "id": "V10",
+        "name": "Identifier evidence",
+        "status": "PASS",
+        "details": "Each SKU traces to an actual source identifier and locator"
+      },
+      {
+        "id": "V11",
+        "name": "Whole and slice identity",
+        "status": "PASS",
+        "details": "9 whole/slice pairs have separate IDs and scopes"
+      },
+      {
+        "id": "V12",
+        "name": "Shawarma and Shaverma identity",
+        "status": "PASS",
+        "details": "8 distinct regional-name variant SKUs"
+      },
+      {
+        "id": "V13",
+        "name": "Guide inclusion rule",
+        "status": "PASS",
+        "details": "Guide [40, 55, 63] and cumulative workbook [40, 57, 65]"
+      },
+      {
+        "id": "V14",
+        "name": "Unknown store and program membership",
+        "status": "PASS",
+        "details": "No inferred tiers. 21 historical sandwich-program rows remain scoped."
+      },
+      {
+        "id": "V15",
+        "name": "Asset paths and checksums",
+        "status": "PASS",
+        "details": "74 photo and 66 QR files resolve and match hashes"
+      },
+      {
+        "id": "V16",
+        "name": "Asset evidence",
+        "status": "PASS",
+        "details": "Each asset has a PDF page and crop/object evidence"
+      },
+      {
+        "id": "V17",
+        "name": "QR print and decode fields",
+        "status": "PASS",
+        "details": "66 original-symbol records separate print and payload fields"
+      },
+      {
+        "id": "V18",
+        "name": "Phase 01 conflicts preserved",
+        "status": "PASS",
+        "details": "15 original findings and 10 follow-ups retained"
+      },
+      {
+        "id": "V19",
+        "name": "Unapproved instructions excluded",
+        "status": "PASS",
+        "details": "5 critical findings gated and no actionable fields present"
+      },
+      {
+        "id": "V20",
+        "name": "Distinct mass stages",
+        "status": "PASS",
+        "details": "Technical, title, recipe and sales mass fields stay distinct"
+      },
+      {
+        "id": "V21",
+        "name": "Missing information explicit",
+        "status": "PASS",
+        "details": "8 SKU and 45 recipe gaps are explicit"
+      },
+      {
+        "id": "V22",
+        "name": "Credential marker scan",
+        "status": "PASS",
+        "details": "Checked staged fields for credential markers. Screenshot redaction covered by PDF/asset review."
+      },
+      {
+        "id": "V23",
+        "name": "Deterministic rerun",
+        "status": "PASS",
+        "details": "Legacy snapshot and 9 generated JSON outputs match byte for byte"
+      },
+      {
+        "id": "V24",
+        "name": "Local staging visibility",
+        "status": "PASS",
+        "details": "All generated images are in private staging. No public or deployment directory exists."
+      },
+      {
+        "id": "V25",
+        "name": "Current store assignment verification",
+        "status": "SKIP",
+        "details": "No authoritative store-to-cluster rules or address-program store list supplied."
+      },
+      {
+        "id": "V26",
+        "name": "Operational approval decision",
+        "status": "SKIP",
+        "details": "Requires documented food-safety, product-operations and release-owner decisions."
+      }
+    ]
+  },
+  "openIssues": [
+    "CF-01",
+    "CF-02",
+    "CF-03",
+    "CF-16",
+    "CF-17",
+    "Current store assignments and commercial scope",
+    "Owner approval"
+  ]
+}

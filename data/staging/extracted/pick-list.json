@@ -1,0 +1,1467 @@
+{
+  "formatVersion": 1,
+  "approvalStatus": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "productRowsByPage": {
+    "1": 13,
+    "2": 8,
+    "3": 10,
+    "4": 20,
+    "5": 15,
+    "6": 0,
+    "7": 0
+  },
+  "records": [
+    {
+      "plu": "78037901",
+      "productName": "Пицца ПЕППЕРОНИ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          46.68,
+          616.97,
+          163.9,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.68,
+          652.3
+        ]
+      },
+      "photoId": "photo:pick:78037901",
+      "qrId": "qr:pick:78037901"
+    },
+    {
+      "plu": "78037899",
+      "productName": "Пицца МЯСНАЯ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          166.34,
+          613.77,
+          279.5,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          652.3
+        ]
+      },
+      "photoId": "photo:pick:78037899",
+      "qrId": "qr:pick:78037899"
+    },
+    {
+      "plu": "78037897",
+      "productName": "Пицца МАРГАРИТА",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          300.53,
+          613.77,
+          431.85,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          300.53,
+          652.3
+        ]
+      },
+      "photoId": "photo:pick:78037897",
+      "qrId": "qr:pick:78037897"
+    },
+    {
+      "plu": "78037903",
+      "productName": "Пицца ЧЕТЫРЕ СЫРА",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          437.74,
+          615.27,
+          553.3,
+          754.021
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          437.74,
+          664.3
+        ]
+      },
+      "photoId": "photo:pick:78037903",
+      "qrId": "qr:pick:78037903"
+    },
+    {
+      "plu": "78037893",
+      "productName": "Пицца ВЕТЧИНА-ГРИБЫ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          45.6,
+          475.02,
+          164.1,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.6,
+          523.27
+        ]
+      },
+      "photoId": "photo:pick:78037893",
+      "qrId": "qr:pick:78037893"
+    },
+    {
+      "plu": "78037889",
+      "productName": "Пицца BBQ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          166.34,
+          474.27,
+          278.75,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          511.27
+        ]
+      },
+      "photoId": "photo:pick:78037889",
+      "qrId": "qr:pick:78037889"
+    },
+    {
+      "plu": "78039348",
+      "productName": "Пицца МЕКСИКАНСКАЯ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          299.69,
+          477.27,
+          429.6,
+          611.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          299.69,
+          511.27
+        ]
+      },
+      "photoId": "photo:pick:78039348",
+      "qrId": "qr:pick:78039348"
+    },
+    {
+      "plu": "78037891",
+      "productName": "Пицца АЛЬФРЕДО",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          438.94,
+          477.27,
+          551.8,
+          611.522
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          438.94,
+          511.27
+        ]
+      },
+      "photoId": "photo:pick:78037891",
+      "qrId": "qr:pick:78037891"
+    },
+    {
+      "plu": "78039432",
+      "productName": "Пицца ТОМ-ЯМ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          45.36,
+          349.23,
+          163.55,
+          472.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.36,
+          388.25
+        ]
+      },
+      "photoId": "photo:pick:78039432",
+      "qrId": "qr:pick:78039432"
+    },
+    {
+      "plu": "78037902",
+      "productName": "Пицца ПЕППЕРОНИ кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          45.6,
+          65.657,
+          163.9,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.6,
+          112.82
+        ]
+      },
+      "photoId": "photo:pick:78037902",
+      "qrId": "qr:pick:78037902"
+    },
+    {
+      "plu": "78037900",
+      "productName": "Пицца МЯСНАЯ кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          166.34,
+          62.457,
+          279.65,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          112.82
+        ]
+      },
+      "photoId": "photo:pick:78037900",
+      "qrId": "qr:pick:78037900"
+    },
+    {
+      "plu": "78037898",
+      "productName": "Пицца МАРГАРИТА кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          298.82,
+          62.457,
+          432.0,
+          198.953
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          300.05,
+          112.82
+        ]
+      },
+      "photoId": "photo:pick:78037898",
+      "qrId": "qr:pick:78037898"
+    },
+    {
+      "plu": "78037904",
+      "productName": "Пицца ЧЕТЫРЕ СЫРА кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 1,
+        "cropRegionPoints": [
+          437.74,
+          63.957,
+          553.45,
+          198.96
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          437.74,
+          112.82
+        ]
+      },
+      "photoId": "photo:pick:78037904",
+      "qrId": "qr:pick:78037904"
+    },
+    {
+      "plu": "78037894",
+      "productName": "Пицца ВЕТЧИНА-ГРИБЫ кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          40.15,
+          613.02,
+          164.1,
+          754.021
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.36,
+          661.3
+        ]
+      },
+      "photoId": "photo:pick:78037894",
+      "qrId": "qr:pick:78037894"
+    },
+    {
+      "plu": "78037890",
+      "productName": "Пицца BBQ кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          166.34,
+          612.27,
+          278.9,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          166.34,
+          649.3
+        ]
+      },
+      "photoId": "photo:pick:78037890",
+      "qrId": "qr:pick:78037890"
+    },
+    {
+      "plu": "78039349",
+      "productName": "Пицца МЕКСИКАНСКАЯ кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          299.81,
+          613.02,
+          430.5,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          299.81,
+          661.3
+        ]
+      },
+      "photoId": "photo:pick:78039349",
+      "qrId": "qr:pick:78039349"
+    },
+    {
+      "plu": "78037892",
+      "productName": "Пицца АЛЬФРЕДО кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          438.1,
+          615.27,
+          551.95,
+          754.017
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          438.1,
+          661.3
+        ]
+      },
+      "photoId": "photo:pick:78037892",
+      "qrId": "qr:pick:78037892"
+    },
+    {
+      "plu": "78039484",
+      "productName": "Пицца ТОМ ЯМ кусок",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          44.76,
+          483.12,
+          164.379,
+          608.43
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          44.76,
+          526.75
+        ]
+      },
+      "photoId": "photo:pick:78039484",
+      "qrId": "qr:pick:78039484"
+    },
+    {
+      "plu": "78038429",
+      "productName": "К-пицца бургер",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          42.84,
+          263.79,
+          159.603,
+          382.441
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          42.84,
+          301.61
+        ]
+      },
+      "photoId": "photo:pick:78038429",
+      "qrId": "qr:pick:78038429"
+    },
+    {
+      "plu": "78038430",
+      "productName": "К-пицца мясная гриль",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          174.5,
+          266.21,
+          290.37,
+          382.44
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.5,
+          301.61
+        ]
+      },
+      "photoId": "photo:pick:78038430",
+      "qrId": "qr:pick:78038430"
+    },
+    {
+      "plu": "78038431",
+      "productName": "К-пицца пепперони барбекю",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 2,
+        "cropRegionPoints": [
+          308.21,
+          264.34,
+          421.9,
+          382.44
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          308.21,
+          301.61
+        ]
+      },
+      "photoId": "photo:pick:78038431",
+      "qrId": "qr:pick:78038431"
+    },
+    {
+      "plu": "78037933",
+      "productName": "Бургер гриль с сыром",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          41.88,
+          619.47,
+          157.32,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          41.88,
+          666.82
+        ]
+      },
+      "photoId": "photo:pick:78037933",
+      "qrId": "qr:pick:78037933"
+    },
+    {
+      "plu": "78037934",
+      "productName": "Чикенбургер с хрустящим беконом",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          169.7,
+          616.27,
+          291.35,
+          754.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          169.7,
+          666.82
+        ]
+      },
+      "photoId": "photo:pick:78037934",
+      "qrId": "qr:pick:78037934"
+    },
+    {
+      "plu": "78037929",
+      "productName": "Шаверма 220г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          304.49,
+          616.27,
+          428.7,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          304.49,
+          654.82
+        ]
+      },
+      "photoId": "photo:pick:78037929",
+      "qrId": "qr:pick:78037929"
+    },
+    {
+      "plu": "78037927",
+      "productName": "Шаверма мини 170г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          434.35,
+          617.77,
+          552.82,
+          753.978
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          434.35,
+          654.82
+        ]
+      },
+      "photoId": "photo:pick:78037927",
+      "qrId": "qr:pick:78037927"
+    },
+    {
+      "plu": "78039481",
+      "productName": "Шаверма острая с халапеньо 216г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          42.12,
+          484.74,
+          157.725,
+          614.018
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          42.12,
+          528.79
+        ]
+      },
+      "photoId": "photo:pick:78039481",
+      "qrId": "qr:pick:78039481"
+    },
+    {
+      "plu": "78039480",
+      "productName": "Шаверма сырная с чеддером 216г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          168.74,
+          480.39,
+          292.2,
+          614.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          168.74,
+          528.79
+        ]
+      },
+      "photoId": "photo:pick:78039480",
+      "qrId": "qr:pick:78039480"
+    },
+    {
+      "plu": "78037930",
+      "productName": "Шаурма 220г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          296.45,
+          481.47,
+          410.6,
+          614.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          296.45,
+          516.79
+        ]
+      },
+      "photoId": "photo:pick:78037930",
+      "qrId": "qr:pick:78037930"
+    },
+    {
+      "plu": "78039479",
+      "productName": "Шаурма острая с халапеньо 216г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          41.28,
+          340.5,
+          159.8,
+          471.218
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          41.28,
+          387.41
+        ]
+      },
+      "photoId": "photo:pick:78039479",
+      "qrId": "qr:pick:78039479"
+    },
+    {
+      "plu": "78039478",
+      "productName": "Шаурма сырная с чеддером 216г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          169.34,
+          336.17,
+          292.068,
+          471.216
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          169.34,
+          387.41
+        ]
+      },
+      "photoId": "photo:pick:78039478",
+      "qrId": "qr:pick:78039478"
+    },
+    {
+      "plu": "78037928",
+      "productName": "Шаурма мини 170г",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 3,
+        "cropRegionPoints": [
+          296.45,
+          338.07,
+          411.75,
+          471.22
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          296.45,
+          375.41
+        ]
+      },
+      "photoId": "photo:pick:78037928",
+      "qrId": "qr:pick:78037928"
+    },
+    {
+      "plu": "78037980",
+      "productName": "Мини ролл с огурцом",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          45.12,
+          624.97,
+          163.1,
+          754.016
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.12,
+          660.22
+        ]
+      },
+      "photoId": "photo:pick:78037980",
+      "qrId": "qr:pick:78037980"
+    },
+    {
+      "plu": "78037979",
+      "productName": "Мини ролл с филе форели",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.26,
+          621.77,
+          299.75,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.26,
+          660.22
+        ]
+      },
+      "photoId": "photo:pick:78037979",
+      "qrId": "qr:pick:78037979"
+    },
+    {
+      "plu": "78038010",
+      "productName": "Ролл Филадельфия Лайт",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          306.7,
+          621.77,
+          425.8,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          310.13,
+          672.22
+        ]
+      },
+      "photoId": "photo:pick:78038010",
+      "qrId": "qr:pick:78038010"
+    },
+    {
+      "plu": "78038009",
+      "productName": "Ролл Филадельфия",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          434.13,
+          623.27,
+          557.35,
+          754.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.07,
+          660.22
+        ]
+      },
+      "photoId": "photo:pick:78038009",
+      "qrId": "qr:pick:78038009"
+    },
+    {
+      "plu": "78038020",
+      "productName": "Ролл Сяке Маки",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          43.5,
+          489.52,
+          163.55,
+          619.17
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          44.76,
+          525.79
+        ]
+      },
+      "photoId": "photo:pick:78038020",
+      "qrId": "qr:pick:78038020"
+    },
+    {
+      "plu": "78038016",
+      "productName": "Ролл с креветкой и соусом манго",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.5,
+          488.77,
+          299.0,
+          619.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.5,
+          537.79
+        ]
+      },
+      "photoId": "photo:pick:78038016",
+      "qrId": "qr:pick:78038016"
+    },
+    {
+      "plu": "78038019",
+      "productName": "Ролл с филе форели и соусом манго",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          305.95,
+          490.27,
+          434.3,
+          619.519
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          310.13,
+          537.79
+        ]
+      },
+      "photoId": "photo:pick:78038019",
+      "qrId": "qr:pick:78038019"
+    },
+    {
+      "plu": "78038011",
+      "productName": "Ролл Снежная Калифорния",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          433.77,
+          491.77,
+          555.85,
+          619.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          437.86,
+          537.79
+        ]
+      },
+      "photoId": "photo:pick:78038011",
+      "qrId": "qr:pick:78038011"
+    },
+    {
+      "plu": "78038015",
+      "productName": "Ролл Дракон Лайт",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          46.08,
+          343.97,
+          163.1,
+          473.017
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.08,
+          379.25
+        ]
+      },
+      "photoId": "photo:pick:78038015",
+      "qrId": "qr:pick:78038015"
+    },
+    {
+      "plu": "78038012",
+      "productName": "Ролл Дракон",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.74,
+          340.77,
+          299.75,
+          473.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.74,
+          379.25
+        ]
+      },
+      "photoId": "photo:pick:78038012",
+      "qrId": "qr:pick:78038012"
+    },
+    {
+      "plu": "78037977",
+      "productName": "Лава ролл с креветкой",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          310.49,
+          340.77,
+          425.8,
+          473.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          310.49,
+          379.25
+        ]
+      },
+      "photoId": "photo:pick:78037977",
+      "qrId": "qr:pick:78037977"
+    },
+    {
+      "plu": "78037978",
+      "productName": "Лава ролл с филе форели",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          436.27,
+          342.27,
+          557.35,
+          473.025
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          436.27,
+          379.25
+        ]
+      },
+      "photoId": "photo:pick:78037978",
+      "qrId": "qr:pick:78037978"
+    },
+    {
+      "plu": "78038017",
+      "productName": "Ролл запеченный с огурцом",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          45.6,
+          208.02,
+          163.55,
+          338.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.44,
+          256.25
+        ]
+      },
+      "photoId": "photo:pick:78038017",
+      "qrId": "qr:pick:78038017"
+    },
+    {
+      "plu": "78038018",
+      "productName": "Ролл Калифорния запеченный",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.5,
+          207.27,
+          299.0,
+          338.521
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.5,
+          256.25
+        ]
+      },
+      "photoId": "photo:pick:78038018",
+      "qrId": "qr:pick:78038018"
+    },
+    {
+      "plu": "78037976",
+      "productName": "Гунканы с сурими",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          309.89,
+          205.81,
+          425.25,
+          338.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.89,
+          256.25
+        ]
+      },
+      "photoId": "photo:pick:78037976",
+      "qrId": "qr:pick:78037976"
+    },
+    {
+      "plu": "78038047",
+      "productName": "Ролл ОКИНАВА",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          432.27,
+          208.57,
+          556.7,
+          338.521
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.67,
+          244.25
+        ]
+      },
+      "photoId": "photo:pick:78038047",
+      "qrId": "qr:pick:78038047"
+    },
+    {
+      "plu": "78038048",
+      "productName": "Ролл Осака",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          39.0,
+          74.27,
+          163.3,
+          203.516
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          44.52,
+          121.7
+        ]
+      },
+      "photoId": "photo:pick:78038048",
+      "qrId": "qr:pick:78038048"
+    },
+    {
+      "plu": "78038051",
+      "productName": "Ролл Самурай",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          174.62,
+          71.828,
+          299.5,
+          203.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          174.62,
+          121.7
+        ]
+      },
+      "photoId": "photo:pick:78038051",
+      "qrId": "qr:pick:78038051"
+    },
+    {
+      "plu": "78039346",
+      "productName": "Фреш ролл с форелью спайси",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          305.95,
+          80.775,
+          424.85,
+          203.065
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.05,
+          121.7
+        ]
+      },
+      "photoId": "photo:pick:78039346",
+      "qrId": "qr:pick:78039346"
+    },
+    {
+      "plu": "78039344",
+      "productName": "Ролл с креветкой спайси и соусом унаги",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 4,
+        "cropRegionPoints": [
+          429.77,
+          80.802,
+          553.98,
+          202.99
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.31,
+          121.7
+        ]
+      },
+      "photoId": "photo:pick:78039344",
+      "qrId": "qr:pick:78039344"
+    },
+    {
+      "plu": "78038081",
+      "productName": "Сет №1",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          45.96,
+          633.82,
+          159.5,
+          755.517
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          45.96,
+          661.78
+        ]
+      },
+      "photoId": "photo:pick:78038081",
+      "qrId": "qr:pick:78038081"
+    },
+    {
+      "plu": "78039674",
+      "productName": "Сет №2",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          173.66,
+          635.87,
+          299.939,
+          755.514
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          173.66,
+          661.78
+        ]
+      },
+      "photoId": "photo:pick:78039674",
+      "qrId": "qr:pick:78039674"
+    },
+    {
+      "plu": "78038082",
+      "productName": "Сет СУМО",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          309.05,
+          630.72,
+          421.4,
+          755.52
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.05,
+          661.78
+        ]
+      },
+      "photoId": "photo:pick:78038082",
+      "qrId": "qr:pick:78038082"
+    },
+    {
+      "plu": "78038080",
+      "productName": "Сет НА ДВОИХ",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          435.07,
+          632.22,
+          553.62,
+          755.519
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.07,
+          661.78
+        ]
+      },
+      "photoId": "photo:pick:78038080",
+      "qrId": "qr:pick:78038080"
+    },
+    {
+      "plu": "78038123",
+      "productName": "Сет Мини с огурцом и Мини с филе форели",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          46.44,
+          498.47,
+          163.55,
+          628.47
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.44,
+          546.67
+        ]
+      },
+      "photoId": "photo:pick:78038123",
+      "qrId": "qr:pick:78038123"
+    },
+    {
+      "plu": "78038079",
+      "productName": "Сет Ролл Филадельфия лайт и Ролл снежная калифорния",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          173.66,
+          499.22,
+          298.25,
+          628.47
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          173.66,
+          546.67
+        ]
+      },
+      "photoId": "photo:pick:78038079",
+      "qrId": "qr:pick:78038079"
+    },
+    {
+      "plu": "78038078",
+      "productName": "Сет Ролл Филадельфия и Ролл Снежная Калифорния",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          309.29,
+          499.22,
+          423.63,
+          628.468
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          309.29,
+          546.67
+        ]
+      },
+      "photoId": "photo:pick:78038078",
+      "qrId": "qr:pick:78038078"
+    },
+    {
+      "plu": "78038129",
+      "productName": "Сет Лайт",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          46.2,
+          374.77,
+          158.27,
+          493.97
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          46.2,
+          400.13
+        ]
+      },
+      "photoId": "photo:pick:78038129",
+      "qrId": "qr:pick:78038129"
+    },
+    {
+      "plu": "78038131",
+      "productName": "Сет Премиум",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          171.14,
+          370.97,
+          279.72,
+          493.97
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          171.14,
+          400.13
+        ]
+      },
+      "photoId": "photo:pick:78038131",
+      "qrId": "qr:pick:78038131"
+    },
+    {
+      "plu": "78038132",
+      "productName": "Сет Фукуи",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          296.33,
+          373.52,
+          415.579,
+          493.968
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          296.33,
+          400.13
+        ]
+      },
+      "photoId": "photo:pick:78038132",
+      "qrId": "qr:pick:78038132"
+    },
+    {
+      "plu": "78038077",
+      "productName": "Япо-буррито сурими",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          40.68,
+          197.67,
+          152.475,
+          318.82
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          40.68,
+          241.37
+        ]
+      },
+      "photoId": "photo:pick:78038077",
+      "qrId": "qr:pick:78038077"
+    },
+    {
+      "plu": "78038075",
+      "productName": "Онигири с креветкой и сурими спайс",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          165.62,
+          195.82,
+          284.7,
+          318.82
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          165.62,
+          241.37
+        ]
+      },
+      "photoId": "photo:pick:78038075",
+      "qrId": "qr:pick:78038075"
+    },
+    {
+      "plu": "78038076",
+      "productName": "Онигири с филе форели спайс",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          300.29,
+          196.32,
+          422.03,
+          318.821
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          300.29,
+          241.37
+        ]
+      },
+      "photoId": "photo:pick:78038076",
+      "qrId": "qr:pick:78038076"
+    },
+    {
+      "plu": "78039345",
+      "productName": "Япо-буррито с креветкой спайси",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          435.43,
+          194.82,
+          558.9,
+          318.819
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          435.43,
+          241.37
+        ]
+      },
+      "photoId": "photo:pick:78039345",
+      "qrId": "qr:pick:78039345"
+    },
+    {
+      "plu": "78038514",
+      "productName": "Боул с рисом из мяса курицы запеченной с соусом спайси",
+      "source": {
+        "filename": "Пик лист КОК.pdf",
+        "sourcePath": "SELECT_missing_sources/sources/Пик лист КОК.pdf",
+        "pageNumber": 5,
+        "cropRegionPoints": [
+          52.44,
+          64.97,
+          162.809,
+          185.02
+        ],
+        "coordinateSystem": "PDF bottom-left x0,y0,x1,y1 in points",
+        "printedPluBaselinePoints": [
+          52.44,
+          105.14
+        ]
+      },
+      "photoId": "photo:pick:78038514",
+      "qrId": "qr:pick:78038514"
+    }
+  ]
+}
