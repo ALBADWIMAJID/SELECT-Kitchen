@@ -1,0 +1,515 @@
+{
+  "phase": "04",
+  "asOf": "2026-12-09",
+  "technicalStatus": "COMPLETE",
+  "visibility": "MANAGEMENT_REVIEW",
+  "operationalApproval": "NOT_APPROVED_FOR_OPERATIONAL_USE",
+  "coverage": {
+    "products": 75,
+    "recipes": 99,
+    "legacyCards": 105,
+    "steps": 565,
+    "shelfRecords": 75,
+    "photos": 74,
+    "mappedSkus": 70,
+    "missingPhotos": [
+      "4130566",
+      "4130670",
+      "78038314",
+      "78038426",
+      "78038428"
+    ],
+    "qr": 66,
+    "pdfEntries": 12,
+    "pdfPages": 31,
+    "byteExactPdfs": 11,
+    "criticalConflicts": [
+      "CF-01",
+      "CF-02",
+      "CF-03",
+      "CF-16",
+      "CF-17"
+    ],
+    "batchTables": 18,
+    "timerDefinitions": 44,
+    "materialLabels": 121,
+    "ingredientUses": 357,
+    "setComponents": 32,
+    "sourceObservations": 3527,
+    "conflicts": 23
+  },
+  "verification": {
+    "sourceHashes": 14,
+    "historicalReportHashes": 15,
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "reviewReproduction": "PASS",
+    "qrDecodes": 66,
+    "phase02": {
+      "passed": 24,
+      "failed": 0,
+      "skipped": 2
+    },
+    "vitest": {
+      "passed": 41,
+      "failed": 0,
+      "skipped": 0
+    },
+    "playwright": {
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0
+    },
+    "automatedAccessibilityViolations": 0,
+    "viewports": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      430,
+      768,
+      1024,
+      1440
+    ],
+    "physicalDevicesTested": false,
+    "combined": {
+      "passed": 89,
+      "failed": 0,
+      "skipped": 2
+    }
+  },
+  "build": {
+    "files": 235,
+    "bytes": 11409817,
+    "bytesByExtension": {
+      ".html": 1037,
+      ".woff2": 59948,
+      ".txt": 4394,
+      ".css": 17746,
+      ".js": 152548,
+      ".json": 3438640,
+      ".pdf": 6355280,
+      ".webp": 1315684,
+      ".png": 64540
+    },
+    "assetAudit": "PASS",
+    "cleanCheckout": "PASS",
+    "basePathTest": "/kitchen/"
+  },
+  "performance": {
+    "searchMs": {
+      "before": {
+        "p50": 0.0192,
+        "p95": 0.0407,
+        "records": 174
+      },
+      "after": {
+        "p50": 0.0404,
+        "p95": 0.0762,
+        "records": 192
+      }
+    },
+    "beforeBrowser": [
+      {
+        "width": 390,
+        "shift": 0,
+        "lcp": 152,
+        "fcp": 104,
+        "fonts": []
+      },
+      {
+        "width": 1440,
+        "shift": 0,
+        "lcp": 128,
+        "fcp": 44,
+        "fonts": []
+      }
+    ],
+    "afterBrowser": [
+      {
+        "width": 390,
+        "shift": 0,
+        "lcp": 308,
+        "fcp": 104,
+        "transfer": 312332,
+        "resourceCount": 12,
+        "loadedFonts": true
+      },
+      {
+        "width": 1440,
+        "shift": 0,
+        "lcp": 224,
+        "fcp": 32,
+        "transfer": 312332,
+        "resourceCount": 12,
+        "loadedFonts": true
+      }
+    ]
+  },
+  "designSkill": {
+    "name": "impeccable",
+    "version": "4.13.6",
+    "upstreamCommit": "cfbddd632568e4d04a591ed7d5aec543c71cc32e",
+    "mode": "manual application of installed playbooks",
+    "cliInvocations": []
+  },
+  "visualEvidence": {
+    "count": 85,
+    "comparisons": 12,
+    "files": [
+      {
+        "path": "docs/phase-04/screenshots/01-home-desktop.png",
+        "sha256": "cc17b4e54ef1bf5ed449581d283879aa69dd52a4b911b76d8a4d834f9529f564"
+      },
+      {
+        "path": "docs/phase-04/screenshots/01-home-mobile.png",
+        "sha256": "534b34beb6d8a064248c68d1c6fb4300500fc86f424f9c9f5a0da854ef8679fa"
+      },
+      {
+        "path": "docs/phase-04/screenshots/02-catalog-320.png",
+        "sha256": "6039cfa52b62d2a9eff2294ffa2007e08af0cc3241c10a4bd3259823390d943a"
+      },
+      {
+        "path": "docs/phase-04/screenshots/02-catalog-430.png",
+        "sha256": "a2d28dec56858eee0e35b596300bd621fcbb49703c7fc84737f5a5f97779fc3d"
+      },
+      {
+        "path": "docs/phase-04/screenshots/02-catalog-desktop.png",
+        "sha256": "15523c9b9e6f9cad62aeeb1e8359c8b14d05308721d3cc66764010f9b5d1af5a"
+      },
+      {
+        "path": "docs/phase-04/screenshots/02-catalog-mobile.png",
+        "sha256": "27a010a439c0bcdd5e79f37515263b5c181143f2da3bb7d0aaba1ad76da5be1b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/03-search-desktop.png",
+        "sha256": "85ee67aa0dc2d34cdc0bf642a0997fe01108f1d71a4e12ae254d9e14b38491d3"
+      },
+      {
+        "path": "docs/phase-04/screenshots/03-search-mobile.png",
+        "sha256": "7affd1bd4469cc63f69909f96e5194949aced7146bd73742fcb8c42504359d47"
+      },
+      {
+        "path": "docs/phase-04/screenshots/04-pizza-product-desktop.png",
+        "sha256": "de401a55b8bc5ab98a43522cd4906211e58ef88a74a16e32d32c0c5122bb9d4c"
+      },
+      {
+        "path": "docs/phase-04/screenshots/04-pizza-product-mobile.png",
+        "sha256": "a4ee6c47e828bc10bde20ce22c2d342ff2316468f644816d92be69d55abd68e7"
+      },
+      {
+        "path": "docs/phase-04/screenshots/05-shawarma-product-desktop.png",
+        "sha256": "5c089ea657a17475622678e557a9bb9e864127f00fd3ac805f207ba217c1ea0b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/05-shawarma-product-mobile.png",
+        "sha256": "7ed7cac40868f2e71cabf9e4d3a25f78d735d462b2c950ec0be6111dc24d24de"
+      },
+      {
+        "path": "docs/phase-04/screenshots/06-roll-product-desktop.png",
+        "sha256": "6542ed2fc0011360ae2e0b48d226a58d144ae0d323d13995f5838c6adcf53186"
+      },
+      {
+        "path": "docs/phase-04/screenshots/06-roll-product-mobile.png",
+        "sha256": "1232dba527019709747d90e67ece81008aa0068ad58ad0950b0515940c3849ea"
+      },
+      {
+        "path": "docs/phase-04/screenshots/07-sandwich-product-desktop.png",
+        "sha256": "9ac968176433bc4c5c3b8a24cbb58e53ced7a80fced4bb537ed3470d67106df4"
+      },
+      {
+        "path": "docs/phase-04/screenshots/07-sandwich-product-mobile.png",
+        "sha256": "aa6b10c3c06851e15a39feac55b77a1e1f40f1e5add02e8eaaa7eeba34515ee1"
+      },
+      {
+        "path": "docs/phase-04/screenshots/08-recipe-desktop.png",
+        "sha256": "40ea8a5616433132e2204afb027e5da5171bda3d05f97cd61583d74218296837"
+      },
+      {
+        "path": "docs/phase-04/screenshots/08-recipe-mobile.png",
+        "sha256": "c2f9f1701040b9a34dc3cb1b76587183954294a6790af8ffd6bc2e991849384b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/09-preparation-steps-320.png",
+        "sha256": "1f0cea351bbed04d2e76b8c6ec3783fd88188487638c78f6489278e9451d6b16"
+      },
+      {
+        "path": "docs/phase-04/screenshots/09-preparation-steps-430.png",
+        "sha256": "ec1c528b8d4e456e04cf3d9e875039e3f62318273c4bfce0c975db8983c650a8"
+      },
+      {
+        "path": "docs/phase-04/screenshots/09-preparation-steps-desktop.png",
+        "sha256": "dd305d358e9cbba1ae10b030eb2f9b2d2006c7e7f8a475a825cf8bb1a959aada"
+      },
+      {
+        "path": "docs/phase-04/screenshots/09-preparation-steps-mobile.png",
+        "sha256": "c14e70b13081ebc222739ddaf0b3045467fa50e63a94db8bdcfecb1aeb78ced8"
+      },
+      {
+        "path": "docs/phase-04/screenshots/10-ingredients-desktop.png",
+        "sha256": "a53cbdd44e36687669df5557b4db60652cfc6b533fa77791270997febf601aa4"
+      },
+      {
+        "path": "docs/phase-04/screenshots/10-ingredients-mobile.png",
+        "sha256": "bcf68f71c4468552807e162ce2dd92cd8854021ecf45eb7e855663c8515fb35f"
+      },
+      {
+        "path": "docs/phase-04/screenshots/11-batch-table-desktop.png",
+        "sha256": "2737f3a1995ef145b3c6ecbe8850e2828dee0ce29b51539550b56fdafa7345e4"
+      },
+      {
+        "path": "docs/phase-04/screenshots/11-batch-table-mobile.png",
+        "sha256": "1d6b6ef4fb87787007de6082072037e835a0cf1f0b4052695b141b17ce04d9f4"
+      },
+      {
+        "path": "docs/phase-04/screenshots/12-shelf-life-desktop.png",
+        "sha256": "62281e54d460dd5cd91c949ec7f76c4a78eb08a999bba1567e55397047bc9c1e"
+      },
+      {
+        "path": "docs/phase-04/screenshots/12-shelf-life-mobile.png",
+        "sha256": "67506a8e468b041b55e7b09d2d91fe2c46067e3d15083a5da39750c1cba29cce"
+      },
+      {
+        "path": "docs/phase-04/screenshots/13-defrost-desktop.png",
+        "sha256": "8020f31ea655fbf1bb457e1f6e9269d24827e33b56384f289a616d1756e1f473"
+      },
+      {
+        "path": "docs/phase-04/screenshots/13-defrost-mobile.png",
+        "sha256": "09cbec92eb5a90c0b96912917d0d2c4a1dfcf4d6b0d3e9c10cad991b6a64f250"
+      },
+      {
+        "path": "docs/phase-04/screenshots/14-assortment-desktop.png",
+        "sha256": "12fe245b5520d02157baa4474359cdc001ca7358c073970db3193e02d6252ec3"
+      },
+      {
+        "path": "docs/phase-04/screenshots/14-assortment-mobile.png",
+        "sha256": "86d5576ebdaba2c4cc3d0fe49cdbc8be0d13086914b9a48ea14b1d23ac599b0b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/15-pick-list-desktop.png",
+        "sha256": "d4c46b28f5a39fc8b6bbafd9dbc7ee1f9f26f2c1c2b7cccc810e39a2f7ca9bd3"
+      },
+      {
+        "path": "docs/phase-04/screenshots/15-pick-list-mobile.png",
+        "sha256": "0694588c9e3c5afb1ecf720807d3687795b654babc67770be06b342bdf7880dc"
+      },
+      {
+        "path": "docs/phase-04/screenshots/16-qr-viewer-desktop.png",
+        "sha256": "96cfdda208fd442dbaa63b3aacafc742971a4f0f8781fdb10128ea03d284f7bf"
+      },
+      {
+        "path": "docs/phase-04/screenshots/16-qr-viewer-mobile.png",
+        "sha256": "2450d75f567642b1e1e06d428260eb595e6528ec56c04159be02579166df9f24"
+      },
+      {
+        "path": "docs/phase-04/screenshots/17-documents-desktop.png",
+        "sha256": "62ad29e53586b8837616e08eef2d66b2b305cf45bb8ec97bdea88b19b6170458"
+      },
+      {
+        "path": "docs/phase-04/screenshots/17-documents-mobile.png",
+        "sha256": "5675f62526e1a6a91a0d6c17126bdd0f8d1d79b6b56bf5909845672b36a6256f"
+      },
+      {
+        "path": "docs/phase-04/screenshots/18-settings-desktop.png",
+        "sha256": "912d1658588053d37564e3a71faaaffd82cad05a5298359aa52756329e1063c0"
+      },
+      {
+        "path": "docs/phase-04/screenshots/18-settings-mobile.png",
+        "sha256": "23210e14b57a57bf6bde0d8222c45831995ab6b5f4d3808e22c5272e3f4a2d77"
+      },
+      {
+        "path": "docs/phase-04/screenshots/19-document-desktop.png",
+        "sha256": "477cca8e5375c0ffe4b2ca3a18439b63cda04787c42c514cfda3172ce8263915"
+      },
+      {
+        "path": "docs/phase-04/screenshots/19-document-mobile.png",
+        "sha256": "8222373e5983414d5c864c00c0074cad56fb7ff081c4f1711eac372b3ad51bd6"
+      },
+      {
+        "path": "docs/phase-04/screenshots/20-more-desktop.png",
+        "sha256": "557a692118dbcf89937fc23cfb116a852296fa06df2dac8fc3ae3c7fa7d5ea99"
+      },
+      {
+        "path": "docs/phase-04/screenshots/20-more-mobile.png",
+        "sha256": "faf114f0f774758fa47829166c97263750169d8333ffff8625549be92ff198c7"
+      },
+      {
+        "path": "docs/phase-04/screenshots/21-preparations-desktop.png",
+        "sha256": "b7b296eeaed4239e9f845288201e01a3264097fbcda65a9106302691f5ecf1e0"
+      },
+      {
+        "path": "docs/phase-04/screenshots/21-preparations-mobile.png",
+        "sha256": "4b00dd377949f958f978ed45d2639b7960f2c12aa480271b90ac89dec3093821"
+      },
+      {
+        "path": "docs/phase-04/screenshots/22-missing-image-desktop.png",
+        "sha256": "bce565d018330cd14cfac1e91630a5485ca677ce89bec95f48ab13d6daeee6fe"
+      },
+      {
+        "path": "docs/phase-04/screenshots/22-missing-image-mobile.png",
+        "sha256": "31691b942c0f5fafc90f9ee8485291ec351294752fb8503d16a5dbad44cced4d"
+      },
+      {
+        "path": "docs/phase-04/screenshots/23-long-title-320.png",
+        "sha256": "2ec77db704a5b1aa9572585d19b2e93f3057d41ed3dc1b0a9b0cfebf592b8c5d"
+      },
+      {
+        "path": "docs/phase-04/screenshots/23-long-title-430.png",
+        "sha256": "1f615a9bb973d51c5f188eeb2819fb23b34560f5f1b81efa81ea025bd65bb01b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/23-long-title-desktop.png",
+        "sha256": "444ca378cdce39bf2e66221f9f5f85f5b159827132d675524b5999cfb1b12299"
+      },
+      {
+        "path": "docs/phase-04/screenshots/23-long-title-mobile.png",
+        "sha256": "b52fb6bed43cf7cc9906595b2f7c2c915b045b9699b8be6398b699abdd67280d"
+      },
+      {
+        "path": "docs/phase-04/screenshots/after/recipe-1440.png",
+        "sha256": "8f5c5eeaaa3d05deca50ce2a57f40210029d3882fc91c0c3fbefae60f9d02d69"
+      },
+      {
+        "path": "docs/phase-04/screenshots/after/recipe-390.png",
+        "sha256": "8263eb1664ddff2c2776b874546bb5aae061e6e5c618d9b325ad00db7d585ffb"
+      },
+      {
+        "path": "docs/phase-04/screenshots/after/search-1440.png",
+        "sha256": "75b24337f430515627d02c4d2d991bd28d53ddad9baa6ff42daef50ce50a5d43"
+      },
+      {
+        "path": "docs/phase-04/screenshots/after/search-390.png",
+        "sha256": "633be983a6eb8eafb0f07889afdcb2a28064a70b08d65d18131b7e5f47f98304"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/catalog-1440.png",
+        "sha256": "0d3ecc6a628deada35793d6eabb3eb623f9b6a73debeef85bb1d18667ad58821"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/catalog-390.png",
+        "sha256": "4c5c4e074ffcba7de149f4d5544e655a9f34755a9de1774684a32ba8b4c2cb94"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/home-1440.png",
+        "sha256": "1638e741bd3d31796d46f37653bec6d6029af1129d8eb828b5a5fac3847808dc"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/home-390.png",
+        "sha256": "a1e12c77b40bbc6d95df08e19b1bac710a91a1e69646ba40dc7f4e095e19afa0"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/product-1440.png",
+        "sha256": "5dcbfbc137071ab3aac63c43b7ef2cebc2d73ebc445a2bae30293a620ecd87cb"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/product-390.png",
+        "sha256": "3de7fdca78adeea9ceca0b44ed910ebfb705ec32dea79b85d80408fd0f4fe7a5"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/recipe-1440.png",
+        "sha256": "35e3ab546f432c9f5b674d7ea850e08722d73fe6c20ffac29e8cb9a2a0d69e26"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/recipe-390.png",
+        "sha256": "9993f25a941f126d1eec75fcd35bb58c9b12a70721ce38bd36b8f052480b4128"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/search-1440.png",
+        "sha256": "0ad9eef8c1025acb876a9c5df06223d29da7baa9ff94553f49a356efb297fc6b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/search-390.png",
+        "sha256": "a8100414e512c19d745d56af1e4a6b84fcdc88479505cd1ef21b80bc8ee78892"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/settings-1440.png",
+        "sha256": "c8ed98b55be23eaf4569976faab23fae6f9ac939e230d6ba9f0a019b2b1fb353"
+      },
+      {
+        "path": "docs/phase-04/screenshots/before/settings-390.png",
+        "sha256": "92c36ed95c1ddd84aa09f0a7c9e790bd67d9cd55e8329e82f8545e571bc9379c"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/catalog-desktop.png",
+        "sha256": "99a5309624e9dec555aa4e5c6d42008b1c1470068a3d4c917213364d917ab05f"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/catalog-mobile.png",
+        "sha256": "0093bce623eeb00202e80209729a45743cc56886dc1971354a1d3e1723601837"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/home-desktop.png",
+        "sha256": "0e51bd88daa4109f1102ede3562c0eae7469293091c96e67a59b7c80ca836a18"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/home-mobile.png",
+        "sha256": "5fb3dfc8293a351cf1e611d777b33ac94365a9cb5dafc22456685068286242bb"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/product-desktop.png",
+        "sha256": "70c56f1a7e11afe5344c9f0d8c8d3306699860837f8963546c2068ea951f74a8"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/product-mobile.png",
+        "sha256": "bba51c2f2bca02a53f21c52a423d32e0d9d9624364b8c5dd1b254adfcc4497f7"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/recipe-desktop.png",
+        "sha256": "fc5d591b0aa62d71b3d90a22ab3ca8c6b75caaca1e15c4ca9ebff6e1f65cdc65"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/recipe-mobile.png",
+        "sha256": "56745bcd79968ca9fc8bb6ca87b18b04b97e0cf4f0287f128e053ab5ca7563f2"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/search-desktop.png",
+        "sha256": "384c035ca0155cf2db8b7d01b8ed64fc26b29adb1a239c6c2de47b64df902b3b"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/search-mobile.png",
+        "sha256": "2b460ab759b3e1b83284560b5abf2ccb6862601641e85d63c7d041c694686330"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/settings-desktop.png",
+        "sha256": "fc0f38d6896b226f9787411bd633a09e98c8b383cfc37a54fe68b4f1330d80f7"
+      },
+      {
+        "path": "docs/phase-04/screenshots/comparison/settings-mobile.png",
+        "sha256": "02926fabf9e6a18adbcb54fe1278b5521ff6b1f9da77aeea5539e9f57580704e"
+      },
+      {
+        "path": "docs/phase-04/screenshots/empty-search-mobile.png",
+        "sha256": "0ad6905eeb2e1c70ce3a6862c1d0f53597993a5fc926b03a2e07c84591fe5f80"
+      },
+      {
+        "path": "docs/phase-04/screenshots/invalid-route-mobile.png",
+        "sha256": "c4dff3779bcce9ca78206f2eb90586535221eaba3114dbd6d0aea8f7cac82b29"
+      },
+      {
+        "path": "docs/phase-04/screenshots/long-title-scale-115.png",
+        "sha256": "98a363d302869206a9ef2c045f1d5e71a29f9a0ee300cfe0aec4065418d3bda1"
+      },
+      {
+        "path": "docs/phase-04/screenshots/long-title-scale-130.png",
+        "sha256": "cfd7d9dc8456237abda92daf2daaabcb4b8cc2e19193fd951c09d4aa1339afc7"
+      },
+      {
+        "path": "docs/phase-04/screenshots/selected-filter-mobile.png",
+        "sha256": "8c3ef2bf2479eaec869baf47370b9a6068d9c014a4bae228eee253bf913fef67"
+      }
+    ]
+  },
+  "launch": {
+    "command": "npm run dev",
+    "url": "http://127.0.0.1:5173/"
+  },
+  "git": {
+    "branch": "develop",
+    "remote": "https://github.com/ALBADWIMAJID/SELECT-Kitchen.git",
+    "visibility": "PRIVATE",
+    "implementationCommit": "25e471e87a6be105c3a1c0cdfc9a1114c022dde9",
+    "pushVerification": "VERIFIED"
+  },
+  "phase05": "NOT_STARTED"
+}
