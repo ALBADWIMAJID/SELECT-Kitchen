@@ -5,7 +5,7 @@ import type { Catalog } from './catalog.ts'
 
 export function reviewAsset(path: string) {
   const validated = assetPath.parse(path)
-  return new URL(import.meta.env.BASE_URL + 'review/' + validated, document.baseURI).href
+  return reviewUrl(validated)
 }
 export function parseReview(raw: string, catalog: Catalog) {
   const data = reviewSchema.parse(JSON.parse(raw))
@@ -100,7 +100,7 @@ export class ReviewRepository {
   }
 }
 export async function loadReview(catalog: Catalog) {
-  const response = await fetch(reviewAssetEntry(), { credentials: 'omit', redirect: 'error' })
+  const response = await fetch(reviewAssetEntry(), { credentials: 'same-origin', redirect: 'error' })
   if (!response.ok || !response.body) throw new Error('Review release unavailable')
   const reader = response.body.getReader()
   const decoder = new TextDecoder('utf-8', { fatal: true })
@@ -129,5 +129,10 @@ export async function loadReview(catalog: Catalog) {
   return new ReviewRepository(parseReview(raw, catalog), catalog)
 }
 function reviewAssetEntry() {
-  return new URL(import.meta.env.BASE_URL + 'review/content.json', document.baseURI).href
+  return reviewUrl('content.json')
+}
+function reviewUrl(path: string) {
+  const url = new URL(import.meta.env.BASE_URL + 'review/' + path, document.baseURI)
+  if (import.meta.env.PROD) url.searchParams.set('revision', reviewDigest)
+  return url.href
 }

@@ -15,6 +15,11 @@ Read [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and the [management revie
 - Use Golos Text for Russian, a two-column ingredient table with aligned original quantities and units, labelled storage rows, and one visible group for important notes. Verify reflow at the supported text scales.
 - Keep variants, sale portions, assembly yields and candidate preparation links distinct. State unresolved cooking or storage alternatives beside the affected value. Keep filenames, reconciliation records and operational review status in Documents or Settings.
 
+## Offline releases
+
+- Keep the audited build inventory and worker in agreement. Verify required release bytes before showing offline readiness. Preserve working release caches and IndexedDB data during updates.
+- Run production browser checks for offline access and scoped updates when routing, build output or caching changes. Keep installation and update controls in Settings and retain the recipe-first layouts. [PWA architecture](docs/phase-06/01_PWA_ARCHITECTURE.md)
+
 ## Git workflow
 
 Use `develop` for implementation and reserve `main` for reviewed stable milestones. After every completed implementation task:

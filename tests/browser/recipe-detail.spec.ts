@@ -23,7 +23,7 @@ async function checkPhoto(page: Page, plu: string | undefined) {
   await expect(page.locator('.detail-photo')).toHaveAttribute('data-state', 'ready')
   await expect(page.locator('.detail-photo img')).toHaveAttribute(
     'src',
-    new RegExp('/' + photo.asset + '$'),
+    new RegExp('/' + photo.asset + '\\?revision=[a-f0-9]{64}$'),
   )
   expect(
     await page

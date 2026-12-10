@@ -130,7 +130,7 @@ export class KitchenDatabase implements UserPreferencesRepository, FavoritesRepo
       done(manifest)
     })
   }
-  async active(): Promise<string | null> {
+  async active(expectedVersion?: string): Promise<string | null> {
     // All reads share one transaction, including reads scheduled from the pointer callback.
     const snapshot = await this.transaction<{
       raw: unknown
@@ -157,13 +157,12 @@ export class KitchenDatabase implements UserPreferencesRepository, FavoritesRepo
     if (typeof snapshot.raw !== 'string') throw new StorageError('INVALID_DATA')
     try {
       const stored = datasetManifest.safeParse(snapshot.manifest)
-      const actual = (await publishedSnapshot(snapshot.raw)).manifest
-      if (
-        !stored.success ||
-        stored.data.version !== snapshot.version ||
-        actual.version !== stored.data.version
-      )
+      if (!stored.success || stored.data.version !== snapshot.version)
         throw new StorageError('INVALID_DATA')
+      // The app can validate a newer bundled snapshot before changing the active pointer.
+      if (expectedVersion && snapshot.version !== expectedVersion) return null
+      const actual = (await publishedSnapshot(snapshot.raw)).manifest
+      if (actual.version !== stored.data.version) throw new StorageError('INVALID_DATA')
       return snapshot.raw
     } catch (e) {
       throw classify(e, 'INVALID_DATA')

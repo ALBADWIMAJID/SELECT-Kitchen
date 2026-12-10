@@ -28,6 +28,8 @@ import {
 } from '../features/reference/library.ts'
 import { parseRoute } from './router.ts'
 import { viewHistory } from './view-history.ts'
+import { createPwaClient } from '../pwa/client.ts'
+import { pwaSettings } from '../pwa/settings.ts'
 
 const navItems = [
   ['home', 'Главная', '#/', 'home'],
@@ -103,6 +105,7 @@ function settings(
   preferences: UserPreferencesRepository,
   current: () => TextScale,
   apply: (v: TextScale) => void,
+  offline: HTMLElement,
 ) {
   const section = el('section', undefined, 'settings-page')
   const panel = el('div', undefined, 'detail-meta')
@@ -154,7 +157,7 @@ function settings(
     release,
     link('Библиотека документов', '#/documents', 'secondary'),
   )
-  section.append(el('h1', 'Настройки'), panel, metadata)
+  section.append(el('h1', 'Настройки'), panel, offline, metadata)
   return section
 }
 export function mount(
@@ -205,6 +208,19 @@ export function mount(
   }
   apply(scale)
   const { shell, search, links } = appHeader()
+  const offline = createPwaClient()
+  const offlineSettings = pwaSettings(offline)
+  const moreLink = links.find(({ page }) => page === 'more')?.a
+  if (moreLink) {
+    const dot = el('span', undefined, 'pwa-update-dot')
+    dot.setAttribute('aria-hidden', 'true')
+    moreLink.append(dot)
+    offline.subscribe(({ phase }) => {
+      dot.hidden = phase !== 'UPDATE_AVAILABLE'
+      if (dot.hidden) moreLink.removeAttribute('aria-description')
+      else moreLink.setAttribute('aria-description', 'Доступна новая версия в настройках')
+    })
+  }
   const main = el('main')
   main.id = 'content'
   main.tabIndex = -1
@@ -290,7 +306,8 @@ export function mount(
         break
       }
       case 'settings':
-        view = settings(repo, review, preferences, () => scale, apply)
+        view = settings(repo, review, preferences, () => scale, apply, offlineSettings)
+        offline.inspect()
         break
       case 'recipes':
       case 'preparations':
@@ -341,4 +358,5 @@ export function mount(
   }
   window.addEventListener('hashchange', () => render(true))
   render(false)
+  offline.start()
 }

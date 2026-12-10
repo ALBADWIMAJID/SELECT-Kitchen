@@ -46,4 +46,8 @@ Use real Golos variable weights of 680 for titles, 660 for headings, 500 for ing
 
 Put labelled Хранение rows after the instructions. Group the original restrictions and notes together under Важно, always expanded. Fixed batch recipes show the selected composition before the steps and keep the full table below. Explicit set components link directly. Candidate preparations disclose uncertainty before navigation. Keep distinct product variants available through compact links.
 
+## Offline and installation
+
+Use the existing Settings surface for concise connection, readiness and update information. Use native progress and actual verified file counts for preparation. Keep install and update actions context-aware. The installed icon uses the existing Golos Text S mark and the green navigation palette. [PWA installation and hosting](docs/phase-06/04_INSTALLATION_GUIDE.md)
+
 [Implemented components and accessibility checks](docs/phase-04/05_COMPONENT_INVENTORY.md)

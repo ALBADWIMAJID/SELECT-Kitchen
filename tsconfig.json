@@ -16,5 +16,6 @@
     "types": ["node", "vite/client"],
     "skipLibCheck": true
   },
-  "include": ["app/src", "contracts", "tools/migration", "tests/**/*.ts", "*.config.ts"]
+  "include": ["app/src", "contracts", "tools/migration", "tests/**/*.ts", "*.config.ts"],
+  "exclude": ["app/src/pwa/worker.ts"]
 }

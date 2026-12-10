@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { readFileSync } from 'node:fs'
+import { reviewDigest } from '../../app/src/data/review-pin.ts'
 import { reviewSchema } from '../../app/src/domain/schemas/review.ts'
 
 const release = reviewSchema.parse(
@@ -91,7 +92,7 @@ test('first launch rejects an invalid identity payload', async ({ page }) => {
   await expect(page.getByRole('navigation')).toHaveCount(0)
 })
 test('modified review content fails closed', async ({ page }) => {
-  await page.route('**/review/content.json', (r) =>
+  await page.route(/\/review\/content\.json(?:\?|$)/u, (r) =>
     r.fulfill({ json: { visibility: 'MANAGEMENT_REVIEW', operationalApproval: 'APPROVED' } }),
   )
   await page.goto('/')
@@ -186,7 +187,7 @@ test('product images use the release, distinguish missing from failed and suppor
   await page.getByRole('link', { name: 'Открыть QR', exact: true }).click()
   await expect(page.locator('.qr-frame img')).toHaveAttribute(
     'src',
-    new RegExp('/qr/' + pizza.plu + '\\.png$'),
+    new RegExp('/qr/' + pizza.plu + '\\.png(?:\\?|$)'),
   )
   await expect
     .poll(() =>
@@ -199,7 +200,7 @@ test('product images use the release, distinguish missing from failed and suppor
   await expect(page.locator('.missing-photo')).toHaveText('Фото недоступно')
   await expect(page.locator('.detail-photo')).toHaveCount(0)
   const photo = release.photos.find((p) => p.plu === pizza.plu)!
-  await page.route('**/' + photo.asset, (r) => r.abort())
+  await page.route(url => url.pathname.endsWith('/' + photo.asset), (r) => r.abort())
   await page.goto('/#/product/' + pizza.id)
   await expect(page.locator('.detail-photo')).toHaveAttribute('data-state', 'failed')
 })
@@ -245,13 +246,14 @@ test('sources, original conflicts, storage, assortment levels and fixed batch se
     expect((await res.body()).subarray(0, 5).toString()).toBe('%PDF-')
   }
   await page.locator('.search-result').first().click()
-  await expect(page.getByRole('link', { name: 'Открыть PDF' })).toHaveAttribute('href', /\.pdf$/)
+  await expect(page.getByRole('link', { name: 'Открыть PDF' })).toHaveAttribute('href', /\.pdf(?:\?|$)/u)
   await page.getByText('Предпросмотр PDF').click()
   await expect(page.locator('iframe')).toBeVisible()
 })
 test('keyboard search and back restore scroll from an in-list product navigation', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
+  await expect(page.getByRole('heading', { name: 'Что готовим?' })).toBeVisible()
   await page.keyboard.press('Tab')
   await expect(page.getByText('Перейти к содержанию')).toBeFocused()
   await page.keyboard.press('Enter')
@@ -312,7 +314,7 @@ test('a nested production path loads photo, QR and document URLs', async ({ page
   await page.goto(base + '#/document/' + doc.id)
   await expect(page.getByRole('link', { name: 'Открыть PDF' })).toHaveAttribute(
     'href',
-    base + 'review/' + doc.asset,
+    base + 'review/' + doc.asset + '?revision=' + reviewDigest,
   )
   expect((await request.get(base + 'review/' + doc.asset)).ok()).toBe(true)
 })

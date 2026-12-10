@@ -4,12 +4,13 @@ import { Catalog } from '../data/repositories/catalog.ts'
 import { mount } from './app-shell.ts'
 import { el } from '../shared/dom.ts'
 import { statePanel } from '../shared/components.ts'
+import { manifest as pilotManifest } from '../data/generated/pilot.json'
 import pilotUrl from '../data/generated/pilot.json?url&no-inline'
-import { maxImportBytes } from '../domain/validation/validate.ts'
+import { maxImportBytes, ValidationError } from '../domain/validation/validate.ts'
 import { loadReview } from '../data/repositories/review.ts'
 
 async function bootstrapBytes() {
-  const response = await fetch(pilotUrl, { credentials: 'omit', redirect: 'error' })
+  const response = await fetch(pilotUrl, { credentials: 'same-origin', redirect: 'error' })
   if (!response.ok || !response.body) throw Error('Dataset unavailable')
   const reader = response.body.getReader(),
     decoder = new TextDecoder('utf-8', { fatal: true })
@@ -37,17 +38,15 @@ async function initialize() {
   let db: KitchenDatabase | undefined
   try {
     db = await KitchenDatabase.open()
-    let raw = await db.active()
-    if (raw === null) {
-      raw = await bootstrapBytes()
-      await db.activate(raw)
-    }
+    const stored = await db.active(pilotManifest.version)
+    const raw = stored ?? (await bootstrapBytes())
     const catalog = await Catalog.open(raw)
     const [review, scale, favorites] = await Promise.all([
       loadReview(catalog),
       db.scale(),
       db.favorites(),
     ])
+    if (stored === null) await db.activate(raw)
     mount(root, catalog, review, db, scale ?? 100, favorites)
   } catch (e) {
     db?.close()
@@ -65,7 +64,11 @@ async function initialize() {
       el('h1', 'Справочник недоступен'),
       statePanel(
         'info',
-        e instanceof StorageError ? reasons[e.code] : 'Не удалось загрузить и проверить данные',
+        e instanceof StorageError
+          ? reasons[e.code]
+          : e instanceof ValidationError
+            ? 'Набор данных не прошёл проверку'
+            : 'Не удалось загрузить и проверить данные',
       ),
     )
     const retry = el('button', 'Повторить', 'action')

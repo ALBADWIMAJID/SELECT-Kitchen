@@ -34,6 +34,18 @@ it('rejects invalid and incompatible candidates while retaining the last valid s
     expect(await db.active()).toBe(raw)
   }
 })
+
+it('retains the active snapshot and user settings while a different bundled identity is prepared', async () => {
+  const saved = await db.activate(raw)
+  await db.saveScale(130)
+  await db.saveFavorite('recipe/rl-dragon', true)
+  const nextVersion = 'pilot-' + '0'.repeat(64)
+  expect(await db.active(nextVersion)).toBeNull()
+  await expect(db.activate('{')).rejects.toMatchObject({ code: 'INVALID_DATA' })
+  expect(await db.active(saved.version)).toBe(raw)
+  expect(await db.scale()).toBe(130)
+  expect(await db.favorites()).toEqual(['recipe/rl-dragon'])
+})
 it('rolls back writes if the pointer operation hits a quota error', async () => {
   await db.activate(raw)
   const original = IDBObjectStore.prototype.put

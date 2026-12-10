@@ -13,6 +13,8 @@ npm run dev
 
 Open [the local app](http://127.0.0.1:5173/). For the built app, run `npm run build` and `npm run preview`, then open [the local preview](http://127.0.0.1:4173/). The server binds to loopback. Review assets and the pinned identity snapshot are in the private repository, so a checkout can build and run without source extraction.
 
+The production preview supports local offline testing. Open **Настройки → Работа офлайн** and wait for **Доступно офлайн** before disconnecting. Testing installation on a phone requires a reachable, approved HTTPS host. [Offline installation and hosting guide](docs/phase-06/04_INSTALLATION_GUIDE.md)
+
 ## Validate
 
 ```powershell
@@ -35,6 +37,6 @@ npm run data:validate
 node tools/migration/capture-review.mjs
 ```
 
-The app retains native DOM, TypeScript, Zod, Vite and IndexedDB. Historical instructions are read-only source material. Batch selection reads the original fixed columns. The final service worker and device installation are future work.
+The app retains native DOM, TypeScript, Zod, Vite and IndexedDB. Historical instructions are read-only source material. Batch selection reads the original fixed columns. The audited build writes an offline inventory to `dist/offline-assets.json`.
 
-[Design](DESIGN.md) · [Architecture and release](docs/phase-04/01_DESIGN_SYSTEM.md) · [Content coverage](docs/phase-04/03_CONTENT_COVERAGE.md) · [Executed checks](docs/phase-04/07_TEST_RESULTS.md)
+[Design](DESIGN.md) · [PWA architecture](docs/phase-06/01_PWA_ARCHITECTURE.md) · [Offline coverage](docs/phase-06/02_OFFLINE_COVERAGE.md) · [Executed checks](docs/phase-06/06_TEST_RESULTS.md)

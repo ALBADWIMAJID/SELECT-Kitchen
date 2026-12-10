@@ -4,7 +4,7 @@ export default defineConfig({
   fullyParallel: true,
   workers: 3,
   retries: 0,
-  use: { baseURL: 'http://127.0.0.1:4183', browserName: 'chromium', locale: 'ru-RU', trace: 'off' },
+  use: { baseURL: 'http://127.0.0.1:4183', browserName: 'chromium', locale: 'ru-RU', trace: 'off', serviceWorkers: 'block' },
   webServer: [
     {
       command: 'npm run preview -- --port 4183',

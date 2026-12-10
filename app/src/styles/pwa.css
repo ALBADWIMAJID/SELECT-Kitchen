@@ -1,0 +1,70 @@
+.pwa-settings {
+  margin-block: var(--space-5);
+}
+.pwa-status {
+  font-weight: 650;
+  margin-block-start: var(--space-2);
+}
+.pwa-settings[data-pwa-ready='true'] .pwa-status {
+  color: var(--forest);
+}
+.pwa-settings[data-pwa-state='FAILED'] .pwa-status {
+  color: var(--review);
+}
+.pwa-caption,
+.pwa-details,
+.pwa-install-help {
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.pwa-caption,
+.pwa-details {
+  color: var(--secondary);
+}
+.pwa-details,
+.pwa-download {
+  margin-block-start: var(--space-2);
+}
+.pwa-download progress {
+  display: block;
+  max-inline-size: 18rem;
+  inline-size: 100%;
+  block-size: 0.6rem;
+  margin-block: var(--space-3) var(--space-1);
+  accent-color: var(--forest);
+}
+.pwa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block-start: var(--space-3);
+}
+.pwa-install-help summary {
+  align-content: center;
+  min-block-size: var(--tap);
+  width: fit-content;
+  max-width: 100%;
+  color: var(--forest);
+  font-weight: 600;
+}
+.pwa-install-help ol {
+  padding-inline-start: var(--space-5);
+}
+.pwa-install-help li + li {
+  margin-block-start: var(--space-1);
+}
+.pwa-settings > .detail-fields {
+  border-block-start: 1px solid var(--line);
+  margin-block-start: var(--space-2);
+}
+.nav-link:has(.pwa-update-dot:not([hidden])) {
+  position: relative;
+}
+.pwa-update-dot {
+  position: absolute;
+  inset: var(--space-2) var(--space-2) auto auto;
+  inline-size: 0.45rem;
+  block-size: 0.45rem;
+  border-radius: 50%;
+  background: var(--accent);
+}

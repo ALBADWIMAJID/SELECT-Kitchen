@@ -1,0 +1,76 @@
+{
+  "phase": "06",
+  "applicationVersion": "0.6.0",
+  "status": {
+    "ENGINEERING_COMPLETE": true,
+    "BROWSER_VERIFIED": true,
+    "PHYSICAL_DEVICE_VERIFIED": false,
+    "DEPLOYMENT_PENDING": true
+  },
+  "architecture": "Vite-built TypeScript service worker with a SHA-256 inventory and version-isolated Cache Storage",
+  "verifiedDeploymentBases": [
+    "/",
+    "/kitchen/"
+  ],
+  "content": {
+    "products": 75,
+    "recipes": 99,
+    "cards": 105,
+    "preparationSteps": 565,
+    "shelfLifeRecords": 75,
+    "batchTables": 18,
+    "photographs": 74,
+    "photographedProducts": 70,
+    "qrCodes": 66,
+    "pdfs": 12
+  },
+  "build": {
+    "files": 243,
+    "bytes": 11584163,
+    "offlineResources": 241,
+    "offlineBytes": 11483339,
+    "release": "ff629828b637b7df4b778831824a2d7b56528932962a5c72615cc865ae8a1a06"
+  },
+  "tests": {
+    "typecheck": "pass",
+    "lint": "pass",
+    "build": "pass",
+    "vitest": {
+      "passed": 42,
+      "failed": 0
+    },
+    "playwright": {
+      "passed": 53,
+      "failed": 0,
+      "pwaCases": 18
+    },
+    "sourceFilesVerified": 14,
+    "sourceChecks": {
+      "passed": 24,
+      "failed": 0,
+      "skipped": 2
+    }
+  },
+  "loopbackSamplesMs": {
+    "offlinePreparation": [
+      3580,
+      10849
+    ],
+    "coldOfflineStartup": [
+      745,
+      512
+    ],
+    "exactPluSearch": [
+      406,
+      85
+    ]
+  },
+  "screenshots": "screenshots/",
+  "additionalBrowserSmoke": {
+    "engine": "WebKit 26.0 on Windows",
+    "viewportProfile": "iPhone 13 emulation",
+    "transport": "loopback server disconnected",
+    "passed": ["cold startup", "reload", "recipe photo", "PDF single byte range"]
+  },
+  "physicalDevicePlan": "05_PHYSICAL_DEVICE_TESTING.md"
+}

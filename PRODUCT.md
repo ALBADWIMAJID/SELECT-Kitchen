@@ -7,6 +7,6 @@ Kitchen employees use SELECT to identify the right product, find a PLU, and read
 - Opening a product should take the cook straight from its photograph and identity to the composition, quantities, preparation, storage and important notes. Keep the same reading order in the independent recipe library.
 - Show a compact recipe choice for products with multiple cards. Identify candidate applicability once, and distinguish commercial portion weights from whole-recipe yields.
 - Show unresolved alternatives beside the affected kitchen instruction. Management can inspect original observations and conflict records in Documents, and review the operational approval status in Settings.
-- Preserve supported local preferences and favourites. A later offline rollout will add app shell and data caching with device verification.
+- Keep the prepared kitchen reference usable offline, including search, recipes, photos, QR codes and PDFs. Preserve local preferences and favourites across releases. Keep installation, readiness and optional updates in Settings.
 
 [Design system](DESIGN.md) · [Phase 04 coverage](docs/phase-04/03_CONTENT_COVERAGE.md)

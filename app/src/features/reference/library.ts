@@ -444,6 +444,34 @@ export function documentView(repo: ReviewRepository, id: string) {
   open.rel = 'noopener'
   const download = link('Скачать PDF', url, 'secondary')
   download.download = doc.filename
+  const feedback = el('p', '', 'copy-feedback')
+  feedback.setAttribute('role', 'status')
+  let saving = false
+  download.addEventListener('click', async (event) => {
+    event.preventDefault()
+    if (saving) return
+    saving = true
+    feedback.textContent = 'Готовим PDF…'
+    try {
+      // Some browser download managers bypass the page's service worker.
+      const response = await fetch(url, { credentials: 'same-origin', redirect: 'error' })
+      if (!response.ok || response.headers.get('Content-Type')?.split(';')[0] !== 'application/pdf')
+        throw Error('PDF unavailable')
+      const blobUrl = URL.createObjectURL(await response.blob())
+      const local = link('', blobUrl)
+      local.download = doc.filename
+      local.hidden = true
+      document.body.append(local)
+      local.click()
+      local.remove()
+      window.setTimeout(() => URL.revokeObjectURL(blobUrl), 60_000)
+      feedback.textContent = ''
+    } catch {
+      feedback.textContent = 'Не удалось скачать PDF. Проверьте офлайн-загрузку в настройках.'
+    } finally {
+      saving = false
+    }
+  })
   const controls = el('div', undefined, 'action-group')
   controls.append(open, download)
   view.append(
@@ -451,6 +479,7 @@ export function documentView(repo: ReviewRepository, id: string) {
     el('h1', doc.filename),
     el('p', (docRoles[doc.role] ?? 'Документ') + ' · ' + doc.pageCount + ' стр.', 'meta'),
     controls,
+    feedback,
   )
   if (doc.redacted)
     view.append(statePanel('info', 'Текстовая копия. Снимки экрана с примерами входа и оплаты удалены.'))

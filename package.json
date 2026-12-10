@@ -1,6 +1,6 @@
 {
   "name": "select-kitchen-assistant",
-  "version": "0.3.0",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
   "files": [
@@ -13,10 +13,11 @@
     "dev": "vite",
     "build": "npm run typecheck && vite build && node tools/migration/audit-build.ts",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.worker.json",
     "lint": "eslint .",
     "test": "vitest run",
     "test:e2e": "playwright test",
+    "test:pwa": "playwright test tests/browser/pwa.spec.ts",
     "data:migrate": "node tools/migration/migrate.ts",
     "data:validate": "node tools/migration/migrate.ts --check"
   },

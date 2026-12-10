@@ -1,15 +1,39 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import { isAbsolute, resolve } from 'node:path'
 import { readFileSync } from 'node:fs'
+import { offlineBuild } from './tools/migration/build-offline.ts'
+
+const { version }: { version: string } = JSON.parse(readFileSync('package.json', 'utf8'))
+
+function applicationBoundary(): Plugin {
+  return {
+    name: 'application-boundary',
+    apply: 'build',
+    moduleParsed(module) {
+      const path = module.id.split('?')[0]
+      if (!path || !isAbsolute(path)) return
+      const local = resolve(path).replaceAll('\\', '/')
+      if (
+        !['app', 'node_modules'].some((dir) =>
+          local.startsWith(resolve(dir).replaceAll('\\', '/') + '/'),
+        )
+      )
+        this.error('Module outside application boundary: ' + path)
+    },
+  }
+}
 
 export default defineConfig({
   root: 'app',
   base: './',
   publicDir: 'review-public',
   envDir: false,
+  define: { __SELECT_APP_VERSION__: JSON.stringify(version) },
   plugins: [
+    applicationBoundary(),
+    offlineBuild(version, applicationBoundary()),
     {
-      name: 'application-boundary',
+      name: 'application-shell',
       apply: 'build',
       generateBundle() {
         this.emitFile({
@@ -17,17 +41,6 @@ export default defineConfig({
           fileName: 'assets/golos-OFL.txt',
           source: readFileSync('app/src/assets/fonts/OFL.txt'),
         })
-      },
-      moduleParsed(module) {
-        const path = module.id.split('?')[0]
-        if (!path || !isAbsolute(path)) return
-        const local = resolve(path).replaceAll('\\', '/')
-        if (
-          !['app', 'node_modules'].some((dir) =>
-            local.startsWith(resolve(dir).replaceAll('\\', '/') + '/'),
-          )
-        )
-          this.error('Module outside application boundary: ' + path)
       },
       transformIndexHtml(html) {
         return {
@@ -38,7 +51,7 @@ export default defineConfig({
               attrs: {
                 'http-equiv': 'Content-Security-Policy',
                 content:
-                  "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
+                  "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; frame-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
               },
               injectTo: 'head-prepend',
             },
