@@ -45,8 +45,7 @@
 .back {
   margin: calc(-1 * var(--space-2)) 0 var(--space-2) calc(-1 * var(--space-2));
 }
-.action-group,
-.identifier {
+.action-group {
   display: flex;
   align-items: start;
   justify-content: flex-start;
@@ -217,7 +216,6 @@ select {
 }
 .card-content,
 .detail-meta,
-.recipe-status,
 .source-block {
   padding: var(--space-4);
 }
@@ -297,10 +295,6 @@ select {
 .detail-fields dd {
   overflow-wrap: anywhere;
 }
-.identifier {
-  justify-content: space-between;
-  margin-block: var(--space-3);
-}
 .plu-code {
   display: grid;
   overflow-wrap: anywhere;
@@ -361,17 +355,6 @@ select {
   background: var(--picture);
   color: var(--secondary);
 }
-.recipe-status {
-  display: flex;
-  align-items: start;
-  flex-direction: column;
-  gap: var(--space-3);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
-.recipe-status h2 {
-  margin: 0;
-}
 .state-panel {
   display: flex;
   align-items: start;
@@ -422,38 +405,12 @@ select {
 .raw-record dd {
   padding-inline-start: var(--space-2);
 }
-.source-link,
-.ingredient-link {
+.source-link {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
-.ingredient-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--tap);
-}
-.recipe-intro {
-  display: flex;
-  gap: var(--space-4);
-  flex-wrap: wrap;
-}
-.recipe-intro .product-image {
-  width: min(9rem, 100%);
-}
-.story {
-  background: var(--selected);
-  border-radius: var(--radius);
-  padding: var(--space-3) var(--space-4);
-  flex: 1;
-  min-width: 0;
-}
-.story > p,
 .source-block > p {
   margin-block: var(--space-2);
-}
-.recipe-note {
-  max-width: 55ch;
-  margin-block: var(--space-3);
 }
 .ingredient-list,
 .reference-list,
@@ -461,7 +418,6 @@ select {
   padding: 0;
   list-style: none;
 }
-.ingredient-row,
 .shelf-row,
 .reference-list > li {
   display: flex;
@@ -476,13 +432,6 @@ select {
 .reference-list > li {
   align-items: start;
   flex-direction: column;
-}
-.ingredient-row small {
-  display: block;
-}
-.ingredient-row .quantity {
-  flex: 0 1 40%;
-  text-align: right;
 }
 .steps {
   counter-reset: step;
@@ -561,17 +510,6 @@ select {
 }
 .evidence-photo img {
   max-width: 12rem;
-}
-.related-product {
-  display: grid;
-  grid-template-columns: 3.75rem minmax(0, 1fr);
-  align-items: center;
-  column-gap: var(--space-3);
-}
-.related-product .product-image {
-  grid-row: span 2;
-  border-radius: var(--radius-sm);
-  font-size: 0;
 }
 .batch > .secondary {
   margin-top: var(--space-3);

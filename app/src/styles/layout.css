@@ -102,19 +102,6 @@ main:focus {
 .screen > * {
   min-width: 0;
 }
-.notice {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin: 0 0 var(--space-5);
-  color: var(--review);
-  font-size: 0.8rem;
-  font-weight: 570;
-}
-.notice .icon {
-  width: 1rem;
-  height: 1rem;
-}
 .home-lookup {
   padding: var(--space-5);
   background: var(--forest);
@@ -152,8 +139,7 @@ main:focus {
 }
 .product-grid,
 .category-grid,
-.shortcut-grid,
-.detail-grid {
+.shortcut-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-3);
@@ -170,19 +156,13 @@ main:focus {
   max-width: 53rem;
 }
 .content-section,
-.detail-grid,
-.recipe-status,
 .data-settings,
 .review-flags,
 .result-groups {
   margin-block: var(--space-5);
 }
-.content-section > h2,
-.recipe-status > h2 {
+.content-section > h2 {
   margin-bottom: var(--space-3);
-}
-.detail-grid {
-  align-items: start;
 }
 @media (min-width: 360px) {
   .product-grid {
@@ -198,9 +178,6 @@ main:focus {
   }
   .category-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  .detail-grid {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 @media (min-width: 740px) {

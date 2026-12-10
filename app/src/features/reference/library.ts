@@ -5,7 +5,7 @@ import { el, link } from '../../shared/dom.ts'
 import { iconLink, searchField, statePanel, statusLabel } from '../../shared/components.ts'
 import { icon, type Icon } from '../../shared/icons.ts'
 import { missing, productCard } from '../catalog/views.ts'
-import { disclosure, rawRecord, reviewFlags, sourceCard } from './recipe.ts'
+import { disclosure, rawRecord, reviewFlags, sourceCard } from './evidence.ts'
 import type { FavoriteKey } from '../../data/repositories/contracts.ts'
 
 export const sections = [
@@ -497,7 +497,8 @@ export function qrView(repo: ReviewRepository, id: string, from: string | null) 
   open.rel = 'noopener'
   const fromPick = from === '#/pick'
   view.append(
-    iconLink(fromPick ? 'Пик-лист' : 'Карточка товара', fromPick ? '#/pick' : '#/product/' + id, 'back'),
+    iconLink(fromPick ? 'Пик-лист' : from?.startsWith('#/r/') ? 'К рецепту' : 'Карточка товара',
+      fromPick || from?.startsWith('#/r/') ? from : '#/product/' + id, 'back'),
     el('h1', 'QR-код'),
     el('h2', product.name),
     el('p', 'PLU ' + qr.printedPlu, 'plu'),

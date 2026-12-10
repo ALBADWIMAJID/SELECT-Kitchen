@@ -1,120 +1,17 @@
 import type { ReviewRepository } from '../../data/repositories/review.ts'
-import type { ReviewLocator, ReviewRecipe } from '../../domain/schemas/review.ts'
-import { matchLabels } from '../../domain/schemas/dataset.ts'
-import { iconLink, statePanel, statusLabel } from '../../shared/components.ts'
-import { el, link } from '../../shared/dom.ts'
-import { productImage } from '../catalog/product-image.ts'
+import type { ReviewRecipe } from '../../domain/schemas/review.ts'
+import { el, field, link } from '../../shared/dom.ts'
+import { icon } from '../../shared/icons.ts'
+import { disclosure, rawRecord } from './evidence.ts'
+import { ingredientCaution, stepCaution, storageCaution } from './recipe-cautions.ts'
 
-export function sourceText(locator: ReviewLocator) {
-  const page = locator.page ?? locator.pageNumber
-  const lines = locator.lineStart
-    ? 'строки ' +
-      locator.lineStart +
-      (locator.lineEnd && locator.lineEnd !== locator.lineStart ? '–' + locator.lineEnd : '')
-    : ''
-  return [
-    locator.filename,
-    page ? 'стр. ' + page : lines,
-    locator.sheet,
-    locator.range,
-    locator.section,
-    locator.jsonField,
-  ]
-    .filter(Boolean)
-    .join(' · ')
+function section(title: string, ...content: Node[]) {
+  const part = el('section', undefined, 'content-section')
+  part.append(el('h2', title), ...content)
+  return part
 }
-export function disclosure(title: string, ...content: Node[]) {
-  const panel = el('details', undefined, 'disclosure')
-  panel.append(el('summary', title), ...content)
-  return panel
-}
-export function sourceCard(location: ReviewLocator, repo: ReviewRepository) {
-  const doc = repo.data.documents.find(
-    (d) => d.id === location.sourceId || d.filename === location.filename,
-  )
-  return doc
-    ? link(sourceText(location), '#/document/' + doc.id, 'source-link')
-    : el('p', sourceText(location), 'meta')
-}
-export function reviewFlags(repo: ReviewRepository, ids: string[]) {
-  const conflicts = repo.conflicts(ids)
-  if (!conflicts.length) return statusLabel('Сведения из источника', 'neutral', 'info')
-  const critical = conflicts.some((c) => c.severity === 'CRITICAL')
-  const node = el('div', undefined, 'review-flags')
-  node.append(statusLabel(critical ? 'Критическое расхождение' : 'Требуется сверка', 'warning', 'info'))
-  for (const c of conflicts) {
-    const alternatives = el('ul', undefined, 'evidence-list')
-    for (const value of c.originalFinding?.values ?? []) {
-      const row = el('li')
-      row.append(rawRecord(value.value), el('small', value.source + ' · ' + value.locator))
-      alternatives.append(row)
-    }
-    for (const value of c.newEvidence) {
-      const row = el('li')
-      row.append(el('p', String(value.observedValue)), sourceCard(value.locator, repo))
-      alternatives.append(row)
-    }
-    const panel = disclosure(
-      c.id + ' · ' + c.subject,
-      el('p', 'На проверке у владельца данных', 'meta'),
-      alternatives,
-    )
-    node.append(panel)
-  }
-  return node
-}
-export function rawRecord(value: unknown): HTMLElement {
-  if (value === null || typeof value !== 'object')
-    return el('span', value === null ? '—' : String(value))
-  if (Array.isArray(value)) {
-    const list = el('ul', undefined, 'raw-list')
-    for (const entry of value) {
-      const li = el('li')
-      li.append(rawRecord(entry))
-      list.append(li)
-    }
-    return list
-  }
-  const list = el('dl', undefined, 'raw-record')
-  for (const [key, entry] of Object.entries(value)) {
-    if (entry === null || entry === undefined) continue
-    const row = el('div')
-    const description = el('dd')
-    description.append(rawRecord(entry))
-    row.append(el('dt', rawLabels[key] ?? key), description)
-    list.append(row)
-  }
-  return list
-}
-const rawLabels: Record<string, string> = {
-  source: 'Источник',
-  locator: 'Место в источнике',
-  filename: 'Файл',
-  raw: 'Оригинальная запись',
-  rawValue: 'Оригинальное значение',
-  storage: 'Хранение',
-  shelfLife: 'Срок годности',
-  steps: 'Шаги',
-  ingredients: 'Состав',
-  cooking: 'Приготовление',
-  packaging: 'Упаковка',
-  manufacturingYield: 'Выход',
-  title: 'Название',
-  text: 'Текст',
-  notes: 'Примечания',
-  warnings: 'Предупреждения',
-  nameRaw: 'Название в источнике',
-  approvalStatus: 'Допуск',
-  gross: 'Брутто',
-  net: 'Нетто',
-  finished: 'После приготовления',
-  row: 'Строка',
-  page: 'Страница',
-}
-function contentSection(title: string, ...nodes: Node[]) {
-  const section = el('section', undefined, 'content-section')
-  section.append(el('h2', title), ...nodes)
-  return section
+function caution(message: string) {
+  return el('p', message, 'value-caution')
 }
 function blocks(items: NonNullable<ReviewRecipe['blocks']>) {
   const group = el('div', undefined, 'source-blocks')
@@ -129,38 +26,127 @@ function blocks(items: NonNullable<ReviewRecipe['blocks']>) {
   }
   return group
 }
-export function ingredientRow(name: string, value: string, target?: string, kind?: string) {
-  const item = el('li', undefined, 'ingredient-row')
-  const label = el('div')
-  label.append(target ? link(name, '#/r/' + target, 'ingredient-link') : el('span', name))
-  if (kind) label.append(el('small', kind))
-  item.append(label, el('strong', value, 'quantity'))
-  return item
+function amount(value: string) {
+  const cell = el('td', undefined, 'quantity')
+  // Only separate typographic runs. textContent remains exactly the original value.
+  const parts = /^(\d+(?:[,.]\d+)?) (\S+)(.*)$/u.exec(value)
+  if (parts) {
+    const measure = el('span', parts[1] + ' ', 'measure')
+    measure.append(el('span', parts[2], 'unit'))
+    cell.append(measure)
+    if (parts[3]) cell.append(el('span', parts[3], 'quantity-detail'))
+  } else cell.textContent = value
+  return cell
 }
-function batchTable(batch: NonNullable<ReviewRecipe['batch']>) {
-  const box = el('div', undefined, 'batch')
-  const control = el('label', 'Размер партии')
+function composition(title = 'Количество') {
+  const table = el('table', undefined, 'composition')
+  table.setAttribute('aria-label', 'Состав')
+  const header = table.createTHead().insertRow()
+  for (const text of ['Ингредиент', title]) {
+    const th = el('th', text)
+    th.scope = 'col'
+    header.append(th)
+  }
+  const body = table.createTBody()
+  return { table, body }
+}
+function ingredientRow(name: string | Node, quantity: string, note?: string) {
+  const row = el('tr')
+  const label = el('th')
+  label.scope = 'row'
+  label.append(name)
+  if (note) label.append(caution(note))
+  row.append(label, amount(quantity))
+  return row
+}
+function ingredientName(repo: ReviewRepository, card: ReviewRecipe, name: string, target?: string) {
+  if (target) {
+    const direct = link(name, '#/r/' + target, 'ingredient-link')
+    direct.append(icon('arrow'))
+    return direct
+  }
+  const ids = new Set(
+    repo.data.materials.ingredientUses
+      .filter(
+        (u) => u.recipeId === card.id && u.nameRaw === name && u.candidatePreparationId !== card.id,
+      )
+      .map((u) => u.candidatePreparationId),
+  )
+  const candidates = repo.cards.filter((r) => ids.has(r.id))
+  if (!candidates.length) return name
+  const panel = el('details', undefined, 'ingredient-choice')
+  const summary = el('summary', name)
+  summary.append(icon('arrow'))
+  panel.append(summary, el('p', 'Связь с этим ингредиентом не подтверждена.'))
+  for (const candidate of candidates)
+    panel.append(link(candidate.name, '#/r/' + candidate.id, 'ingredient-link'))
+  return panel
+}
+function batchParts(
+  repo: ReviewRepository,
+  card: ReviewRecipe,
+  batch: NonNullable<ReviewRecipe['batch']>,
+) {
+  const control = el(
+    'label',
+    card.id === 'rp-rice' ? 'Масса сухого риса' : 'Размер партии',
+    'batch-picker',
+  )
   const sizes = el('select')
-  for (const [i, size] of batch.sizes.entries())
-    sizes.add(new Option(String(size) + (batch.unit ?? ' г'), String(i)))
-  sizes.value = String(batch.def ?? Math.min(2,batch.sizes.length-1))
+  const labels = batch.sizes.map((size) => String(size) + (batch.unit ?? ' г'))
+  labels.forEach((text, i) => sizes.add(new Option(text, String(i))))
+  sizes.value = String(batch.def ?? Math.min(2, labels.length - 1))
   control.append(sizes)
-  const list = el('ul', undefined, 'ingredient-list')
+  const { table, body } = composition()
   const rows = [...batch.rows]
   if (batch.extra) rows.push(['Выход', batch.extra.out], ['Остаток', batch.extra.rest])
-  const refresh = () =>
-    list.replaceChildren(
-      ...rows.map(([name, v]) => ingredientRow(name, String(v[Number(sizes.value)])+' г')),
+  const full = el('table', undefined, 'batch-table')
+  const header = full.createTHead().insertRow()
+  header.append(...['Позиция', ...labels].map((s) => el('th', s)))
+  const allRows = full.createTBody()
+  for (const [name, values] of rows) {
+    const row = allRows.insertRow()
+    const label = el('th', name)
+    label.scope = 'row'
+    row.append(label, ...values.map((v) => el('td', v + ' г')))
+  }
+  const note = el('p', undefined, 'value-caution')
+  const refresh = () => {
+    const col = Number(sizes.value)
+    body.replaceChildren(
+      ...batch.rows.map(([name, v]) => ingredientRow(ingredientName(repo, card, name), v[col] + ' г')),
     )
+    note.textContent = ''
+    const input = batch.rows.reduce((sum, [, v]) => sum + v[col]!, 0)
+    if (batch.extra) {
+      note.textContent =
+        'Выход ' +
+        batch.extra.out[col] +
+        ' г, остаток ' +
+        batch.extra.rest[col] +
+        ' г. Их сумма расходится с массой ингредиентов (' +
+        input +
+        ' г).'
+    } else if (card.id === 'rp-crab-shrimp') {
+      note.textContent =
+        'Количество на порцию различается по партиям. Используйте данные выбранной колонки для сравнения.'
+    } else if (
+      card.id !== 'rp-rice' &&
+      (batch.unit ?? ' г').trim() === 'г' &&
+      input !== batch.sizes[col]
+    ) {
+      note.textContent = 'Масса ингредиентов (' + input + ' г) отличается от указанного размера партии.'
+    }
+    note.hidden = !note.textContent
+  }
   sizes.addEventListener('change', refresh)
   refresh()
   const copy = el('button', 'Копировать состав', 'secondary')
   copy.type = 'button'
-  const feedback = el('p', '', 'copy-feedback')
+  const feedback = el('span', '', 'copy-feedback')
   feedback.setAttribute('role', 'status')
   copy.addEventListener('click', async () => {
-    const column = Number(sizes.value)
-    const text = batch.rows.map(([name, values]) => name + ' — ' + values[column]+' г').join('\n')
+    const text = batch.rows.map(([name, v]) => name + ' — ' + v[Number(sizes.value)] + ' г').join('\n')
     try {
       await navigator.clipboard.writeText(text)
       feedback.textContent = 'Состав скопирован'
@@ -168,158 +154,85 @@ function batchTable(batch: NonNullable<ReviewRecipe['batch']>) {
       feedback.textContent = 'Не удалось скопировать состав.'
     }
   })
-  const all = el('table', undefined, 'batch-table')
-  const header = el('tr')
-  header.append(el('th', 'Позиция'))
-  for (const size of batch.sizes) header.append(el('th', String(size) + (batch.unit ?? ' г')))
-  const head = el('thead')
-  head.append(header)
-  all.append(head)
-  const body = el('tbody')
-  for (const [name, cols] of rows) {
-    const tr = el('tr')
-    const th = el('th', name)
-    th.scope = 'row'
-    tr.append(th, ...cols.map((v) => el('td', String(v)+' г')))
-    body.append(tr)
-  }
-  all.append(body)
   const scroll = el('div', undefined, 'table-scroll')
   scroll.tabIndex = 0
   scroll.setAttribute('role', 'region')
   scroll.setAttribute('aria-label', 'Все исходные колонки')
-  scroll.append(all)
-  box.append(control, list, copy, feedback, disclosure('Все исходные колонки', scroll))
-  if (batch.note) box.append(el('p', batch.note, 'meta'))
-  return box
+  scroll.append(full)
+  const primary = section('Состав', control, table, note)
+  primary.classList.add('batch')
+  const extra = section('Таблица замесов', disclosure('Все исходные колонки', scroll), copy, feedback)
+  if (batch.note) extra.append(el('p', batch.note))
+  return { primary, extra }
 }
-export function fullRecipe(repo: ReviewRepository, card: ReviewRecipe, from: string | null) {
-  const view = el('article', undefined, 'recipe-page')
-  const category = card.cat ? repo.data.legacy.CATS[card.cat] : undefined
-  const fromLabel =
-    from === '#/preparations'
-      ? 'Заготовки'
-      : from === '#/defrost'
-        ? 'Разморозка'
-        : from === '#/search'
-          ? 'Поиск'
-          : from === '#/batches'
-            ? 'Калькуляторы'
-            : from === '#/timers'
-              ? 'Таймеры'
-              : from?.startsWith('#/product/')
-                ? 'Карточка товара'
-                : 'Рецепты'
-  const back = fromLabel === 'Рецепты' ? '#/recipes' : (from ?? '#/recipes')
-  view.append(iconLink(fromLabel, back, 'back'), el('h1', card.name))
-  const intro = el('div', undefined, 'recipe-intro')
-  const meta = el('div', undefined, 'story')
-  if (category)
-    meta.append(
-      el(
-        'p',
-        [category.title, category.tabs.find((t) => t[0] === card.tab)?.[1]].filter(Boolean).join(' · '),
-        'meta',
-      ),
-    )
-  if (card.weight) meta.append(el('p', 'Выход по карточке'), el('strong', card.weight, 'quantity'))
-  if (card.cut) meta.append(el('p', card.cut))
-  meta.append(el('p', card.src, 'meta'))
-  const related = repo.related(card.id)
-  const supported = related.find((m) => m.matchStatus === 'SOURCE_SUPPORTED_MATCH')
-  if (supported) {
-    const photo = repo.productPhoto(supported.skuId.slice(4))
-    if (photo) intro.append(productImage({ name: photo.productName }, photo, true))
+function storage(card: ReviewRecipe) {
+  const data = el('dl', undefined, 'storage-fields')
+  for (const [text = '', type] of card.storage ?? []) {
+    const value = text.replace(/^[❄⏱🌡🛍]\uFE0F?\s*/u, '')
+    const title = type === 'time' ? 'Срок хранения' : /°\s*C/u.test(value) ? 'Температура' : 'Условия'
+    data.append(field(title, value))
   }
-  intro.append(meta)
-  view.append(intro, reviewFlags(repo, ['legacy:' + card.id]))
-  if (card.note) view.append(el('p', card.note, 'recipe-note'))
-  if (card.warn)
-    view.append(
-      ...card.warn.map((w) => statePanel('info', w.replace(/^(?:danger|warn):/, ''), 'review-alert')),
-    )
-  if (card.ing) {
-    const list = el('ul', undefined, 'ingredient-list')
-    const ingredients = repo.data.materials.ingredientUses.filter((row) => row.recipeId === card.id)
+  const part = section('Хранение', data)
+  const message = storageCaution(card.id)
+  if (message) part.append(caution(message))
+  return part
+}
+export function recipeContents(repo: ReviewRepository, card: ReviewRecipe) {
+  const body = el('div', undefined, 'recipe-body')
+  body.dataset.recipe = card.id
+  const batch = card.batch ? batchParts(repo, card, card.batch) : undefined
+  if (card.ing?.length) {
+    const ingredients = composition(card.id.startsWith('technical-') ? 'Нетто' : 'Количество')
     for (const [name, value, target] of card.ing) {
       if (name === undefined || value === undefined) continue
-      const candidates = [
-        ...new Set(
-          ingredients
-            .filter((r) => r.nameRaw === name && r.candidatePreparationId)
-            .map((r) => r.candidatePreparationId),
-        ),
-      ]
-      const candidate = candidates.length === 1 ? (candidates[0] ?? undefined) : undefined
-      list.append(
+      ingredients.body.append(
         ingredientRow(
-          name,
+          ingredientName(repo, card, name, target),
           value,
-          target ?? candidate,
-          !target && candidate ? 'Возможная заготовка' : undefined,
+          ingredientCaution(card.id, name),
         ),
       )
     }
-    view.append(contentSection('Состав', list))
+    body.append(section('Состав', ingredients.table))
   }
-  if (card.info) view.append(...card.info.map((t) => el('p', t, 'recipe-note')))
-  if (card.batch) view.append(contentSection('Таблица замесов', batchTable(card.batch)))
-  if (card.calc)
-    view.append(
-      statePanel(
-        'info',
-        'Расчёт из исходной карточки требует проверки. Исходные данные доступны в таблице.',
-      ),
-    )
-  if (card.steps) {
+  if (batch) body.append(batch.primary)
+  if (card.steps?.length) {
     const list = el('ol', undefined, 'steps')
-    card.steps.forEach((value, i) => {
-      const step = el('li')
-      step.append(el('p', typeof value === 'string' ? value : value.t))
-      const time = typeof value === 'string' ? card.timers?.[i] : value.timer
-      const name = typeof value === 'string' ? '' : value.tl + ' · '
-      if (time !== undefined)
-        step.append(statusLabel(name + time + ' с по источнику', 'neutral', 'info'))
-      list.append(step)
+    card.steps.forEach((step, index) => {
+      const row = el('li')
+      row.append(el('p', typeof step === 'string' ? step : step.t))
+      const time = typeof step === 'string' ? card.timers?.[index] : step.timer
+      const note = stepCaution(card.id, index)
+      if (time !== undefined) {
+        const label = typeof step === 'string' ? 'Время' : step.tl
+        row.append(el('span', label + ' · ' + time + ' с', 'step-time'))
+      }
+      if (note) row.append(caution(note))
+      list.append(row)
     })
-    const critical = repo.conflicts(['legacy:' + card.id]).some((c) => c.severity === 'CRITICAL')
-    const preparation = contentSection('Приготовление')
-    if (critical)
-      preparation.append(
-        statePanel(
-          'info',
-          'Исходная процедура. Применимость или параметры требуют проверки.',
-          'review-alert',
-        ),
-      )
-    preparation.append(list)
-    view.append(preparation)
+    body.append(section('Приготовление', list))
   }
-  if (card.blocks) view.append(contentSection('Порядок работы', blocks(card.blocks)))
-  if (card.after) view.append(contentSection('После приготовления', blocks(card.after)))
-  if (card.storage) view.append(contentSection('Хранение', rawRecord(card.storage.map((row) => row[0]))))
-  if (related.length) {
-    const rows = el('ul', undefined, 'reference-list')
-    for (const relation of related) {
-      const product = repo.data.products.find((p) => p.id === relation.skuId)
-      if (!product) continue
-      const li = el('li')
-      const thumbnail = link('', '#/product/' + product.id, 'related-product')
-      thumbnail.append(
-        productImage(product, repo.productPhoto(product.plu)),
-        el('strong', product.name),
-        el('small', matchLabels[relation.matchStatus]),
-      )
-      li.append(thumbnail)
-      rows.append(li)
+  if (card.blocks) body.append(section('Порядок работы', blocks(card.blocks)))
+  if (card.storage?.length) body.append(storage(card))
+  const notes = [card.note, ...(card.warn ?? []), ...(card.info ?? [])].filter((n): n is string =>
+    Boolean(n),
+  )
+  if (notes.length) {
+    const list = el('ul')
+    for (const text of notes) {
+      const item = el('li', text.replace(/^(?:danger|warn):/u, ''))
+      if (text.startsWith('danger:')) item.className = 'restriction'
+      list.append(item)
     }
-    view.append(contentSection('Связанные товары', rows))
+    const group = section('Важно', list)
+    group.classList.add('important-notes')
+    body.append(group)
   }
-  const location = [
-    ...repo.data.provenance.RECIPES,
-    ...repo.data.provenance.SAND_INFO,
-    ...repo.data.provenance.DEFROST,
-  ].find((r) => r.id === card.id)
-  if (location) view.append(contentSection('Источник', sourceCard(location.locator, repo)))
-  return view
+  if (batch) body.append(batch.extra)
+  if (card.calc === 'rice')
+    body.append(
+      caution('Заправку рассчитывают по массе готового риса. Правило округления масла не согласовано.'),
+    )
+  if (card.after) body.append(section('После приготовления', blocks(card.after)))
+  return body
 }

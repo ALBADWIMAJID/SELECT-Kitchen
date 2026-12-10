@@ -10,10 +10,10 @@ import type {
   UserPreferencesRepository,
 } from '../data/repositories/contracts.ts'
 import type { Form } from '../domain/schemas/dataset.ts'
-import { catalogView, missing, productView } from '../features/catalog/views.ts'
+import { catalogView, missing } from '../features/catalog/views.ts'
 import { productImage } from '../features/catalog/product-image.ts'
 import { searchView } from '../features/search/view.ts'
-import { fullRecipe } from '../features/reference/recipe.ts'
+import { fullRecipe, productView } from '../features/reference/detail.ts'
 import {
   assortmentView,
   docsView,
@@ -147,7 +147,7 @@ function settings(
   release.append(
     field('Версия каталога', repo.version().version),
     field('Сведения', review.data.sources.length + ' исходных файлов'),
-    field('Статус', 'На проверке у владельца данных'),
+    field('Статус', 'Справочник на проверке у владельца данных. Допуск к работе не подтверждён.'),
   )
   metadata.append(
     el('h2', 'Локальные данные'),
@@ -172,9 +172,10 @@ export function mount(
   const favorites = new Set(initialFavorites)
   function favorite(view: HTMLElement, key: FavoriteKey) {
     const toolbar = el('div', undefined, 'favorite-control')
-    const toggle = el('button', undefined, 'secondary favorite-button')
+    const toggle = el('button', undefined, 'icon-button favorite-button')
     toggle.type = 'button'
-    toggle.append(icon('star'), el('span', 'Избранное'))
+    toggle.setAttribute('aria-label', 'Избранное')
+    toggle.append(icon('star'))
     toggle.setAttribute('aria-pressed', String(favorites.has(key)))
     const status = el('span', '', 'copy-feedback')
     status.setAttribute('role', 'status')
@@ -196,7 +197,7 @@ export function mount(
       }
     })
     toolbar.append(toggle, status)
-    view.querySelector('h1')?.after(toolbar)
+    view.querySelector('.detail-nav')?.append(toolbar)
   }
   const apply = (value: TextScale) => {
     scale = value
@@ -208,9 +209,7 @@ export function mount(
   main.id = 'content'
   main.tabIndex = -1
   const screen = el('div', undefined, 'screen')
-  const notice = el('aside', undefined, 'notice')
-  notice.append(icon('info'), el('span', 'Справочник на проверке'))
-  main.append(notice, screen)
+  main.append(screen)
   root.replaceChildren(shell, main)
   document.querySelector('.skip')?.addEventListener('click', (event) => {
     event.preventDefault()
@@ -273,7 +272,7 @@ export function mount(
         })
         break
       case 'product':
-        view = productView(repo, review, route.id, entry.from)
+        view = productView(review, route.id, entry.from)
         if (repo.byId(route.id)) favorite(view, `product/${route.id}`)
         break
       case 'recipe': {

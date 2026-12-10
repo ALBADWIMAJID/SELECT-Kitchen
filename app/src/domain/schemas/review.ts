@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { digest, legacyId, plu, skuId } from './dataset.ts'
+import { digest, form, legacyId, plu, skuId } from './dataset.ts'
 
 const values = z.array(z.string())
 const rows = z.array(values)
@@ -149,7 +149,10 @@ export const reviewSchema = z.strictObject({
       id: skuId,
       plu,
       name: z.string(),
-      titleMassObservation: z.object({ raw: z.string() }).nullable(),
+      identityType: form,
+      titleMassObservation: z
+        .looseObject({ raw: z.string(), normalizedValue: z.number(), unit: z.literal('g') })
+        .nullable(),
       sources: z.array(z.looseObject({ locator })),
     }),
   ),
@@ -158,6 +161,12 @@ export const reviewSchema = z.strictObject({
       skuId,
       recipeId: legacyId,
       matchStatus: z.enum(['CANDIDATE_MATCH', 'AMBIGUOUS_MATCH', 'SOURCE_SUPPORTED_MATCH']),
+      relationship: z.enum([
+        'SAME_RECIPE_CANDIDATE',
+        'RELATED_WHOLE_PREPARATION',
+        'LEGACY_COMBINED_CARD_CANDIDATE',
+        'RELATED_WHOLE_ASSEMBLY',
+      ]),
       basis: z.string(),
     }),
   ),
@@ -199,6 +208,21 @@ export const reviewSchema = z.strictObject({
       nameRaw: z.string(),
       plu: plu.nullable(),
       filenamePluCandidate: plu.nullable().optional(),
+      ingredients: z.array(
+        z.looseObject({
+          nameRaw: z.string(),
+          kind: z.string(),
+          netMass: z.looseObject({ rawValue: z.string().nullable(), rawUnit: z.string() }),
+        }),
+      ),
+      steps: z.array(z.looseObject({ textRaw: z.string() })),
+      manufacturingYield: z.looseObject({
+        rawValue: z.string(),
+        rawUnit: z.string(),
+        normalizedGrams: z.number(),
+      }),
+      storage: z.looseObject({ rawValue: z.string() }),
+      shelfLife: z.looseObject({ rawValue: z.string() }),
       source: z.looseObject({ sourceId }),
     }),
   ),

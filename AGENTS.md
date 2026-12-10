@@ -9,6 +9,12 @@ Read [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and the [management revie
 - Separate view changes, repositories, persistence and validation. Run the tests relevant to the change, including the build audit when release assets change.
 - Use the locally configured Impeccable skill for manual design guidance. Capture and audit the application with local Playwright.
 
+## Kitchen detail pages
+
+- Keep product and recipe routes reading from the same structured recipe. Give the cook direct access to the ingredients and original ordered steps. Use the exact product photo above the title, or start with the title when a photo is unavailable.
+- Use Golos Text for Russian, a two-column ingredient table with aligned original quantities and units, labelled storage rows, and one visible group for important notes. Verify reflow at the supported text scales.
+- Keep variants, sale portions, assembly yields and candidate preparation links distinct. State unresolved cooking or storage alternatives beside the affected value. Keep filenames, reconciliation records and operational review status in Documents or Settings.
+
 ## Git workflow
 
 Use `develop` for implementation and reserve `main` for reviewed stable milestones. After every completed implementation task:

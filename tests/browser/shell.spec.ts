@@ -21,7 +21,7 @@ for (const width of [320, 360, 375, 390, 414, 430, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: width >= 768 ? 900 : 844 })
     await page.goto('/')
     await expect(page.getByRole('heading', { name: 'Что готовим?' })).toBeVisible()
-    await expect(page.getByText('Справочник на проверке')).toBeVisible()
+    await expect(page.getByText('Справочник на проверке')).toHaveCount(0)
     const nav = page.getByRole('navigation')
     await nav.getByRole('link', { name: 'Каталог' }).click()
     await expect(page.locator('.product-card')).toHaveCount(75)
@@ -40,8 +40,9 @@ for (const width of [320, 360, 375, 390, 414, 430, 768, 1024, 1440]) {
     const target = page.locator('.search-result').first()
     await target.click()
     await expect(page.getByRole('heading', { name: pizza.name, exact: true })).toBeVisible()
-    await expect(page.getByText('Критическое расхождение')).toBeVisible()
-    await expect(page.getByText('Возможное соответствие')).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Состав' })).toBeVisible()
+    await expect(page.locator('.applicability')).toContainText('не подтверждено')
+    await expect(page.locator('.steps .value-caution').last()).toContainText('4,5–5 мин')
     await page.goBack()
     await expect(search).toHaveValue(pizza.plu)
     await expect(target).toBeFocused()
@@ -154,19 +155,26 @@ test('all commercial products and all 105 legacy card routes render independentl
       location.hash = '/r/' + id
     }, item.id)
     await expect(page.getByRole('heading', { name: item.name, exact: true })).toBeVisible()
-    if (item.steps) await expect(page.locator('.steps > li')).toHaveCount(item.steps.length)
-    if (item.ing)
-      await expect(page.locator('.ingredient-list').first().locator(':scope > li')).toHaveCount(
-        item.ing.length,
-      )
+    expect(await page.locator('.steps > li > p:first-child').allTextContents()).toEqual(
+      (item.steps ?? []).map(s => typeof s === 'string' ? s : s.t),
+    )
+    if (item.ing) {
+      expect(await page.locator('.composition tbody td').allTextContents()).toEqual(item.ing.map(i => i[1]))
+      const names = await page.locator('.composition tbody th').allTextContents()
+      item.ing.forEach(([name], index) => expect(names[index]).toContain(name))
+    }
+    const notes = [item.note, ...(item.warn ?? []), ...(item.info ?? [])].filter((n): n is string => !!n)
+    expect(await page.locator('.important-notes li').allTextContents()).toEqual(
+      notes.map(n => n.replace(/^(?:danger|warn):/, '')),
+    )
   }
 })
 test('product images use the release, distinguish missing from failed and support QR access', async ({
   page,
 }) => {
   await page.goto('/#/product/' + pizza.id)
-  await expect(page.locator('.detail-grid .product-image')).toHaveAttribute('data-state', 'ready')
-  const image = page.locator('.detail-grid img')
+  await expect(page.locator('.detail-photo')).toHaveAttribute('data-state', 'ready')
+  const image = page.locator('.detail-photo img')
   await expect(image).toHaveAttribute('alt', pizza.name)
   const valid = await image.evaluate(
     (el) =>
@@ -188,24 +196,24 @@ test('product images use the release, distinguish missing from failed and suppor
     )
     .toBe(true)
   await page.goto('/#/product/' + photoMissing.id)
-  await expect(page.locator('.detail-grid .product-image')).toHaveAttribute('data-state', 'missing')
+  await expect(page.locator('.missing-photo')).toHaveText('Фото недоступно')
+  await expect(page.locator('.detail-photo')).toHaveCount(0)
   const photo = release.photos.find((p) => p.plu === pizza.plu)!
   await page.route('**/' + photo.asset, (r) => r.abort())
   await page.goto('/#/product/' + pizza.id)
-  await expect(page.locator('.detail-grid .product-image')).toHaveAttribute('data-state', 'failed')
+  await expect(page.locator('.detail-photo')).toHaveAttribute('data-state', 'failed')
 })
 test('sources, original conflicts, storage, assortment levels and fixed batch selections', async ({
   page,
   request,
 }) => {
   await page.goto('/#/r/' + card.id)
-  const conflict = page.locator('summary').filter({ hasText: 'CF-16' })
-  await conflict.click()
-  await expect(conflict.locator('..')).toContainText('4.5–5')
+  await expect(page.locator('.steps .value-caution').last()).toContainText('2,5–3 мин, в технологической карте 4,5–5 мин')
   await expect(page.locator('.steps button')).toHaveCount(0)
-  const ingredient = page.locator('.ingredient-link').first()
-  await expect(ingredient).toBeVisible()
-  await ingredient.click()
+  const dough = page.locator('.ingredient-choice').filter({ hasText: 'Тесто для пиццы 600 г' })
+  await dough.locator('summary').click()
+  await expect(dough.locator('p')).toContainText('не подтверждена')
+  await dough.getByRole('link').click()
   await expect(page.getByRole('heading', { name: 'Таблица замесов' })).toBeVisible()
   const size = page.getByLabel('Размер партии')
   const value = page.locator('.batch .quantity').first()
@@ -224,6 +232,11 @@ test('sources, original conflicts, storage, assortment levels and fixed batch se
   await page.goto('/#/pick')
   await expect(page.locator('.pick-card')).toHaveCount(66)
   await page.goto('/#/documents')
+  const records = page.locator('details').filter({ has: page.getByText('Реестр расхождений и примечания', { exact: true }) }).first()
+  await records.locator(':scope > summary').click()
+  const conflict = page.locator('summary').filter({ hasText: 'CF-16' })
+  await conflict.click()
+  await expect(conflict.locator('..')).toContainText('4.5–5')
   for (const doc of release.documents) {
     const row = page.locator('.search-result').filter({ hasText: doc.filename })
     await expect(row).toBeVisible()
@@ -286,7 +299,7 @@ test('PLU copying keeps the original digit string', async ({ page, context }) =>
 test('a nested production path loads photo, QR and document URLs', async ({ page, request }) => {
   const base = 'http://127.0.0.1:4184/kitchen/'
   await page.goto(base + '#/product/' + pizza.id)
-  await expect(page.locator('.detail-grid .product-image')).toHaveAttribute('data-state', 'ready')
+  await expect(page.locator('.detail-photo')).toHaveAttribute('data-state', 'ready')
   await page.getByRole('link', { name: 'Открыть QR', exact: true }).click()
   await expect
     .poll(() =>

@@ -1,0 +1,338 @@
+.kitchen-detail {
+  max-inline-size: 44rem;
+  margin-inline: auto;
+  font-synthesis: none;
+  overflow-wrap: anywhere;
+}
+.detail-nav,
+.detail-identifiers,
+.detail-measures {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.detail-nav {
+  justify-content: space-between;
+  margin-block: calc(-1 * var(--space-2)) var(--space-2);
+}
+.detail-nav .back,
+.detail-nav .favorite-control {
+  margin: 0;
+}
+.detail-nav .back {
+  margin-inline-start: calc(-1 * var(--space-2));
+}
+.favorite-button {
+  color: var(--forest);
+  border: 1px solid var(--line);
+  padding: 0;
+  background: var(--white);
+}
+.favorite-button .icon {
+  width: 20px;
+  height: 20px;
+}
+.favorite-control {
+  flex-direction: row-reverse;
+}
+.detail-photo {
+  background: var(--picture);
+  block-size: clamp(155px, 50vw, 218px);
+  aspect-ratio: auto;
+  border-radius: var(--radius-control);
+  margin-bottom: var(--space-3);
+}
+.detail-photo[data-shape='wide'] {
+  block-size: clamp(150px, 43vw, 190px);
+}
+.detail-photo[data-state='failed'] {
+  block-size: auto;
+  padding: var(--space-2);
+}
+.kitchen-detail h1 {
+  margin: 0 0 var(--space-1);
+  max-width: 100%;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 680;
+  letter-spacing: -0.025em;
+}
+.essential-meta,
+.missing-photo,
+.step-time,
+.applicability,
+.recipe-picker,
+.batch-picker,
+.variant-links {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--secondary);
+  line-height: 1.45;
+}
+.detail-measures {
+  gap: 0.15rem 1rem;
+}
+.detail-measures strong {
+  color: var(--text);
+  font-weight: 610;
+  white-space: normal;
+}
+.detail-measures,
+.essential-meta,
+.step-time,
+.storage-fields,
+.steps {
+  font-variant-numeric: tabular-nums;
+}
+.detail-identifiers {
+  gap: 0.15rem 0.35rem;
+}
+.detail-identifiers .plu-code {
+  display: inline;
+  color: var(--forest);
+  font-weight: 600;
+}
+.detail-identifiers a.plu-code,
+.qr-access,
+.variant-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.detail-identifiers .copy-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.detail-identifiers .copy-button {
+  min-width: var(--tap);
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.detail-identifiers .copy-button span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+.qr-access {
+  padding-inline: var(--space-1);
+}
+.recipe-picker,
+.batch-picker {
+  display: block;
+  max-width: 32rem;
+  margin-block: var(--space-2);
+}
+.recipe-picker select,
+.batch-picker select {
+  color: var(--text);
+  font-weight: 550;
+}
+.applicability {
+  margin: var(--space-1) 0;
+}
+.unavailable {
+  margin-block: var(--space-4) var(--space-1);
+}
+.kitchen-detail .content-section {
+  margin: var(--space-6) 0 0;
+}
+.kitchen-detail .content-section > h2 {
+  margin-bottom: var(--space-2);
+  font-size: 1.25rem;
+  font-weight: 660;
+  line-height: 1.3;
+}
+.composition {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: start;
+}
+.composition thead th {
+  color: var(--secondary);
+  font-size: 0.8125rem;
+  font-weight: 550;
+  padding: var(--space-1) 0 var(--space-2);
+  border-bottom: 1px solid var(--control-line);
+}
+.composition th {
+  text-align: start;
+}
+.composition thead th:last-child {
+  white-space: nowrap;
+}
+.composition thead th:last-child,
+.composition td {
+  text-align: end;
+}
+.composition tbody :is(th, td) {
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.55rem;
+  vertical-align: top;
+}
+.composition tbody th {
+  padding-inline-end: var(--space-3);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.composition .quantity {
+  width: 1%;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  font-weight: 630;
+  font-variant-numeric: tabular-nums;
+}
+.composition .measure {
+  white-space: nowrap;
+}
+.composition .unit {
+  font-weight: 530;
+  font-size: 0.9375rem;
+}
+.composition .quantity-detail {
+  display: block;
+  min-width: 6rem;
+  max-width: 13ch;
+  margin-inline-start: auto;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  font-weight: 450;
+  color: var(--secondary);
+}
+.composition tbody th:has(.ingredient-link, .ingredient-choice) {
+  padding-block: 0;
+}
+.ingredient-link,
+.ingredient-choice summary {
+  display: inline-block;
+  align-content: center;
+  min-height: var(--tap);
+  padding-block: 0.5rem;
+  color: var(--forest);
+  text-decoration: none;
+  line-height: 1.45;
+}
+.ingredient-choice summary {
+  list-style: none;
+  cursor: pointer;
+}
+.ingredient-choice summary::-webkit-details-marker {
+  display: none;
+}
+.ingredient-choice summary .icon,
+.ingredient-link .icon {
+  width: 0.85em;
+  height: 0.85em;
+  margin-inline-start: 0.2em;
+  vertical-align: -0.06em;
+}
+.ingredient-choice[open] summary .icon {
+  transform: rotate(90deg);
+}
+.ingredient-choice p,
+.ingredient-choice > a {
+  font-size: 0.875rem;
+}
+.ingredient-choice p {
+  color: var(--secondary);
+  font-weight: 400;
+}
+.ingredient-choice > a,
+.variant-links a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.kitchen-detail .steps > li {
+  padding: 0.65rem 0 0.65rem 2.15rem;
+}
+.kitchen-detail .steps > li::before {
+  inset-block-start: 0.72rem;
+  inline-size: 1.55rem;
+  min-block-size: 1.55rem;
+  font-weight: 650;
+  border-radius: var(--radius-sm);
+}
+.kitchen-detail .steps > li > p:first-child {
+  font-size: 1.025rem;
+  font-weight: 440;
+  line-height: 1.56;
+}
+.step-time {
+  display: inline-block;
+  margin-block-start: var(--space-1);
+  color: var(--forest);
+}
+.kitchen-detail .value-caution {
+  font-size: 0.875rem;
+  font-weight: 480;
+  line-height: 1.45;
+  color: var(--review);
+  margin-block: 0.4rem;
+  border-inline-start: 2px solid var(--control-line);
+  padding-inline-start: var(--space-2);
+}
+.storage-fields .field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  align-items: baseline;
+  gap: var(--space-3);
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.storage-fields dt {
+  font-size: 0.875rem;
+  color: var(--secondary);
+}
+.storage-fields dd {
+  font-weight: 600;
+  line-height: 1.45;
+}
+.important-notes {
+  border-inline-start: 3px solid var(--review);
+  padding-inline-start: var(--space-3);
+}
+.important-notes ul {
+  padding-inline-start: 1.15rem;
+}
+.important-notes li {
+  font-size: 0.975rem;
+  line-height: 1.52;
+  padding-block: 0.2rem;
+}
+.important-notes li::marker {
+  color: var(--review);
+}
+.important-notes li.restriction {
+  font-weight: 580;
+}
+.variant-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-3);
+  margin-top: var(--space-5);
+}
+@media (hover: hover) {
+  .ingredient-link:hover,
+  .ingredient-choice summary:hover {
+    text-decoration: underline;
+  }
+}
+@media (min-width: 740px) {
+  .detail-photo {
+    block-size: 235px;
+  }
+  .detail-photo[data-shape='wide'] {
+    block-size: 215px;
+  }
+  .kitchen-detail h1 {
+    font-size: 1.75rem;
+  }
+}

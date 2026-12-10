@@ -5,21 +5,13 @@ import {
   formLabels,
   matchLabels,
   type Form,
-  type Match,
   type SalesProduct,
 } from '../../domain/schemas/dataset.ts'
-import { copyButton, iconLink, statePanel, statusLabel } from '../../shared/components.ts'
-import { el, field, link } from '../../shared/dom.ts'
+import { statePanel } from '../../shared/components.ts'
+import { el, link } from '../../shared/dom.ts'
 import { icon } from '../../shared/icons.ts'
 import { productImage } from './product-image.ts'
-import { disclosure, rawRecord, reviewFlags, sourceCard } from '../reference/recipe.ts'
 
-const tone: Record<Match, 'success' | 'warning' | 'neutral'> = {
-  SOURCE_SUPPORTED_MATCH: 'success',
-  CANDIDATE_MATCH: 'warning',
-  AMBIGUOUS_MATCH: 'warning',
-  UNMATCHED: 'neutral',
-}
 export function productCard(p: SalesProduct, review: ReviewRepository) {
   const card = link('', '#/product/' + p.id, 'result product-card')
   const content = el('div', undefined, 'card-content')
@@ -96,82 +88,5 @@ export function missing(message = 'Такой страницы нет') {
     statePanel('info', 'Откройте каталог и выберите нужный товар.'),
     link('Перейти в каталог', '#/catalog', 'action'),
   )
-  return section
-}
-export function productView(repo: Catalog, review: ReviewRepository, id: string, from: string | null) {
-  const p = repo.byId(id)
-  if (!p) return missing('Товар не найден')
-  const section = el('section', undefined, 'product-page')
-  const back =
-    from === '#/search'
-      ? 'К результатам'
-      : from === '#/pick'
-        ? 'Пик-лист'
-        : from === '#/assortment'
-          ? 'Ассортимент'
-          : 'Каталог'
-  section.append(
-    iconLink(back, back === 'Каталог' ? '#/catalog' : (from ?? '#/catalog'), 'back'),
-    el('h1', p.name),
-  )
-  const grid = el('div', undefined, 'detail-grid')
-  const details = el('div', undefined, 'detail-meta')
-  const identifier = el('div', undefined, 'identifier')
-  const code = el('div', undefined, 'plu-code')
-  code.append(el('span', 'PLU'), el('strong', p.plu))
-  identifier.append(code, copyButton(p.plu))
-  const commercial = review.data.products.find((row) => row.id === id)
-  const info = el('dl', undefined, 'detail-fields')
-  info.append(
-    field('Форма товара', formLabels[p.identityType]),
-    field('Категория', review.category(p.plu) ?? 'Не указана в книге'),
-  )
-  if (commercial?.titleMassObservation)
-    info.append(field('Масса в названии товара', commercial.titleMassObservation.raw))
-  const qr = review.data.qr.find((row) => row.printedPlu === p.plu)
-  details.append(
-    el('h2', 'Коммерческие данные'),
-    identifier,
-    qr ? link('Открыть QR', '#/qr/' + id, 'action') : el('p', 'Оригинальный QR недоступен', 'meta'),
-    info,
-  )
-  const status = el('div', undefined, 'recipe-status')
-  status.append(
-    el('h2', 'Рецепт'),
-    statusLabel(
-      matchLabels[p.recipeStatus],
-      tone[p.recipeStatus],
-      p.recipeStatus === 'SOURCE_SUPPORTED_MATCH' ? 'check' : 'info',
-    ),
-  )
-  for (const relation of review.data.mappings.filter((m) => m.skuId === p.id)) {
-    const recipe = review.cards.find((r) => r.id === relation.recipeId)
-    if (recipe) status.append(link(recipe.name, '#/r/' + recipe.id, 'secondary'))
-  }
-  if (p.recipeStatus === 'UNMATCHED')
-    status.append(link('Открыть библиотеку рецептов', '#/recipes', 'secondary'))
-  for (const record of review.data.technical.filter(
-    (row) => row.plu === p.plu || row.filenamePluCandidate === p.plu,
-  )) {
-    status.append(
-      link(
-        'Технологическая карта · ' + record.nameRaw,
-        '#/document/' + record.source.sourceId,
-        'secondary',
-      ),
-    )
-  }
-  const workbook = review.data.workbook.find((row) => row.plu === p.plu)
-  grid.append(productImage(p, review.productPhoto(p.plu), true), details)
-  section.append(grid, reviewFlags(review, [id]), status)
-  if (commercial)
-    section.append(
-      disclosure(
-        'Источники товара',
-        ...commercial.sources.map((s) => sourceCard(s.locator, review)),
-        rawRecord(commercial),
-        ...(workbook ? [rawRecord(workbook)] : []),
-      ),
-    )
   return section
 }
