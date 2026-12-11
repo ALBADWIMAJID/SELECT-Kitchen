@@ -144,10 +144,15 @@ test('verified offline release serves unvisited product, recipe, QR and every PD
     const offlineStart = Date.now()
     await cold.goto(server.url)
     await expect(heading(cold, 'Что готовим?')).toBeVisible()
+    await cold.locator('.brand-logo').evaluate((image: HTMLImageElement) => image.decode())
+    await expect(cold.getByRole('link', { name: 'Бургеры', exact: true })).toBeVisible()
+    await cold.locator('.category-card img').evaluateAll(images =>
+      Promise.all(images.map(image => (image as HTMLImageElement).decode())),
+    )
     const offlineStartupMs = Date.now() - offlineStart
     await screenshot(cold, '02-offline-home')
-    await cold.getByRole('link', { name: 'Открыть поиск' }).click()
-    const input = cold.getByLabel('Название или PLU')
+    await cold.goto(server.url + '#/search')
+    const input = cold.getByLabel('Название или код товара')
     const beforeSearch = Date.now()
     await input.fill(product.plu)
     await expect(cold.getByText('Точный PLU')).toBeVisible()

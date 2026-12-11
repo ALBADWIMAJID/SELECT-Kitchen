@@ -1,0 +1,6 @@
+{
+  "samples": 40,
+  "method": "Elapsed time for a synchronous input event and exact PLU result rendering",
+  "medianMs": 0.5,
+  "p95Ms": 1.199999988079071
+}

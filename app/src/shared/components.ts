@@ -19,13 +19,15 @@ export function statePanel(glyph: Icon, message: string, className = '') {
 export function searchField(options: {
   id: string
   label: string
+  placeholder?: string
+  compact?: boolean
   value?: string
   submit?: (query: string) => void
   change?: (query: string) => void
 }) {
   const form = el('form', undefined, 'search-field')
   form.setAttribute('role', 'search')
-  const label = el('label', options.label)
+  const label = el('label', options.label, options.compact ? 'visually-hidden' : undefined)
   label.htmlFor = options.id
   const group = el('div', undefined, 'search-group')
   const box = el('div', undefined, 'search-box')
@@ -34,7 +36,7 @@ export function searchField(options: {
   input.id = options.id
   input.maxLength = 160
   input.autocomplete = 'off'
-  input.placeholder = 'Например, пицца'
+  input.placeholder = options.placeholder ?? 'Например, пицца'
   input.value = options.value ?? ''
   input.required = Boolean(options.submit)
   const clear = el('button', undefined, 'clear-search icon-button')
@@ -55,12 +57,19 @@ export function searchField(options: {
     event.preventDefault()
     if (input.value.trim()) options.submit?.(input.value)
   })
-  box.append(icon('search'), input, clear)
+  if (!options.compact) box.append(icon('search'))
+  box.append(input, clear)
   group.append(box)
   if (options.submit) {
-    const button = el('button', 'Найти', 'action')
+    const button = options.compact
+      ? el('button', undefined, 'icon-button search-submit')
+      : el('button', 'Найти', 'action')
     button.type = 'submit'
-    group.append(button)
+    if (options.compact) {
+      button.setAttribute('aria-label', 'Найти')
+      button.append(icon('search'))
+      box.append(button)
+    } else group.append(button)
   }
   form.append(label, group)
   clear.hidden = !input.value

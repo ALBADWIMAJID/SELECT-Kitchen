@@ -1,0 +1,326 @@
+[
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "documentHeight": 800,
+    "contentHeight": 520,
+    "headerHeight": 65,
+    "navigationHeight": 58,
+    "visibleBottom": 742,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 137,
+        "bottom": 246,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 137,
+        "bottom": 246,
+        "visible": true
+      },
+      {
+        "name": "Шаурма и шаверма",
+        "top": 137,
+        "bottom": 246,
+        "visible": true
+      },
+      {
+        "name": "Сэндвичи",
+        "top": 254,
+        "bottom": 363,
+        "visible": true
+      },
+      {
+        "name": "Бургеры",
+        "top": 254,
+        "bottom": 363,
+        "visible": true
+      },
+      {
+        "name": "Сеты",
+        "top": 254,
+        "bottom": 363,
+        "visible": true
+      },
+      {
+        "name": "Онигири",
+        "top": 371,
+        "bottom": 480,
+        "visible": true
+      },
+      {
+        "name": "К-пицца",
+        "top": 371,
+        "bottom": 480,
+        "visible": true
+      },
+      {
+        "name": "Боулы",
+        "top": 371,
+        "bottom": 480,
+        "visible": true
+      },
+      {
+        "name": "Буррито",
+        "top": 488,
+        "bottom": 597,
+        "visible": true
+      },
+      {
+        "name": "Заготовки",
+        "top": 488,
+        "bottom": 597,
+        "visible": true
+      }
+    ],
+    "firstContentfulPaintMs": 792,
+    "largestContentfulPaintMs": 792
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentHeight": 844,
+    "contentHeight": 541,
+    "headerHeight": 65,
+    "navigationHeight": 58,
+    "visibleBottom": 786,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 137,
+        "bottom": 252,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 137,
+        "bottom": 252,
+        "visible": true
+      },
+      {
+        "name": "Шаурма и шаверма",
+        "top": 137,
+        "bottom": 252,
+        "visible": true
+      },
+      {
+        "name": "Сэндвичи",
+        "top": 260,
+        "bottom": 374,
+        "visible": true
+      },
+      {
+        "name": "Бургеры",
+        "top": 260,
+        "bottom": 374,
+        "visible": true
+      },
+      {
+        "name": "Сеты",
+        "top": 260,
+        "bottom": 374,
+        "visible": true
+      },
+      {
+        "name": "Онигири",
+        "top": 382,
+        "bottom": 496,
+        "visible": true
+      },
+      {
+        "name": "К-пицца",
+        "top": 382,
+        "bottom": 496,
+        "visible": true
+      },
+      {
+        "name": "Боулы",
+        "top": 382,
+        "bottom": 496,
+        "visible": true
+      },
+      {
+        "name": "Буррито",
+        "top": 504,
+        "bottom": 618,
+        "visible": true
+      },
+      {
+        "name": "Заготовки",
+        "top": 504,
+        "bottom": 618,
+        "visible": true
+      }
+    ],
+    "firstContentfulPaintMs": 224,
+    "largestContentfulPaintMs": 376
+  },
+  {
+    "viewport": [
+      430,
+      932
+    ],
+    "documentHeight": 932,
+    "contentHeight": 569,
+    "headerHeight": 65,
+    "navigationHeight": 58,
+    "visibleBottom": 874,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 137,
+        "bottom": 259,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 137,
+        "bottom": 259,
+        "visible": true
+      },
+      {
+        "name": "Шаурма и шаверма",
+        "top": 137,
+        "bottom": 259,
+        "visible": true
+      },
+      {
+        "name": "Сэндвичи",
+        "top": 267,
+        "bottom": 388,
+        "visible": true
+      },
+      {
+        "name": "Бургеры",
+        "top": 267,
+        "bottom": 388,
+        "visible": true
+      },
+      {
+        "name": "Сеты",
+        "top": 267,
+        "bottom": 388,
+        "visible": true
+      },
+      {
+        "name": "Онигири",
+        "top": 396,
+        "bottom": 517,
+        "visible": true
+      },
+      {
+        "name": "К-пицца",
+        "top": 396,
+        "bottom": 517,
+        "visible": true
+      },
+      {
+        "name": "Боулы",
+        "top": 396,
+        "bottom": 517,
+        "visible": true
+      },
+      {
+        "name": "Буррито",
+        "top": 525,
+        "bottom": 646,
+        "visible": true
+      },
+      {
+        "name": "Заготовки",
+        "top": 525,
+        "bottom": 646,
+        "visible": true
+      }
+    ],
+    "firstContentfulPaintMs": 76,
+    "largestContentfulPaintMs": 328
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentHeight": 900,
+    "contentHeight": 460,
+    "headerHeight": 900,
+    "navigationHeight": 188,
+    "visibleBottom": 900,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 92,
+        "bottom": 220,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 92,
+        "bottom": 220,
+        "visible": true
+      },
+      {
+        "name": "Шаурма и шаверма",
+        "top": 92,
+        "bottom": 220,
+        "visible": true
+      },
+      {
+        "name": "Сэндвичи",
+        "top": 92,
+        "bottom": 220,
+        "visible": true
+      },
+      {
+        "name": "Бургеры",
+        "top": 228,
+        "bottom": 356,
+        "visible": true
+      },
+      {
+        "name": "Сеты",
+        "top": 228,
+        "bottom": 356,
+        "visible": true
+      },
+      {
+        "name": "Онигири",
+        "top": 228,
+        "bottom": 356,
+        "visible": true
+      },
+      {
+        "name": "К-пицца",
+        "top": 228,
+        "bottom": 356,
+        "visible": true
+      },
+      {
+        "name": "Боулы",
+        "top": 364,
+        "bottom": 492,
+        "visible": true
+      },
+      {
+        "name": "Буррито",
+        "top": 364,
+        "bottom": 492,
+        "visible": true
+      },
+      {
+        "name": "Заготовки",
+        "top": 364,
+        "bottom": 492,
+        "visible": true
+      }
+    ],
+    "firstContentfulPaintMs": 60,
+    "largestContentfulPaintMs": 292
+  }
+]

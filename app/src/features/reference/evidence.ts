@@ -1,3 +1,4 @@
+import { recordLabels, valueLabels } from './record-labels.ts'
 import type { ReviewRepository } from '../../data/repositories/review.ts'
 import type { ReviewLocator } from '../../domain/schemas/review.ts'
 import { statusLabel } from '../../shared/components.ts'
@@ -62,8 +63,10 @@ export function reviewFlags(repo: ReviewRepository, ids: string[]) {
   return node
 }
 export function rawRecord(value: unknown): HTMLElement {
+  if (typeof value === 'boolean') return el('span', value ? 'Да' : 'Нет')
+  if (typeof value === 'number') return el('span', value.toLocaleString('ru-RU', { maximumFractionDigits: 20 }))
   if (value === null || typeof value !== 'object')
-    return el('span', value === null ? '—' : String(value))
+    return el('span', value === null ? '—' : (valueLabels[String(value)] ?? String(value)))
   if (Array.isArray(value)) {
     const list = el('ul', undefined, 'raw-list')
     for (const entry of value) {
@@ -79,7 +82,7 @@ export function rawRecord(value: unknown): HTMLElement {
     const row = el('div')
     const description = el('dd')
     description.append(rawRecord(entry))
-    row.append(el('dt', rawLabels[key] ?? key), description)
+    row.append(el('dt', rawLabels[key] ?? recordLabels[key] ?? valueLabels[key] ?? key), description)
     list.append(row)
   }
   return list

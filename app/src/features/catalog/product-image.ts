@@ -1,7 +1,10 @@
+import displayPhotos from './display-photos.json'
 import { reviewAsset } from '../../data/repositories/review.ts'
 import type { ReviewPhoto } from '../../domain/schemas/review.ts'
 import { el } from '../../shared/dom.ts'
 import { icon } from '../../shared/icons.ts'
+
+const preparedPhotos = new Set([...displayPhotos.categories, ...displayPhotos.sourceAlpha])
 
 export function productImage(product: { name: string }, photo?: ReviewPhoto, detail = false) {
   const frame = el('div', undefined, 'product-image')
@@ -27,6 +30,9 @@ export function productImage(product: { name: string }, photo?: ReviewPhoto, det
   )
   image.addEventListener('error', () => placeholder(true), { once: true })
   frame.append(image)
-  image.src = reviewAsset(detail ? photo.asset : photo.thumb)
+  image.src =
+    !detail && photo.plu && preparedPhotos.has(photo.plu)
+      ? import.meta.env.BASE_URL + 'categories/' + photo.plu + '.webp'
+      : reviewAsset(detail ? photo.asset : photo.thumb)
   return frame
 }

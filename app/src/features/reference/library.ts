@@ -1,3 +1,4 @@
+import '../../styles/reference.css'
 import type { Catalog } from '../../data/repositories/catalog.ts'
 import { reviewAsset, type ReviewRepository } from '../../data/repositories/review.ts'
 import { normalizeText } from '../../data/search/local.ts'
@@ -7,9 +8,9 @@ import { icon, type Icon } from '../../shared/icons.ts'
 import { missing, productCard } from '../catalog/views.ts'
 import { disclosure, rawRecord, reviewFlags, sourceCard } from './evidence.ts'
 import type { FavoriteKey } from '../../data/repositories/contracts.ts'
+import { storageCaution } from './recipe-cautions.ts'
 
-export const sections = [
-  ['recipes', 'Рецепты', 'book'],
+const sections = [
   ['preparations', 'Заготовки', 'book'],
   ['shelf', 'Сроки годности', 'info'],
   ['defrost', 'Разморозка', 'book'],
@@ -22,7 +23,7 @@ export const sections = [
   ['settings', 'Настройки', 'settings'],
 ] as const
 export function referenceLink(title: string, href: string, glyph: Icon = 'book', meta?: string) {
-  const anchor = link('', href, 'result search-result')
+  const anchor = link('', href, 'result search-result reference-result')
   const copy = el('div', undefined, 'result-copy')
   copy.append(el('strong', title))
   if (meta) copy.append(el('small', meta))
@@ -53,8 +54,13 @@ function selection<T extends string>(
 }
 export function moreView() {
   const view = page('Ещё')
-  const list = el('div', undefined, 'shortcut-grid')
-  list.append(...sections.map(([key, title, glyph]) => referenceLink(title, '#/' + key, glyph)))
+  const list = el('ul', undefined, 'more-list')
+  list.setAttribute('role', 'list')
+  for (const [key, title, glyph] of sections) {
+    const item = el('li')
+    item.append(referenceLink(title, '#/' + key, glyph))
+    list.append(item)
+  }
   view.append(list)
   return view
 }
@@ -71,8 +77,12 @@ export function favoritesView(repo: ReviewRepository, catalog: Catalog, keys: Re
       if (record) recipes.append(referenceLink(record.name, '#/r/' + record.id))
     }
   }
-  if (grid.childElementCount) view.append(el('h2', 'Товары'), grid)
-  if (recipes.childElementCount) view.append(el('h2', 'Рецепты'), recipes)
+  for (const [title, list] of [['Товары', grid], ['Рецепты', recipes]] as const) {
+    if (!list.childElementCount) continue
+    const group = el('section', undefined, 'content-section')
+    group.append(el('h2', title), list)
+    view.append(group)
+  }
   if (view.children.length === 1)
     view.append(statePanel('star', 'Сохраните товар или рецепт из его карточки.'))
   return view
@@ -80,7 +90,8 @@ export function favoritesView(repo: ReviewRepository, catalog: Catalog, keys: Re
 export function recipesView(
   repo: ReviewRepository,
   mode: 'recipes' | 'preparations' | 'batches' | 'timers' | 'defrost',
-  initial?: string,
+  initialCategory?: string,
+  initialTab?: string,
 ) {
   const view = page(
     {
@@ -98,13 +109,19 @@ export function recipesView(
     cards = repo.cards.filter((r) => r.timers || r.steps?.some((step) => typeof step === 'object'))
   if (mode === 'defrost') cards = repo.data.legacy.DEFROST
   const filter = el('div', undefined, 'toolbar')
-  const tabs = el('div')
+  const tabs = el('div', undefined, 'recipe-subsections')
   const options = [
     ['', 'Все разделы'],
-    ...Object.entries(repo.data.legacy.CATS).map(([id, c]) => [id, c.title] as const),
+    ...Object.entries(repo.data.legacy.CATS)
+      .filter(([id]) => cards.some((card) => card.cat === id))
+      .map(([id, group]) => [id, group.title] as const),
   ] as const
-  let category = options.some(([key]) => key === initial) ? (initial ?? '') : ''
-  let tab = ''
+  let category = options.some(([key]) => key === initialCategory) ? (initialCategory ?? '') : ''
+  const selectedTabs = () =>
+    (repo.data.legacy.CATS[category]?.tabs ?? []).filter(([key]) =>
+      cards.some((card) => card.cat === category && card.tab === key),
+    )
+  let tab = selectedTabs().some(([key]) => key === initialTab) ? (initialTab ?? '') : ''
   const list = el('div', undefined, 'search-results')
   const count = el('p', undefined, 'meta count')
   count.setAttribute('role', 'status')
@@ -117,21 +134,27 @@ export function recipesView(
           r.name,
           '#/r/' + r.id,
           'book',
-          r.cat ? repo.data.legacy.CATS[r.cat]?.title : r.src,
+          r.cat && !category ? repo.data.legacy.CATS[r.cat]?.title : undefined,
         ),
       ),
     )
     if (!visible.length) list.append(statePanel('info', 'В этом разделе карточек нет.'))
   }
   function updateTabs() {
-    const choices = repo.data.legacy.CATS[category]?.tabs
+    const choices = selectedTabs()
     tabs.replaceChildren()
-    if (choices)
+    tabs.hidden = choices.length === 0
+    if (choices.length)
       tabs.append(
-        selection('Подраздел', [['', 'Все подразделы'], ...choices], (value) => {
-          tab = value
-          refresh()
-        }),
+        selection(
+          'Подраздел',
+          [['', 'Все подразделы'], ...choices],
+          (value) => {
+            tab = value
+            refresh()
+          },
+          tab,
+        ),
       )
   }
   if (mode === 'recipes' || mode === 'preparations') {
@@ -152,15 +175,19 @@ export function recipesView(
     updateTabs()
   }
   if (mode === 'timers')
-    view.append(
-      statePanel('info', 'Исходные длительности доступны в карточках. Здесь таймеры не запускаются.'),
-    )
-  if (mode === 'batches') view.append(statePanel('info', 'Выберите карточку и исходный размер партии.'))
-  view.append(filter, count, list)
+    view.append(el('p', 'Исходные длительности указаны в карточках.', 'reference-note'))
+  if (mode === 'batches')
+    view.append(el('p', 'Выберите карточку и исходный размер партии.', 'reference-note'))
+  if (filter.childElementCount) view.append(filter)
+  view.append(count, list)
   refresh()
   return view
 }
 const condition: Record<string, string> = { f: '+2…+6 °C', r: '+15…+25 °C', z: '−18…−23 °C' }
+const shelfCautions = new Map([
+  ['Перец халапеньо нарезанный п/ф', 'sh-jalapeno'],
+  ['Рис для суши заправленный (на подогреве)', 'rp-rice'],
+])
 export function shelfView(repo: ReviewRepository) {
   const view = page('Сроки годности')
   let selected = ''
@@ -184,23 +211,21 @@ export function shelfView(repo: ReviewRepository) {
       if (group.warn)
         block.append(...group.warn.map((w) => statePanel('info', w.replace(/^danger:/, ''))))
       const rows = el('ul', undefined, 'ingredient-list')
+      rows.setAttribute('role', 'list')
       for (const [name, state, duration] of matches) {
         const row = el('li', undefined, 'shelf-row')
         row.append(el('strong', name))
-        row.append(
-          el(
-            'span',
-            group.meat
-              ? 'Нарезка: ' + state + ' · Дефрост: ' + duration
-              : (condition[state ?? ''] ?? state) + ' · ' + duration,
-            'meta',
-          ),
-        )
+        const values = el('span', undefined, 'shelf-values')
+        if (group.meat) values.textContent = 'Нарезка: ' + state + ' · Дефрост: ' + duration
+        else values.append(el('span', condition[state ?? ''] ?? state), el('strong', duration))
+        row.append(values)
+        const caution = name && storageCaution(shelfCautions.get(name) ?? '')
+        if (caution) row.append(el('p', caution, 'shelf-caution'))
         rows.append(row)
       }
       const locator = repo.data.provenance.SHELF.find((r) => r.id === group.id)
       block.append(rows)
-      if (locator) block.append(sourceCard(locator.locator, repo))
+      if (locator) block.append(disclosure('Источник таблицы', sourceCard(locator.locator, repo)))
       list.append(block)
     }
     count.textContent = n ? 'Записей: ' + n : 'Совпадений нет'
@@ -225,9 +250,9 @@ export function shelfView(repo: ReviewRepository) {
     input.form,
     filter,
     count,
-    reviewFlags(repo, ['legacy:sh-jalapeno', 'legacy:rp-rice']),
     list,
     disclosure('Примечания к хранению', rawRecord(repo.data.legacy.SHELF_NOTES)),
+    disclosure('Расхождения в данных хранения', reviewFlags(repo, ['legacy:sh-jalapeno', 'legacy:rp-rice'])),
   )
   render()
   return view
@@ -320,12 +345,15 @@ export function assortmentView(repo: ReviewRepository, catalog: Catalog) {
     filter('')
   })
   view.append(
-    statePanel('info', 'Выберите источник. Книга и памятка содержат разные списки.'),
-    stores,
+    el('p', 'Книга и памятка содержат разные списки.', 'reference-note'),
     bar,
     count,
+    disclosure(
+      'Данные об ассортименте',
+      stores,
+      reviewFlags(repo, ['assortment:low', 'assortment:base', 'assortment:high']),
+    ),
     list,
-    reviewFlags(repo, ['assortment:low', 'assortment:base', 'assortment:high']),
   )
   render()
   return view
@@ -357,7 +385,7 @@ export function pickView(repo: ReviewRepository, catalog: Catalog) {
   }
   const input = searchField({
     id: 'pick-query',
-    label: 'Название или PLU в пик-листе',
+    label: 'Название или код товара в пик-листе',
     change: (q) => {
       query = q
       update()

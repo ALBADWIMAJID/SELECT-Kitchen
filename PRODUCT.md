@@ -10,3 +10,5 @@ Kitchen employees use SELECT to identify the right product, find a PLU, and read
 - Keep the prepared kitchen reference usable offline, including search, recipes, photos, QR codes and PDFs. Preserve local preferences and favourites across releases. Keep installation, readiness and optional updates in Settings.
 
 [Design system](DESIGN.md) · [Phase 04 coverage](docs/phase-04/03_CONTENT_COVERAGE.md)
+
+The home screen opens eleven recipe sections through Russian category labels and a single search field. Secondary reference tools live under Ещё. Заготовки uses a labelled fallback until an identified preparation photograph is supplied.

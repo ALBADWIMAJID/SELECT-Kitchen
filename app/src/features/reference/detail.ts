@@ -60,6 +60,7 @@ function backLink(from: string | null, product: boolean) {
     '#/timers': 'Таймеры',
   }
   if (from && labels[from]) return iconLink(labels[from], from, 'back')
+  if (from?.startsWith('#/recipes/')) return iconLink('Рецепты', from, 'back')
   if (from?.startsWith('#/r/')) return iconLink('К рецепту', from, 'back')
   if (from?.startsWith('#/product/')) return iconLink('К товару', from, 'back')
   return product ? iconLink('Каталог', '#/catalog', 'back') : iconLink('Рецепты', '#/recipes', 'back')

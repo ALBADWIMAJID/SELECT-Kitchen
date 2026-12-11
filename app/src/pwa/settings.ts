@@ -4,7 +4,7 @@ import type { PwaClient, PwaViewState } from './client.ts'
 const phaseLabels: Record<PwaViewState['phase'], string> = {
   NOT_READY: 'Подготовка к работе офлайн',
   DOWNLOADING: 'Загрузка данных',
-  READY: 'Доступно офлайн',
+  READY: 'Доступно без интернета',
   FAILED: 'Не удалось завершить загрузку',
   UPDATE_AVAILABLE: 'Доступна новая версия',
 }
@@ -46,6 +46,8 @@ export function pwaSettings(client: PwaClient) {
   status.setAttribute('role', 'status')
   status.tabIndex = -1
   const connection = el('p', undefined, 'pwa-caption')
+  const stateRow = el('div', undefined, 'pwa-state-row')
+  stateRow.append(status, connection)
   const detail = el('p', undefined, 'pwa-details')
   const download = el('div', undefined, 'pwa-download')
   const progress = el('progress')
@@ -79,8 +81,7 @@ export function pwaSettings(client: PwaClient) {
 
   section.append(
     el('h2', 'Работа офлайн'),
-    status,
-    connection,
+    stateRow,
     detail,
     download,
     actions,
@@ -96,16 +97,16 @@ export function pwaSettings(client: PwaClient) {
     section.dataset.pwaConnectivity = state.online ? 'online' : 'offline'
     const label =
       state.availability === 'development'
-        ? 'Офлайн-режим доступен в production-сборке'
+        ? 'Работа без интернета доступна в выпускной версии'
         : state.availability === 'unsupported'
           ? 'Офлайн-режим недоступен'
           : phaseLabels[state.phase]
     if (status.textContent !== label) status.textContent = label
     connection.textContent = state.online
-      ? 'Браузер в сети'
+      ? 'В сети'
       : state.ready
-        ? 'Без сети'
-        : 'Без сети. Офлайн-копия неполная.'
+        ? 'Без интернета'
+        : 'Без интернета. Загрузка справочника ещё не завершена.'
     detail.textContent =
       state.availability === 'unsupported'
         ? 'Нужны защищённый адрес и браузер с поддержкой офлайн-приложений.'

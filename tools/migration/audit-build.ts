@@ -5,6 +5,10 @@ import { reviewSchema } from '../../app/src/domain/schemas/review.ts'
 import { reviewDigest } from '../../app/src/data/review-pin.ts'
 import { assertOfflineRelease, buildFiles, sha256 } from './build-offline.ts'
 
+const photoGroups = JSON.parse(
+  readFileSync('app/src/features/catalog/display-photos.json', 'utf8'),
+) as Record<string, string[]>
+const displayPhotos = Object.values(photoGroups).flat()
 const assets = buildFiles('dist')
 const sha = (p: string) => sha256(readFileSync('dist/' + p))
 const release = 'review/content.json'
@@ -19,14 +23,17 @@ const app = [
   /^assets\/golos-latin-[\w-]+\.woff2$/,
   /^assets\/golos-cyrillic-[\w-]+\.woff2$/,
   /^assets\/golos-OFL\.txt$/,
+  ...displayPhotos.map((plu) => new RegExp('^categories/' + plu + '\\.webp$')),
   /^manifest\.webmanifest$/,
   /^sw\.js$/,
   /^offline-assets\.json$/,
-  /^icons\/icon-192\.png$/,
-  /^icons\/icon-512\.png$/,
-  /^icons\/icon-maskable-512\.png$/,
-  /^icons\/apple-touch-icon\.png$/,
-  /^icons\/favicon\.png$/,
+  /^brand\/select-lockup\.svg$/,
+  /^brand\/select-mark\.svg$/,
+  /^icons\/select-icon-192\.png$/,
+  /^icons\/select-icon-512\.png$/,
+  /^icons\/select-maskable-512\.png$/,
+  /^icons\/select-apple-touch\.png$/,
+  /^icons\/select-favicon-32\.png$/,
 ]
 const content = new Set([release, ...Object.keys(approved).map((p) => 'review/' + p)])
 assert.equal(assets.length, app.length + content.size)
@@ -39,11 +46,11 @@ const { version }: { version: string } = JSON.parse(readFileSync('package.json',
 const offline = assertOfflineRelease('dist', version)
 const pngSignature = '89504e470d0a1a0a'
 const iconSizes = {
-  'icon-192': 192,
-  'icon-512': 512,
-  'icon-maskable-512': 512,
-  'apple-touch-icon': 180,
-  favicon: 32,
+  'select-icon-192': 192,
+  'select-icon-512': 512,
+  'select-maskable-512': 512,
+  'select-apple-touch': 180,
+  'select-favicon-32': 32,
 }
 for (const [file, size] of Object.entries(iconSizes)) {
   const bytes = readFileSync('dist/icons/' + file + '.png')
@@ -55,14 +62,24 @@ await publishedSnapshot(
   readFileSync('dist/' + assets.find((p) => p.startsWith('assets/pilot-')), 'utf8'),
 )
 const groups = Object.fromEntries(
-  ['.js', '.css', '.woff2', '.webp', '.png', '.pdf', '.json', '.html', '.txt', '.webmanifest'].map(
-    (suffix) => [
-      suffix,
-      assets
-        .filter((p) => p.endsWith(suffix))
-        .reduce((total, p) => total + statSync('dist/' + p).size, 0),
-    ],
-  ),
+  [
+    '.js',
+    '.css',
+    '.woff2',
+    '.webp',
+    '.png',
+    '.svg',
+    '.pdf',
+    '.json',
+    '.html',
+    '.txt',
+    '.webmanifest',
+  ].map((suffix) => [
+    suffix,
+    assets
+      .filter((p) => p.endsWith(suffix))
+      .reduce((total, p) => total + statSync('dist/' + p).size, 0),
+  ]),
 )
 console.log(
   JSON.stringify(

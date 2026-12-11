@@ -13,7 +13,7 @@ npm run dev
 
 Open [the local app](http://127.0.0.1:5173/). For the built app, run `npm run build` and `npm run preview`, then open [the local preview](http://127.0.0.1:4173/). The server binds to loopback. Review assets and the pinned identity snapshot are in the private repository, so a checkout can build and run without source extraction.
 
-The production preview supports local offline testing. Open **Настройки → Работа офлайн** and wait for **Доступно офлайн** before disconnecting. Testing installation on a phone requires a reachable, approved HTTPS host. [Offline installation and hosting guide](docs/phase-06/04_INSTALLATION_GUIDE.md)
+The production preview supports local offline testing. Open **Настройки → Работа офлайн** and wait for **Доступно без интернета** before disconnecting. Testing installation on a phone requires a reachable, approved HTTPS host. [Offline installation and hosting guide](docs/phase-06/04_INSTALLATION_GUIDE.md)
 
 ## Validate
 

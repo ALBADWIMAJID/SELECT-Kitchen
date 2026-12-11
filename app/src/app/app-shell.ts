@@ -1,6 +1,5 @@
 import { el, field, link } from '../shared/dom.ts'
-import { icon, type Icon } from '../shared/icons.ts'
-import { searchField } from '../shared/components.ts'
+import { icon } from '../shared/icons.ts'
 import type { Catalog } from '../data/repositories/catalog.ts'
 import type { ReviewRepository } from '../data/repositories/review.ts'
 import type {
@@ -11,7 +10,6 @@ import type {
 } from '../data/repositories/contracts.ts'
 import type { Form } from '../domain/schemas/dataset.ts'
 import { catalogView, missing } from '../features/catalog/views.ts'
-import { productImage } from '../features/catalog/product-image.ts'
 import { searchView } from '../features/search/view.ts'
 import { fullRecipe, productView } from '../features/reference/detail.ts'
 import {
@@ -23,10 +21,10 @@ import {
   pickView,
   qrView,
   recipesView,
-  referenceLink,
   shelfView,
 } from '../features/reference/library.ts'
 import { parseRoute } from './router.ts'
+import { home } from './home.ts'
 import { viewHistory } from './view-history.ts'
 import { createPwaClient } from '../pwa/client.ts'
 import { pwaSettings } from '../pwa/settings.ts'
@@ -40,11 +38,10 @@ const navItems = [
 function appHeader() {
   const shell = el('header', undefined, 'mast')
   const brand = link('', '#/', 'brand')
-  const mark = el('span', 'S', 'brand-symbol')
-  mark.setAttribute('aria-hidden', 'true')
-  const identity = el('span', undefined, 'brand-copy')
-  identity.append(el('strong', 'SELECT', 'wordmark'), el('span', 'Помощник повара', 'brand-label'))
-  brand.append(mark, identity)
+  const logo = el('img', undefined, 'brand-logo')
+  logo.src = new URL(import.meta.env.BASE_URL + 'brand/select-lockup.svg', document.baseURI).href
+  logo.alt = 'SELECT'
+  brand.append(logo, el('span', 'Помощник повара', 'brand-label'))
   const search = link('', '#/search', 'header-search icon-button')
   search.setAttribute('aria-label', 'Открыть поиск')
   search.append(icon('search'), el('span', 'Поиск'))
@@ -62,42 +59,6 @@ function appHeader() {
   foot.append(settings)
   shell.append(brand, search, nav, foot)
   return { shell, search, links }
-}
-function home(review: ReviewRepository, search: (q: string) => void) {
-  const section = el('section', undefined, 'home-page')
-  const lookup = el('div', undefined, 'home-lookup')
-  lookup.append(
-    el('h1', 'Что готовим?'),
-    searchField({ id: 'home-query', label: 'Поиск по справочнику', submit: search }).form,
-  )
-  const bar = el('div', undefined, 'section-bar')
-  bar.append(el('h2', 'Каталог товаров'), link('Все товары', '#/catalog', 'text-link'))
-  const categories = el('div', undefined, 'category-grid')
-  const primary = ['Пицца', 'Шаурма', 'Роллы', 'Сеты', 'Онигири', 'Фритюр']
-  const all = [...new Set(review.data.workbook.flatMap((row) => row.category ?? []))]
-  for (const title of [
-    ...primary.filter((c) => all.includes(c)),
-    ...all.filter((c) => !primary.includes(c)),
-  ]) {
-    const featured = review.data.workbook.find((p) => p.category === title && review.productPhoto(p.plu))
-    const photo = featured ? review.productPhoto(featured.plu) : undefined
-    const card = link('', '#/catalog', 'category-card')
-    card.dataset.group = title
-    const label = el('span', undefined, 'category-name')
-    label.append(el('strong', title), icon('arrow'))
-    card.append(productImage({ name: photo?.productName ?? title }, photo), label)
-    categories.append(card)
-  }
-  const fast = el('div', undefined, 'shortcut-grid')
-  const shortcuts: Array<[string, string, Icon]> = [
-    ['Рецепты', '#/recipes', 'book'],
-    ['Заготовки', '#/preparations', 'book'],
-    ['Сроки годности', '#/shelf', 'info'],
-    ['Пик-лист', '#/pick', 'catalog'],
-  ]
-  fast.append(...shortcuts.map(([title, href, glyph]) => referenceLink(title, href, glyph)))
-  section.append(lookup, el('h2', 'Справочники', 'home-tools-title'), fast, bar, categories)
-  return section
 }
 function settings(
   repo: Catalog,
@@ -244,10 +205,6 @@ export function mount(
       return
     const anchor = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a') : null
     if (!anchor) return
-    if (anchor.classList.contains('category-card') || anchor.classList.contains('text-link')) {
-      category = anchor.dataset.group ?? ''
-      form = undefined
-    }
     if (anchor === search && parseRoute(location.hash).page === 'search') {
       event.preventDefault()
       screen.querySelector('input')?.focus()
@@ -270,6 +227,7 @@ export function mount(
       if (page === active) a.setAttribute('aria-current', 'page')
       else a.removeAttribute('aria-current')
     }
+    search.hidden = route.page === 'home'
     if (active === 'search') search.setAttribute('aria-current', 'page')
     else search.removeAttribute('aria-current')
     let view: HTMLElement
@@ -310,6 +268,10 @@ export function mount(
         offline.inspect()
         break
       case 'recipes':
+        view = 'category' in route
+          ? recipesView(review, 'recipes', route.category, route.tab)
+          : recipesView(review, 'recipes')
+        break
       case 'preparations':
       case 'batches':
       case 'timers':

@@ -18,7 +18,7 @@ export function searchView(
   const count = el('p', '', 'meta')
   count.setAttribute('role', 'status')
   const results = el('div', undefined, 'result-groups')
-  const idle = el('div', undefined, 'shortcut-grid')
+  const idle = el('div', undefined, 'search-results')
   idle.append(
     referenceLink('Рецепты', '#/recipes'),
     referenceLink('Заготовки', '#/preparations'),
@@ -50,12 +50,12 @@ export function searchView(
       if (h.kind === 'product') {
         const product = repo.byId(h.id)
         if (!product) continue
-        const row = link('', '#/product/' + h.id, 'result search-result')
+        const row = link('', '#/product/' + h.id, 'result search-result product-result')
         const description = el('div', undefined, 'result-copy')
         const meta = el('div', undefined, 'result-meta')
         meta.append(
-          el('span', review.category(product.plu) ?? formLabels[product.identityType]),
           el('span', 'PLU ' + product.plu, 'plu'),
+          el('span', review.category(product.plu) ?? formLabels[product.identityType]),
         )
         description.append(el('strong', h.title), meta)
         if (h.plu === term) {
@@ -68,7 +68,7 @@ export function searchView(
         group('Документы').append(referenceLink(h.title, '#/document/' + h.id))
       } else {
         const recipe = review.cards.find((r) => r.id === h.id)
-        const category = recipe?.cat ? review.data.legacy.CATS[recipe.cat]?.title : recipe?.src
+        const category = recipe?.cat ? review.data.legacy.CATS[recipe.cat]?.title : undefined
         group(recipe?.tab === 'pf' ? 'Заготовки' : 'Рецепты').append(
           referenceLink(h.title, '#/r/' + h.id, 'book', category),
         )
@@ -77,7 +77,7 @@ export function searchView(
     if (!hits.length)
       results.append(statePanel('search', 'Попробуйте сократить название или ввести точный PLU.'))
   }
-  const field = searchField({ id: 'query', label: 'Название или PLU', value, change: refresh })
+  const field = searchField({ id: 'query', label: 'Название или код товара', value, change: refresh })
   refresh(value)
   section.append(el('h1', 'Поиск'), field.form, count, results, idle)
   return { section, input: field.input }

@@ -1,0 +1,893 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "header": 61,
+    "search": 48,
+    "grid": 776.7,
+    "gapBelow": -399.7,
+    "nav": 58,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": false
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": false
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 140,
+        "height": 122.8,
+        "image": 64,
+        "visible": false
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": false
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": false
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 140,
+        "height": 122.8,
+        "image": 82,
+        "visible": false
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 288,
+        "height": 122.8,
+        "image": 82,
+        "visible": false
+      }
+    ]
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "header": 61,
+    "search": 48,
+    "grid": 598,
+    "gapBelow": 11,
+    "nav": 58,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 160,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 160,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 104,
+        "height": 143.5,
+        "image": 84.7,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 104,
+        "height": 143.5,
+        "image": 102.7,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "header": 61,
+    "search": 48,
+    "grid": 610,
+    "gapBelow": 11,
+    "nav": 58,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 167.5,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 167.5,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 109,
+        "height": 146.5,
+        "image": 87.7,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 109,
+        "height": 146.5,
+        "image": 105.7,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "header": 61,
+    "search": 48,
+    "grid": 642,
+    "gapBelow": 11,
+    "nav": 58,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 175,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 175,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 114,
+        "height": 154.5,
+        "image": 95.7,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 114,
+        "height": 154.5,
+        "image": 113.7,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 414,
+    "height": 896,
+    "header": 61,
+    "search": 48,
+    "grid": 694,
+    "gapBelow": 11,
+    "nav": 58,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 187,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 187,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 122,
+        "height": 167.5,
+        "image": 108.7,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 122,
+        "height": 167.5,
+        "image": 126.7,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "header": 61,
+    "search": 48,
+    "grid": 730,
+    "gapBelow": 11,
+    "nav": 58,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 195,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 195,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 117.7,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 127.3,
+        "height": 176.5,
+        "image": 135.7,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "header": 1024,
+    "search": 48,
+    "grid": 679.3,
+    "gapBelow": 252.7,
+    "nav": 188,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 248,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 248,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 162.7,
+        "height": 163.8,
+        "image": 123,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "header": 768,
+    "search": 48,
+    "grid": 536,
+    "gapBelow": 140,
+    "nav": 188,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 364,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 364,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 240,
+        "height": 128,
+        "image": 87.2,
+        "visible": true
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "header": 900,
+    "search": 48,
+    "grid": 600,
+    "gapBelow": 208,
+    "nav": 188,
+    "cards": [
+      {
+        "label": "Пицца",
+        "target": "#/recipes/pizza/r",
+        "width": 364,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "К-пицца",
+        "target": "#/recipes/pizza/k",
+        "width": 364,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Роллы",
+        "target": "#/recipes/rolls/r",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Буррито",
+        "target": "#/recipes/sushi/burrito",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Сеты",
+        "target": "#/recipes/sushi/sets",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Онигири",
+        "target": "#/recipes/sushi/onigiri",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Шаурма и шаверма",
+        "target": "#/recipes/shawarma/r",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Бургеры",
+        "target": "#/recipes/burgers/r",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Сэндвичи",
+        "target": "#/recipes/sandwiches/r",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Боулы",
+        "target": "#/recipes/bowls/r",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      },
+      {
+        "label": "Заготовки",
+        "target": "#/preparations",
+        "width": 240,
+        "height": 144,
+        "image": 103.2,
+        "visible": true
+      }
+    ]
+  }
+]

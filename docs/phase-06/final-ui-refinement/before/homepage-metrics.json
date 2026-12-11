@@ -1,0 +1,254 @@
+[
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "documentHeight": 1211,
+    "contentHeight": 1039,
+    "headerHeight": 68,
+    "navigationHeight": 63,
+    "visibleBottom": 737,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 552,
+        "bottom": 685,
+        "visible": true
+      },
+      {
+        "name": "Шаурма",
+        "top": 552,
+        "bottom": 685,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 697,
+        "bottom": 831,
+        "visible": false
+      },
+      {
+        "name": "Сеты",
+        "top": 697,
+        "bottom": 831,
+        "visible": false
+      },
+      {
+        "name": "Онигири",
+        "top": 843,
+        "bottom": 977,
+        "visible": false
+      },
+      {
+        "name": "Фритюр",
+        "top": 843,
+        "bottom": 977,
+        "visible": false
+      },
+      {
+        "name": "Прочее",
+        "top": 989,
+        "bottom": 1123,
+        "visible": false
+      },
+      {
+        "name": "Соусы",
+        "top": 989,
+        "bottom": 1123,
+        "visible": false
+      }
+    ],
+    "firstContentfulPaintMs": 1128,
+    "largestContentfulPaintMs": 1128
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentHeight": 1217,
+    "contentHeight": 1045,
+    "headerHeight": 68,
+    "navigationHeight": 63,
+    "visibleBottom": 781,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 524,
+        "bottom": 666,
+        "visible": true
+      },
+      {
+        "name": "Шаурма",
+        "top": 524,
+        "bottom": 666,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 678,
+        "bottom": 821,
+        "visible": false
+      },
+      {
+        "name": "Сеты",
+        "top": 678,
+        "bottom": 821,
+        "visible": false
+      },
+      {
+        "name": "Онигири",
+        "top": 833,
+        "bottom": 975,
+        "visible": false
+      },
+      {
+        "name": "Фритюр",
+        "top": 833,
+        "bottom": 975,
+        "visible": false
+      },
+      {
+        "name": "Прочее",
+        "top": 987,
+        "bottom": 1129,
+        "visible": false
+      },
+      {
+        "name": "Соусы",
+        "top": 987,
+        "bottom": 1129,
+        "visible": false
+      }
+    ],
+    "firstContentfulPaintMs": 328,
+    "largestContentfulPaintMs": 412
+  },
+  {
+    "viewport": [
+      430,
+      932
+    ],
+    "documentHeight": 1262,
+    "contentHeight": 1090,
+    "headerHeight": 68,
+    "navigationHeight": 63,
+    "visibleBottom": 869,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 524,
+        "bottom": 678,
+        "visible": true
+      },
+      {
+        "name": "Шаурма",
+        "top": 524,
+        "bottom": 678,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 690,
+        "bottom": 843,
+        "visible": true
+      },
+      {
+        "name": "Сеты",
+        "top": 690,
+        "bottom": 843,
+        "visible": true
+      },
+      {
+        "name": "Онигири",
+        "top": 855,
+        "bottom": 1008,
+        "visible": false
+      },
+      {
+        "name": "Фритюр",
+        "top": 855,
+        "bottom": 1008,
+        "visible": false
+      },
+      {
+        "name": "Прочее",
+        "top": 1020,
+        "bottom": 1174,
+        "visible": false
+      },
+      {
+        "name": "Соусы",
+        "top": 1020,
+        "bottom": 1174,
+        "visible": false
+      }
+    ],
+    "firstContentfulPaintMs": 76,
+    "largestContentfulPaintMs": 376
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentHeight": 900,
+    "contentHeight": 777,
+    "headerHeight": 900,
+    "navigationHeight": 188,
+    "visibleBottom": 900,
+    "categories": [
+      {
+        "name": "Пицца",
+        "top": 403,
+        "bottom": 600,
+        "visible": true
+      },
+      {
+        "name": "Шаурма",
+        "top": 403,
+        "bottom": 600,
+        "visible": true
+      },
+      {
+        "name": "Роллы",
+        "top": 403,
+        "bottom": 600,
+        "visible": true
+      },
+      {
+        "name": "Сеты",
+        "top": 403,
+        "bottom": 600,
+        "visible": true
+      },
+      {
+        "name": "Онигири",
+        "top": 612,
+        "bottom": 809,
+        "visible": true
+      },
+      {
+        "name": "Фритюр",
+        "top": 612,
+        "bottom": 809,
+        "visible": true
+      },
+      {
+        "name": "Прочее",
+        "top": 612,
+        "bottom": 809,
+        "visible": true
+      },
+      {
+        "name": "Соусы",
+        "top": 612,
+        "bottom": 809,
+        "visible": true
+      }
+    ],
+    "firstContentfulPaintMs": 72,
+    "largestContentfulPaintMs": 356
+  }
+]

@@ -30,7 +30,7 @@ Phones have a compact header with search and bottom navigation for Главна�
 ## Components and states
 
 - Outline icons support familiar navigation and status cues. Decorative icons are hidden from assistive technology. Interactive controls have text labels or accessible names.
-- Catalog photos use a stable 4:3 frame with containment. Home category photos use a shallower frame. Search uses small thumbnails, product detail uses the larger derivative, and only absent or failed assets show a placeholder.
+- Catalogue photos use a contained 16:11 frame. Home uses eleven categories on white cards, two wide cards followed by three rows of three. Cards share available mobile height and reflow at large text sizes. Keep real product shapes, their source identity and a continuous card surface. Search uses small thumbnails, product detail uses the larger derivative, and only absent or failed assets show a placeholder.
 - Cards are native links with full product names, PLU, category where available and relationship status. Product and recipe routes share a continuous detail view. Keep the star beside the back link. Show the real photo first, followed by the title, weight or yield, PLU copy and original QR access.
 - Search contains a labelled input, clear button, announced result count, type groups and exact-PLU badge. A matching document stays separate from a matching product.
 - Form, category and assortment filters use native selects. Recipe sections and source details use headings and native disclosures. The existing controls provide the subsection behavior without a custom tab widget.
@@ -48,6 +48,6 @@ Put labelled Хранение rows after the instructions. Group the original re
 
 ## Offline and installation
 
-Use the existing Settings surface for concise connection, readiness and update information. Use native progress and actual verified file counts for preparation. Keep install and update actions context-aware. The installed icon uses the existing Golos Text S mark and the green navigation palette. [PWA installation and hosting](docs/phase-06/04_INSTALLATION_GUIDE.md)
+Use the existing Settings surface for concise connection, readiness and update information. Use native progress and actual verified file counts for preparation. Keep install and update actions context-aware. The header and rail use the official SELECT vector lockup on white. Installation icons use the official short mark on its supplied turquoise field. [PWA installation and hosting](docs/phase-06/04_INSTALLATION_GUIDE.md)
 
 [Implemented components and accessibility checks](docs/phase-04/05_COMPONENT_INVENTORY.md)

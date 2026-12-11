@@ -44,6 +44,11 @@ def discover():
                 "dist", "test-results", "playwright-report"}
     candidates = []
     for entry in ROOT.iterdir():
+        # Recognize the later brand delivery by both name and bytes. Other ZIPs
+        # still participate in the original intake comparison.
+        if (entry.name == "perekrestok_logo_svg.zip" and entry.is_file()
+                and sha(entry) == "17ab4e31fa3411be447d91f658e6758f7f3c92843c27ce61fe7118d2c6f56834"):
+            continue
         if entry.name in excluded:
             continue
         candidates.extend(entry.rglob("*") if entry.is_dir() else [entry])

@@ -24,6 +24,7 @@ export const inventory = JSON.parse(
   readFileSync(resolve(dist, 'offline-assets.json'), 'utf8'),
 ) as Inventory
 const mime: Record<string, string> = {
+  '.svg': 'image/svg+xml',
   '.css': 'text/css',
   '.html': 'text/html',
   '.js': 'text/javascript',

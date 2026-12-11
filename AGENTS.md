@@ -5,7 +5,7 @@ Read [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and the [management revie
 - Preserve original and extracted source bytes, exact Russian labels, raw quantities, PLUs, SAP codes and recipe identities. Investigate checksum differences at their source.
 - The owner authorized supplied project content for the local management-review app and the confirmed private SELECT-Kitchen GitHub repository. Release files come from the deterministic generator and an audited asset allowlist. Keep paths with signin or personal credentials out of release and Git.
 - Keep source observation, unresolved applicability, and operational approval distinct. Make original recipes and alternatives accessible during review. Never invent missing fields, implicitly confirm candidate relationships, auto-resolve safety conflicts or start timers/calculations from conflicting values.
-- Keep the interface in Russian. Design mobile-first with native controls, visible keyboard focus, readable text and safe areas. Use local licensed fonts and exact-identity photographs.
+- Keep the interface in Russian. Design mobile-first with native controls, visible keyboard focus, readable text and safe areas. Use local licensed fonts, the supplied official SELECT artwork and exact-identity photographs. Preserve original bytes and map homepage derivatives to their source PLUs.
 - Separate view changes, repositories, persistence and validation. Run the tests relevant to the change, including the build audit when release assets change.
 - Use the locally configured Impeccable skill for manual design guidance. Capture and audit the application with local Playwright.
 

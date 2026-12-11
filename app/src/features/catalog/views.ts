@@ -3,13 +3,11 @@ import type { ReviewRepository } from '../../data/repositories/review.ts'
 import {
   form,
   formLabels,
-  matchLabels,
   type Form,
   type SalesProduct,
 } from '../../domain/schemas/dataset.ts'
 import { statePanel } from '../../shared/components.ts'
 import { el, link } from '../../shared/dom.ts'
-import { icon } from '../../shared/icons.ts'
 import { productImage } from './product-image.ts'
 
 export function productCard(p: SalesProduct, review: ReviewRepository) {
@@ -17,15 +15,10 @@ export function productCard(p: SalesProduct, review: ReviewRepository) {
   const content = el('div', undefined, 'card-content')
   const meta = el('div', undefined, 'card-meta')
   meta.append(
-    el('span', review.category(p.plu) ?? formLabels[p.identityType]),
     el('span', 'PLU ' + p.plu, 'plu'),
+    el('span', review.category(p.plu) ?? formLabels[p.identityType]),
   )
-  const status = el('span', undefined, 'card-status')
-  status.append(
-    icon(p.recipeStatus === 'UNMATCHED' ? 'info' : 'book'),
-    document.createTextNode(matchLabels[p.recipeStatus]),
-  )
-  content.append(meta, el('strong', p.name), status)
+  content.append(el('strong', p.name), meta)
   card.append(productImage(p, review.productPhoto(p.plu)), content)
   return card
 }
